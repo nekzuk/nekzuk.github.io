@@ -114,7 +114,7 @@
             <span aria-hidden="true">&#9776;</span>
             <span>Contents</span>
           </button>
-          <span class="doc-version">V1.60 Documentation</span>
+          <span class="doc-version">V1.62 Documentation</span>
           <div class="site-controls">
             <div class="language-switch">
               <a href="nai-smart-studio_online_manual.html" class="current"
@@ -206,6 +206,8 @@
             />
             <ul>
             <li><strong>Image Setting / Width / Height</strong>: Choose a square, portrait, or landscape preset, or set dimensions in 64px steps. Standard generation allows up to 3,145,728 pixels in total (width × height), so sizes such as 2560×768, 1728×1728, and 3072×1024 are also available.</li>
+            <li><strong>Manage Sizes</strong>: Use Manage Sizes… in Image Setting to register sizes you use often as My sizes, or to hide sizes you do not use from the list.</li>
+            <li><strong>Multiple Sizes</strong>: Choose Multiple Sizes in Image Setting to generate with one of the selected sizes at a time, or with all of them at once.</li>
             <li><strong>Model</strong>: Select V3 / V4 / V4.5 / V5 (Full / Curated / Economy). V4 and later also offer Anime / Furry mode.</li>
             <li><strong>Steps / CFG / Sampler</strong>: Adjust the step count, prompt guidance, and sampling method.</li>
             <li><strong>Seed</strong>: <code>-1</code> is random. A fixed value makes it easier to reuse the same conditions.</li>
@@ -322,6 +324,7 @@
             </ol>
             <img src="images/005_EN.webp" width="640" height="207" loading="lazy" alt="Batch Settings" class="screenshot" />
             <p>If the generation queue contains items, those take priority over the current on-screen input.</p>
+            <p>When one action would generate two or more items, a confirmation appears before it starts. Choose One at a time to advance one item each time you click Generate, or Generate continuously to run through to the end automatically. You can change this choice later under Continuous generation in the General settings.</p>
             <div class="note">Stopping may wait for the current request to finish. Authentication errors, insufficient Anlas, or rate limits stop the run; resolve the cause before restarting.</div>
           </section>
 
@@ -447,7 +450,7 @@
             <li><code>{A|B|C}</code>: Pick one of the inline candidates at random.</li>
             <li><code>__name__</code> / <code>__folder/name__</code>: Pick from a file.</li>
             <li><code>__file/key__</code>: Pick from a YAML / JSON key.</li>
-            <li><code>[SEQ:__name__]</code>: Use candidates in order during continuous generation.</li>
+            <li><code>[SEQ:__name__]</code>: Use candidates in order.</li>
             <li><code>[SEQ*:__name__]</code>: When a candidate contains several references, go through every combination in order.</li>
             </ul>
             <p>Switch to Edit to modify and save file contents, or use an external text editor. Blank and <code>#</code> lines in TXT files are ignored. After expansion, <code>CHAR:</code> lines become character prompts.</p>
@@ -585,7 +588,7 @@
             <div class="gallery">
             <div>
             <h4>General</h4>
-            <img src="images/012_EN.webp" width="1129" height="1187" loading="lazy" alt="General settings" />
+            <img src="images/012_EN.webp" width="1130" height="1210" loading="lazy" alt="General settings" />
             </div>
             <div>
             <h4>Image / History</h4>

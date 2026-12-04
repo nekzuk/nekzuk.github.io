@@ -114,7 +114,7 @@
             <span aria-hidden="true">&#9776;</span>
             <span>目次</span>
           </button>
-          <span class="doc-version">V1.60ドキュメント</span>
+          <span class="doc-version">V1.62ドキュメント</span>
           <div class="site-controls">
             <div class="language-switch">
               <a href="nai-smart-studio_online_manual.html">English</a>
@@ -206,6 +206,8 @@
             />
             <ul>
             <li><strong>画像設定 / 幅・高さ</strong>: 正方形・縦長・横長などの定型サイズを選ぶか、64px刻みで指定します。通常生成の上限は幅×高さの合計3,145,728画素です（2560×768、1728×1728、3072×1024なども指定できます）。</li>
+            <li><strong>サイズの管理</strong>: 画像設定の「サイズの管理…」で、よく使うサイズをマイサイズとして登録したり、使わないサイズを一覧から隠したりできます。</li>
+            <li><strong>複数サイズ</strong>: 画像設定で「複数サイズ」を選ぶと、選んだサイズの中から1つずつ、または全サイズをまとめて生成できます。</li>
             <li><strong>モデル</strong>: V3 / V4 / V4.5 / V5（Full / Curated / 節約）から選択します。V4以降はアニメ / ケモノも切り替えられます。</li>
             <li><strong>Steps / CFG / Sampler</strong>: 生成のステップ数、プロンプトへの従い方、サンプリング方式を調整します。</li>
             <li><strong>Seed</strong>: <code>-1</code>はランダムです。固定値を指定すると同じ条件を再利用しやすくなります。</li>
@@ -322,6 +324,7 @@
             </ol>
             <img src="images/005.webp" width="639" height="206" loading="lazy" alt="Batch Settings" class="screenshot" />
             <p>生成キューがある場合は、画面の入力よりもキューの内容を優先して処理します。</p>
+            <p>1回の操作で2件以上を生成するときは、開始前に確認が表示されます。「1件ずつ進める」を選ぶと、生成を押すたびに1件ずつ進みます。「連続生成する」を選ぶと、最後まで自動で進みます。選んだ進め方は、設定の「一般」にある「連続生成の進め方」で変更できます。</p>
             <div class="note">停止は通信中の処理が終わるまで待つ場合があります。認証エラー・Anlas不足・レート制限では停止するため、原因を確認して再開してください。</div>
           </section>
 
@@ -447,7 +450,7 @@
             <li><code>{A|B|C}</code>: 直接書いた候補からランダムに1つ選択します。</li>
             <li><code>__name__</code> / <code>__folder/name__</code>: ファイルから選択します。</li>
             <li><code>__file/key__</code>: YAML / JSONのキーから選択します。</li>
-            <li><code>[SEQ:__name__]</code>: 連続生成で候補を順番に使います。</li>
+            <li><code>[SEQ:__name__]</code>: 候補を順番に使います。</li>
             <li><code>[SEQ*:__name__]</code>: 候補の中に参照が複数ある場合に、全組み合わせを順番に使います。</li>
             </ul>
             <p>ファイルは「編集」へ切り替えると内容を修正・保存できます。外部のテキストエディタも使えます。TXTの空行・<code>#</code>行は無視され、<code>CHAR:</code>行は展開後にキャラクタープロンプトへ取り込まれます。</p>
@@ -585,7 +588,7 @@
             <div class="gallery">
             <div>
             <h4>一般</h4>
-            <img src="images/012.webp" width="1129" height="1187" loading="lazy" alt="一般設定" />
+            <img src="images/012.webp" width="1128" height="1204" loading="lazy" alt="一般設定" />
             </div>
             <div>
             <h4>画像・履歴</h4>
