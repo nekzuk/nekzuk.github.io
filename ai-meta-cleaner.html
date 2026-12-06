@@ -131,7 +131,7 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="index.html" aria-label="nekzuk Software home"><img src="assets/favicons/icon.svg" width="29" height="29" alt=""><span>nekzuk Software</span></a>
-    <nav class="main-nav" aria-label="Main navigation"><a href="index.html#products">Products</a><a href="#support">Support</a></nav>
+    <nav class="main-nav" aria-label="Main"><a href="index.html#products">Products</a><a href="#support">Support</a></nav>
     <div class="utilities">
       <nav class="locale" aria-label="Language"><span aria-current="true">English</span><span class="slash" aria-hidden="true">/</span><a href="ai-meta-cleaner_j.html" lang="ja" aria-label="Japanese product page">日本語</a></nav>
       <button class="theme-toggle site-theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" hidden>
@@ -145,8 +145,7 @@
   <div class="wrap">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <div class="product-identity"><img src="assets/icons/optimized/app3_128.webp" width="58" height="58" alt=""><div><p class="product-name"><span class="product-name-base">AI Meta Cleaner</span></p><p class="product-edition">Image metadata removal</p></div></div>
-        <h1 id="hero-title">Before sharing,<br><em>remove embedded data.</em></h1>
+        <div class="product-identity"><img src="assets/icons/optimized/app3_128.webp" width="58" height="58" alt=""><div><h1 class="product-name" id="hero-title"><span class="product-name-base">AI Meta Cleaner</span></h1><p class="product-edition">Image metadata removal</p></div></div>
         <p class="hero-description">A free tool that removes image metadata and the generation info AI tools embed in images, in batches. Made for when you only need to strip the data, not edit the image. Supports PNG, JPEG, WebP, GIF, and TIFF on Windows.</p>
         <div class="hero-price"><strong>Free</strong><span>Windows 10 / 11</span></div>
         <div class="hero-actions"><a class="button primary" href="#download">Get it free</a><a class="button outline" href="#how-to">See how it works</a></div>
@@ -165,13 +164,13 @@
   <nav class="section-nav" aria-label="On this page"><div class="wrap section-nav-inner"><a href="#features">Features</a><a href="#how-to">How it works</a><a href="#requirements">Requirements</a><a href="#download">Download</a><a href="#updates">Updates</a></div></nav>
 
   <section class="wrap section features-section" id="features" aria-labelledby="features-title">
-    <div class="section-heading"><p class="eyebrow numbered"><span>Features</span></p><h2 id="features-title">Remove hidden data, all at once.</h2><p>Images can carry embedded capture and editing details as well as AI generation info. Remove it all before you share or publish.</p></div>
+    <div class="section-heading"><h2 class="numbered" id="features-title"><span>Features</span></h2><p>Images can carry embedded capture and editing details as well as AI generation info. Remove it all before you share or publish.</p></div>
     <div class="feature-grid">
       <article class="feature"><svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h10l6 6v10H4Z"/><path d="M14 4v6h6M9 13l6 6m0-6-6 6"/></svg><h3>Remove AI generation info</h3><p>Detects and removes generation info embedded in images automatically.</p>
         <ul class="feature-list"><li><strong>Automatic1111 (SD format)</strong><span>Generation info embedded in images</span></li><li><strong>NovelAI format</strong><span>Generation info embedded in images</span></li></ul></article>
       <article class="feature"><svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg><h3>Remove general metadata</h3><p>Works on non-AI images, too.</p>
         <ul class="feature-list"><li><strong>EXIF / XMP / ICC Profile, etc.</strong><span>Common metadata recorded by cameras and editing software</span></li></ul></article>
-      <article class="feature"><svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="13" height="13" rx="1.5"/><path d="M8 21h11a2 2 0 0 0 2-2V8"/></svg><h3>Process in bulk</h3><p>Handle large numbers of images at once.</p>
+      <article class="feature"><svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="13" height="13" rx="1.5"/><path d="M8 21h11a2 2 0 0 0 2-2V8"/></svg><h3>Process in bulk</h3><p>Process a whole folder at once.</p>
         <ul class="feature-list"><li><strong>Batch processing</strong><span>Drag &amp; drop files or folders; all supported files in a folder are loaded</span></li><li><strong>Command line (CLI)</strong><span>Also runs from the command line</span></li></ul></article>
     </div>
     <div class="capability-table">
@@ -181,23 +180,23 @@
   </section>
 
   <section class="section steps-section" id="how-to" aria-labelledby="how-to-title"><div class="wrap">
-    <div class="section-heading"><p class="eyebrow numbered"><span>How it works</span></p><h2 id="how-to-title">Drag, drop, and start.</h2></div>
+    <div class="section-heading"><h2 class="numbered" id="how-to-title"><span>How it works</span></h2></div>
     <ol class="steps-row steps-2"><li><span class="step-number">1</span><div><h3>Add images</h3><p>Drag &amp; drop image files or folders containing images.</p></div></li><li><span class="step-number">2</span><div><h3>Start processing</h3><p>Click “Start Processing” to remove the metadata.</p></div></li></ol>
   </div></section>
 
-  <section class="wrap section requirements-section" id="requirements" aria-labelledby="requirements-title"><div class="split-heading"><div><p class="eyebrow numbered"><span>Requirements</span></p><h2 id="requirements-title">Check your PC.</h2></div><div class="specifications"><dl><div><dt>OS</dt><dd>Windows 10 / 11 <small>64bit</small></dd></div><div><dt>Memory</dt><dd>8 GB or more recommended</dd></div><div><dt>Application size</dt><dd>50 MB or less</dd></div></dl></div></div></section>
+  <section class="wrap section requirements-section" id="requirements" aria-labelledby="requirements-title"><div class="split-heading"><div><h2 class="numbered" id="requirements-title"><span>Requirements</span></h2></div><div class="specifications"><dl><div><dt>OS</dt><dd>Windows 10 / 11 <small>64bit</small></dd></div><div><dt>Memory</dt><dd>8 GB or more recommended</dd></div><div><dt>Application size</dt><dd>50 MB or less</dd></div></dl></div></div></section>
 
-  <section class="purchase-section" aria-labelledby="download-title"><div class="wrap"><div class="section-heading"><p class="eyebrow numbered" id="download-title" role="heading" aria-level="2"><span>Download</span></p></div>
+  <section class="purchase-section" aria-labelledby="download-title"><div class="wrap"><div class="section-heading"><h2 class="numbered" id="download-title"><span>Download</span></h2></div>
     <article class="download-panel" id="download"><div><div class="purchase-kicker">v1.30 · Windows 10 / 11</div><div class="product-price-line"><h3>AI Meta Cleaner</h3><strong>Free</strong></div><p class="purchase-description">Download it free from Payhip.</p></div><div class="purchase-options"><div><a class="button primary" href="https://payhip.com/buy?link=LdoFB" target="_blank" rel="noopener">Get it free <span aria-hidden="true">↗</span></a></div></div></article>
   </div></section>
 
-  <section class="wrap section updates-section" id="updates" aria-labelledby="updates-title"><div class="split-heading"><div><h2 class="eyebrow numbered" id="updates-title"><span>Updates</span></h2><p class="section-description">Latest version <strong>v1.30</strong><br>Released Oct 24, 2026</p></div><div class="update-content"><h3>Improved processing speed and interface.</h3><ul class="release-items"><li>Improved processing speed</li><li>Updated appearance and displayed information</li><li>Bug fixes</li></ul><div class="update-links"><a class="text-link" href="https://note.com/nekzuk/n/n832dfd92b5e3?hl=en" target="_blank" rel="noopener">Read the release notes ↗</a></div><details class="history"><summary>Version history</summary><ul class="history-list">
+  <section class="wrap section updates-section" id="updates" aria-labelledby="updates-title"><div class="split-heading"><div><h2 class="numbered" id="updates-title"><span>Updates</span></h2><p class="section-description">Latest version <strong>v1.30</strong><br>Released Oct 24, 2026</p></div><div class="update-content"><h3>Improved processing speed and interface.</h3><ul class="release-items"><li>Improved processing speed</li><li>Updated appearance and displayed information</li><li>Bug fixes</li></ul><div class="update-links"><a class="text-link" href="https://note.com/nekzuk/n/n832dfd92b5e3?hl=en" target="_blank" rel="noopener">Read the release notes ↗</a></div><details class="history"><summary>Version history</summary><ul class="history-list">
               <li><div class="history-row"><span class="history-version">v1.30</span><time class="history-date" datetime="2026-10-24">2026-10-24</time><a class="history-link" href="https://note.com/nekzuk/n/n832dfd92b5e3?hl=en" rel="noopener" target="_blank">Details ↗</a></div></li>
               <li><div class="history-row"><span class="history-version">v1.20</span><time class="history-date" datetime="2026-06-18">2026-06-18</time><a class="history-link" href="https://note.com/nekzuk/n/nbef627746c4b?hl=en" rel="noopener" target="_blank">Details ↗</a></div></li>
               <li><div class="history-row"><span class="history-version">v1.00 – v1.10</span><time class="history-date" datetime="2025-11-07">2025-11-07</time><a class="history-link" href="https://note.com/nekzuk/n/n70c0d33d4488?hl=en" rel="noopener" target="_blank">Details ↗</a></div></li>
             </ul></details></div></div></section>
 
-  <aside class="wrap companion"><img src="assets/icons/optimized/app4_128.webp" width="64" height="64" alt=""><div><p class="eyebrow">Choose by purpose</p><h2>Want smaller files that keep generation info? Use Meta Converter.</h2><p>To convert and compress images to PNG, JPEG, or WebP while keeping their generation info, use Meta Converter.</p></div><a class="text-link" href="meta-converter.html">Explore Meta Converter <span aria-hidden="true">→</span></a></aside>
+  <aside class="wrap companion"><img src="assets/icons/optimized/app4_128.webp" width="64" height="64" alt=""><div><h2>AI Meta Cleaner or Meta Converter?</h2><p>To convert and compress images to PNG, JPEG, or WebP while keeping their generation info, use Meta Converter.</p></div><a class="text-link" href="meta-converter.html">Explore Meta Converter <span aria-hidden="true">→</span></a></aside>
 
 </main>
 <footer class="site-footer" id="support"><div class="wrap"><div class="footer-top"><div><a class="brand" href="index.html"><img src="assets/favicons/icon.svg" width="29" height="29" alt=""><span>nekzuk Software</span></a><p>Desktop software for image and video creators.</p></div><nav aria-label="Contact"><a class="protected-email" data-email-domain="gmail.com" data-email-label="Email ↗" data-email-user="nekzuk.software" href="index.html#support">Email ↗</a><a href="https://payhip.com/nekzuk/contact" target="_blank" rel="noopener">Payhip ↗</a><a href="https://x.com/Synekzuk_AI" target="_blank" rel="noopener">X ↗</a></nav></div><div class="footer-bottom"><span>© 2024–2026 nekzuk Software</span><nav aria-label="Site policies"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></nav></div></div></footer>

@@ -3,7 +3,7 @@
    patterns those pages need (landscape UI screenshots, hero video, requirement note). */
 
 /* Hero video (same look as AutoMosaic Video; behavior from assets/js/automosaic-video.js). */
-.hero-video-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px;font-size:12px;font-weight:650}
+.hero-video-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px;font-size:12px;font-weight:700}
 .hero-video-heading span{color:var(--secondary);font-weight:400}
 .youtube-stage{position:relative;width:100%;aspect-ratio:16 / 9;min-height:202px;overflow:hidden;border:1px solid var(--line);border-radius:7px;background:#081529}
 .youtube-poster{display:block;position:absolute;inset:0;color:white}
@@ -13,14 +13,14 @@
 .video-play svg{margin-left:4px}
 .youtube-poster:hover .video-play{transform:translate(-50%,-50%) scale(1.07)}
 .youtube-poster:focus-visible{outline-offset:-5px}
-.video-play-label{position:absolute;z-index:1;bottom:14px;left:0;right:0;text-align:center;font-size:13px;font-weight:650;color:#fff}
+.video-play-label{position:absolute;z-index:1;bottom:14px;left:0;right:0;text-align:center;font-size:13px;font-weight:700;color:#fff}
 .youtube-stage iframe{width:100%;height:100%;position:absolute;inset:0;border:0}
 .video-caption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-top:13px;font-size:12px}
 .video-caption a{white-space:nowrap}
 
 /* Keep the original NAI text column beside the larger video.
    The 20px desktop gutters can reclaim 28px per side from the standard 48px. */
-@media (min-width:1200px) {
+@media (width >= 1200px) {
   html[data-product="nai-smart-studio"] .wrap {
     width:min(1224px,calc(100% - 40px));
   }
@@ -30,12 +30,12 @@
     justify-content:space-between;
   }
 }
-@media (min-width:1500px) {
+@media (width >= 1500px) {
   html[data-product="nai-smart-studio"] .hero { --original-column-gap:84px; }
 }
 
 /* A prerequisite that must be seen before buying (e.g. a third-party subscription). */
-.hero-requirement{display:flex;gap:10px;align-items:flex-start;margin-top:20px;padding:12px 14px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:5px;background:var(--surface);font-size:13px;line-height:1.8}
+.hero-requirement{display:flex;gap:10px;align-items:flex-start;margin-top:20px;padding:12px 14px;border:1px solid var(--line);border-radius:5px;background:var(--surface);font-size:13px;line-height:1.8}
 .hero-requirement svg{flex:none;width:18px;height:18px;margin-top:3px;color:var(--accent)}
 .hero-requirement strong{font-weight:700}
 .hero-requirement+.hero-price{margin-top:20px}
@@ -61,15 +61,15 @@
 .trial-limitation::before{content:'※'!important}
 html[lang="en"] .trial-limitation::before{content:'*'!important}
 
-@media (max-width:1100px){
+@media (width <= 1100px){
   .wide-preview .workflow-grid{gap:40px}
 }
-@media (max-width:800px){
+@media (width <= 800px){
   .wide-preview .workflow-grid{grid-template-columns:1fr;gap:24px}
   .wide-preview .app-preview{max-width:620px}
   .feature-all{grid-template-columns:1fr}
 }
-@media (max-width:600px){
+@media (width <= 600px){
   .video-play{width:52px;height:52px}
   .video-play-label{bottom:12px;font-size:12px}
   .hero-requirement{font-size:12px;padding:11px 12px}
@@ -87,18 +87,18 @@ html[data-product="ai-paint-cleaner"] .sample-tabs{flex-wrap:wrap}
 /* Feature groups list every function (no disclosure), so nothing is repeated below. */
 .feature-list{grid-column:1 / -1;list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--line)}
 .feature-list li{padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.7}
-.feature-list strong{display:block;font-weight:650}
+.feature-list strong{display:block;font-weight:700}
 .feature-list span{display:block;margin-top:2px;font-size:12px;color:var(--secondary)}
 .official-features{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;align-items:start;margin-top:30px;padding:22px 26px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
 .official-features h3{font-size:15px;line-height:1.7}
 .official-features ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 30px;margin:0;padding-left:18px;font-size:13px;line-height:1.8}
 .features-section .official-features+.capability-table{margin-top:16px}
 .feature-note{margin-top:18px;font-size:12px;color:var(--secondary)}
-@media (max-width:800px){
+@media (width <= 800px){
   .official-features{grid-template-columns:1fr;gap:12px}
   .official-features h3 br{display:none}
 }
-@media (max-width:600px){
+@media (width <= 600px){
   .official-features{padding:18px 18px}
   .official-features ul{grid-template-columns:1fr;font-size:12px}
   .feature-list li{font-size:13px}
@@ -112,18 +112,18 @@ html[data-product="ai-paint-cleaner"] .sample-tabs{flex-wrap:wrap}
 .sample-card img{width:100%;height:100%;object-fit:contain}
 .sample-card .expand-icon{right:8px;bottom:8px;width:26px;height:26px}
 .sample-card figcaption{padding-top:10px;font-size:12px;line-height:1.7}
-.sample-card figcaption strong{display:block;font-size:14px;font-weight:650}
+.sample-card figcaption strong{display:block;font-size:14px;font-weight:700}
 .sample-card figcaption span{color:var(--secondary)}
-@media (max-width:800px){.sample-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}}
-@media (max-width:600px){.sample-gallery{grid-template-columns:1fr}}
+@media (width <= 800px){.sample-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}}
+@media (width <= 600px){.sample-gallery{grid-template-columns:1fr}}
 
 /* Two kinds of inpainting, compared side by side. */
 .inpaint-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px;margin-top:34px}
 .inpaint-modes-head{grid-column:1 / -1}
 .inpaint-modes-head h3{font-size:19px}
 .inpaint-modes-head p{margin-top:6px;font-size:13px;color:var(--secondary)}
-.inpaint-mode{padding:22px 24px;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:6px;background:var(--surface)}
-.inpaint-mode-kicker{font-size:12px;font-weight:650;color:var(--accent)}
+.inpaint-mode{padding:22px 24px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.inpaint-mode-kicker{font-size:12px;font-weight:700;color:var(--accent)}
 .inpaint-mode h4{margin:2px 0 12px;font-size:20px;line-height:1.5}
 .inpaint-mode dl{margin:0;border-top:1px solid var(--line)}
 .inpaint-mode dl>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.7}
@@ -133,8 +133,8 @@ html[data-product="ai-paint-cleaner"] .sample-tabs{flex-wrap:wrap}
 .inpaint-mode dd small{display:block;margin:2px 0 4px;font-size:12px;color:var(--secondary)}
 .inpaint-mode dd small:last-child{margin-bottom:0}
 .inpaint-modes+.capability-table{margin-top:24px}
-@media (max-width:800px){.inpaint-modes{grid-template-columns:1fr}}
-@media (max-width:600px){.inpaint-mode{padding:18px}.inpaint-mode dl>div{grid-template-columns:86px minmax(0,1fr)}.inpaint-modes-head h3{font-size:17px}}
+@media (width <= 800px){.inpaint-modes{grid-template-columns:1fr}}
+@media (width <= 600px){.inpaint-mode{padding:18px}.inpaint-mode dl>div{grid-template-columns:86px minmax(0,1fr)}.inpaint-modes-head h3{font-size:17px}}
 
 /* Small tools (Frame Craft / Meta Converter / AI Meta Cleaner):
    the application screenshot is the hero visual, so "how to use" is a compact row of steps. */
@@ -154,7 +154,7 @@ html[data-product="ai-paint-cleaner"] .sample-tabs{flex-wrap:wrap}
 .support-cards-head{grid-column:1 / -1}
 .support-cards-head h3{font-size:19px}
 .support-cards-head p{margin-top:6px;font-size:13px;color:var(--secondary)}
-.support-card{padding:20px 22px;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:6px;background:var(--surface)}
+.support-card{padding:20px 22px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
 .support-card h4{margin:0 0 10px;font-size:17px;line-height:1.5}
 .support-card dl{margin:0;border-top:1px solid var(--line)}
 .support-card dl>div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.7}
@@ -171,17 +171,17 @@ html[data-product="ai-paint-cleaner"] .sample-tabs{flex-wrap:wrap}
 .download-panel .purchase-options{margin-top:0}
 .download-panel .purchase-options .button{gap:16px}
 
-@media (max-width:1100px){
+@media (width <= 1100px){
   .download-panel .purchase-options{grid-template-columns:1fr 1fr}
 }
-@media (max-width:800px){
+@media (width <= 800px){
   .hero-ui{max-width:620px;width:100%;margin-inline:auto}
   .steps-row,.steps-row.steps-2{grid-template-columns:1fr;gap:0}
   .steps-row li+li{border-top:0}
   .support-cards{grid-template-columns:1fr}
   .download-panel{grid-template-columns:1fr}
 }
-@media (max-width:600px){
+@media (width <= 600px){
   .hero-ui .ui-image img{max-height:380px}
   .steps-row li{padding:12px 0}
   .steps-row h3{font-size:15px}

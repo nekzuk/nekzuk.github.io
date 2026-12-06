@@ -31,7 +31,7 @@
   --border-color: #334155;
   --accent-color: #b6a5f2;
   --accent-soft: #28263d;
-  --code-color: #d4c9fb; --page-background: radial-gradient(ellipse at 20% 0%,rgba(139,128,202,.07),transparent 60%) fixed var(--bg-color);
+  --code-color: #d4c9fb; --page-background: radial-gradient(ellipse at 20% 0%,rgb(139 128 202 / .07),transparent 60%) fixed var(--bg-color);
   --scroll-thumb: #3b4a63;
 }
 @media (prefers-color-scheme: dark) {
@@ -40,7 +40,7 @@
     --bg-color: #172238; --surface: #223047; --sidebar-bg: #172238; --panel-bg: #1c2940;
     --text-color: #f1f5f9; --heading-color: #f1f5f9; --muted-color: #cbd5e1;
     --border-color: #334155; --accent-color: #b6a5f2; --accent-soft: #28263d;
-    --code-color: #d4c9fb; --page-background: radial-gradient(ellipse at 20% 0%,rgba(139,128,202,.07),transparent 60%) fixed var(--bg-color); --scroll-thumb: #3b4a63;
+    --code-color: #d4c9fb; --page-background: radial-gradient(ellipse at 20% 0%,rgb(139 128 202 / .07),transparent 60%) fixed var(--bg-color); --scroll-thumb: #3b4a63;
   }
 }
 
@@ -242,7 +242,7 @@ a {
 
 h1 {
   font-size: 2rem;
-  font-weight: 750;
+  font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.4;
   margin-bottom: 1rem;
@@ -367,7 +367,7 @@ img.screenshot {
   border-radius: 6px;
   border: 1px solid var(--border-color);
   margin: 1rem 0;
-  box-shadow: 0 3px 14px rgba(32, 38, 46, 0.08);
+  box-shadow: 0 3px 14px rgb(32 38 46 / 0.08);
   background-color: var(--surface);
 }
 
@@ -433,7 +433,7 @@ img.screenshot {
   transform: translateX(-2px);
 }
 
-@media (max-width: 1100px) {
+@media (width <= 1100px) {
   .content-scroll {
     padding: 30px 24px;
   }
@@ -448,7 +448,7 @@ img.screenshot {
   }
 }
 
-@media (max-width: 780px) {
+@media (width <= 780px) {
   .sidebar {
     position: fixed;
     z-index: 1000;
@@ -460,7 +460,7 @@ img.screenshot {
     transition:
       transform 0.2s ease,
       visibility 0.2s ease;
-    box-shadow: 8px 0 24px rgba(0, 0, 0, 0.25);
+    box-shadow: 8px 0 24px rgb(0 0 0 / 0.25);
   }
 
   .sidebar.is-open {
@@ -485,7 +485,7 @@ img.screenshot {
     visibility: hidden;
     opacity: 0;
     pointer-events: none;
-    background-color: rgba(0, 0, 0, 0.62);
+    background-color: rgb(0 0 0 / 0.62);
     transition:
       opacity 0.2s ease,
       visibility 0.2s ease;
@@ -528,7 +528,7 @@ img.screenshot {
   }
 }
 
-@media (max-width: 480px) {
+@media (width <= 480px) {
   .site-controls {
     width: 100%;
     justify-content: flex-end;
@@ -614,7 +614,7 @@ pre .r {
   border-radius: 6px;
   background: var(--accent-color);
   color: var(--bg-color);
-  font-weight: 650;
+  font-weight: 700;
   text-decoration: none;
 }
 

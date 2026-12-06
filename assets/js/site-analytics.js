@@ -90,12 +90,11 @@
   }
 
   document.addEventListener("click", function (event) {
-    var target = event.target;
-    if (!target || typeof target.closest !== "function") {
+    if (!(event.target instanceof Element)) {
       return;
     }
 
-    var link = target.closest("a[href]");
+    var link = event.target.closest("a[href]");
     if (!link || typeof window.gtag !== "function") {
       return;
     }

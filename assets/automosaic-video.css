@@ -7,7 +7,6 @@
 .video-hero .edition-switch-options { gap: 5px; }
 .video-hero .edition-switch-options > * { font-size: 12px; }
 .video-heading { margin-bottom: 18px; }
-.video-heading .eyebrow { margin-bottom: 0; }
 .youtube-stage { position: relative; width: 100%; aspect-ratio: 16 / 9; min-height: 202px; overflow: hidden; border: 1px solid var(--line); border-radius: 7px; background: #081529; }
 .youtube-poster { display: block; position: absolute; inset: 0; color: white; }
 .youtube-poster > img { width: 100%; height: 100%; object-fit: contain; }
@@ -16,7 +15,7 @@
 .video-play svg { margin-left: 4px; }
 .youtube-poster:hover .video-play { transform: translate(-50%, -50%) scale(1.07); }
 .youtube-poster:focus-visible { outline-offset: -5px; }
-.video-play-label { position: absolute; z-index: 1; bottom: 14px; left: 0; right: 0; text-align: center; font-size: 13px; font-weight: 650; color: #fff; }
+.video-play-label { position: absolute; z-index: 1; bottom: 14px; left: 0; right: 0; text-align: center; font-size: 13px; font-weight: 700; color: #fff; }
 .youtube-stage iframe { width: 100%; height: 100%; position: absolute; inset: 0; border: 0; }
 .video-caption { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; margin-top: 13px; font-size: 12px; }
 .video-caption a { white-space: nowrap; }
@@ -78,21 +77,19 @@
 .video-result-meta .video-result-sample-condition { grid-column: 1 / -1; }
 .video-result-meta > div + div { margin-top: 4px; }
 .video-result-meta dt { white-space: nowrap; }
-.video-result-meta dd { margin: 0; font-size: 13px; font-weight: 650; color: var(--ink); white-space: nowrap; text-align: right; }
+.video-result-meta dd { margin: 0; font-size: 13px; font-weight: 700; color: var(--ink); white-space: nowrap; text-align: right; }
 .video-result-meta dd small { display: block; font-size: 12px; font-weight: 400; line-height: 1.6; color: var(--secondary); }
 .video-result-stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0; margin: 6px 0 0; border-bottom: 1px solid var(--line); }
 .video-result-stat { display: flex; flex-direction: column; min-width: 0; padding: 6px 8px; }
 .video-result-stat + .video-result-stat { border-left: 1px solid var(--line); }
-.video-result-stat dt { font-size: 14px; font-weight: 650; line-height: 1.65; color: var(--ink); }
+.video-result-stat dt { font-size: 14px; font-weight: 700; line-height: 1.65; color: var(--ink); }
 .video-result-stat dt > span { display: inline-block; max-width: 100%; padding: 1px 4px; border-radius: 3px; background: var(--video-result-blue); }
 .video-result-stat.missed dt > span, .video-result-stat.extra dt > span { background: var(--video-result-amber); }
 .video-result-stat dd { display: flex; align-items: baseline; align-content: flex-start; flex-wrap: wrap; gap: 5px 7px; margin: 5px 0 0; line-height: 1.4; }
 .video-result-stat strong { font-size: 26px; font-weight: 700; letter-spacing: -.5px; line-height: 1.25; white-space: nowrap; color: var(--ink); }
 .video-result-stat strong span { font-size: 14px; font-weight: 600; margin-left: 2px; }
 .video-result-stat small { font-size: 12px; color: var(--secondary); white-space: nowrap; }
-@supports (grid-template-rows: subgrid) {
-  .video-result-stat { display: grid; grid-template-rows: subgrid; grid-row: span 2; }
-}
+.video-result-stat { display: grid; grid-template-rows: subgrid; grid-row: span 2; }
 .video-result-notes { display: grid; gap: 8px; margin-top: 14px; }
 .video-result-note { color: var(--secondary); font-size: 12px; line-height: 1.9; margin: 0; }
 .video-results .external-sample-block { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 16px; margin-top: 20px; padding: 17px 0; border-block: 1px solid var(--line); }
@@ -108,14 +105,14 @@
 html[lang="en"] .video-hero h1 { line-height: 1.4; }
 html[lang="en"] .trial-limitation::before { content: '*' !important; }
 html[lang="en"] .format-notes p { grid-template-columns: 105px minmax(0,1fr); }
-@media (max-width:1100px) {
+@media (width <= 1100px) {
   .video-hero { gap: 32px; }
   .video-hero h1 { font-size: 33px; }
   .video-hero .product-name { font-size: 22px; }
   .video-caption { flex-wrap: wrap; gap: 4px 12px; }
   .example-grid, .workflow-grid { gap: 36px; }
 }
-@media (max-width:800px) {
+@media (width <= 800px) {
   .video-hero { grid-template-columns: 1fr; gap: 30px; padding-bottom: 40px; }
   .video-hero .hero-copy, .video-hero .hero-visual { max-width: none; }
   .video-hero h1 { font-size: 38px; }
@@ -131,14 +128,13 @@ html[lang="en"] .format-notes p { grid-template-columns: 105px minmax(0,1fr); }
   .workflow-copy .steps { margin-bottom: 14px; }
   .requirements-section { padding-top: 15px; }
 }
-@media (max-width:600px) {
+@media (width <= 600px) {
   .video-hero { padding-block: 26px 28px; }
   .video-hero h1 { font-size: clamp(22px,6.7vw,36px); }
   .video-hero .hero-description { font-size: 14px; }
   .video-hero .product-name { font-size: clamp(20px,5.5vw,24px); }
   .video-hero .edition-switch-options { grid-template-columns: 1fr 1fr; }
   .video-hero .edition-switch-options > * { font-size: 12px; }
-  .video-heading .eyebrow { font-size: 12px; }
   .video-play { width: 52px; height: 52px; }
   .video-play-label { bottom: 12px; font-size: 12px; }
   .video-caption { font-size: 12px; }
@@ -184,12 +180,12 @@ html[lang="en"] .format-notes p { grid-template-columns: 105px minmax(0,1fr); }
   .video-results .external-sample-block { margin-top: 17px; padding: 14px 0; }
   html[lang="en"] .format-notes p { grid-template-columns: 1fr; }
 }
-@media (max-width:360px) {
+@media (width <= 360px) {
   .purchase-options { grid-template-columns: 1fr; gap: 14px; }
   .video-result-stat dd { display: block; }
   .video-result-stat small { display: block; margin-top: 3px; }
 }
-@media (min-width:1101px) {
+@media (width > 1100px) {
   .video-results-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .video-result-panel:only-child { grid-column: 1 / -1; }
 }
@@ -198,10 +194,10 @@ html[lang="en"] .format-notes p { grid-template-columns: 105px minmax(0,1fr); }
 .gif-poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #111; }
 .gif-placeholder { position: relative; z-index: 1; background: color-mix(in srgb, var(--surface) 90%, transparent); border-radius: 7px; box-shadow: 0 6px 24px rgb(0 0 0 / .18); }
 .gif-result { z-index: 2; }
-@media (max-width: 600px) { .gif-placeholder .gif-mark { display: none; } .gif-placeholder { padding: 12px 14px; } .gif-load { margin-top: 10px; } .gif-size { margin-top: 6px; } }
+@media (width <= 600px) { .gif-placeholder .gif-mark { display: none; } .gif-placeholder { padding: 12px 14px; } .gif-load { margin-top: 10px; } .gif-size { margin-top: 6px; } }
 
 /* Anime and live-action result cards side by side. */
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .video-results-grid:has(> .video-result-panel + .video-result-panel) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .video-results-grid .video-result-panel { max-width: none; }
 }

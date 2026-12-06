@@ -20,25 +20,20 @@
 
   const dialog = document.querySelector('.image-dialog');
   const dialogImage = dialog.querySelector('img');
-  let previousOverflow = '';
-  if (typeof dialog.showModal === 'function') {
-    document.querySelectorAll('[data-zoom]').forEach(link => {
-      link.addEventListener('click', event => {
-        event.preventDefault();
-        dialogImage.src = link.href;
-        dialogImage.alt = link.querySelector('img').alt;
-        document.getElementById('image-dialog-title').textContent = link.dataset.zoomTitle;
-        previousOverflow = document.body.style.overflow;
-        document.body.style.overflow = 'hidden';
-        dialog.showModal();
-      });
+  document.querySelectorAll('[data-zoom]').forEach(link => {
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      dialogImage.src = link.href;
+      dialogImage.alt = link.querySelector('img').alt;
+      document.getElementById('image-dialog-title').textContent = link.dataset.zoomTitle;
+      dialog.showModal();
     });
-    dialog.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
-    dialog.addEventListener('click', event => {
-      if (event.target !== dialog) return;
-      const box = dialog.getBoundingClientRect();
-      if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) dialog.close();
-    });
-    dialog.addEventListener('close', () => { document.body.style.overflow = previousOverflow; });
-  }
+  });
+  dialog.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
+  // Close when the backdrop (outside the dialog box) is clicked.
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const box = dialog.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) dialog.close();
+  });
 })();
