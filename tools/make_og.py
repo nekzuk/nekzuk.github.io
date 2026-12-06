@@ -5,8 +5,10 @@
     python tools/make_og.py                     # 全製品
     python tools/make_og.py nai-smart-studio    # 指定した製品だけ
 
-画像の文言はページ本文に合わせています（キャッチコピー = 各ページの h1）。
-ページの h1 を変えたら下の P も直して作り直してください。
+製品名の下の一文は、トップページの製品カードのラベル（.product-label）と同じ文言です。
+ラベルを変えたら下の P も直して作り直してください。
+2行目（\n の後ろ）は小さめのグレーで、検出対象・主な機能・対応形式などの補足を入れます。
+R18版はタイムラインに表示されるため、部位名は書かず「成人向け」と用途で表します。
 フッターの対応OS（「Windows 10 / 11」など）は tools/platforms.json から読みます。
 Mac 対応にしたら、platforms.py の実行と合わせてこのスクリプトも実行してください。
 トップページ用の画像は make_og_home.py です。
@@ -39,26 +41,35 @@ def font(size, w='Bold'):
     return f
 
 
-# slug: icon, name, (edition ja, en) or None, (h1 ja, h1 en) with the page's line break
+# slug: icon, name, (edition ja, en) or None, (label ja, label en) as on the top page's product cards
 P = {
     'automosaic': ('app_general.png', 'AutoMosaic', ('一般版', 'General'),
-                   ('画像をまとめて、\n自動でモザイク。', 'Automatically apply mosaic\nto image batches.')),
+                   ('画像の自動モザイク処理\n人物・顔・目・文字・ナンバープレートを検出',
+                    'Automatic image mosaicing\nDetects people, faces, eyes, text, and license plates')),
     'automosaic-r18': ('app_R18.png', 'AutoMosaic', ('R18版', 'R18'),
-                       ('画像をまとめて、\n自動でモザイク。', 'Automatically apply mosaic\nto image batches.')),
+                       ('画像の自動モザイク処理\n成人向けイラスト・実写画像のモザイク処理',
+                        'Automatic image mosaicing\nFor adult illustrations and photos')),
     'automosaic-video': ('app_video_general.jpg', 'AutoMosaic Video', ('一般版', 'General'),
-                         ('動く対象を追って、\n自動でモザイク。', 'Follow moving subjects.\nApply mosaic automatically.')),
+                         ('動画の自動モザイク処理\n人物・顔・目・文字・ナンバープレートを検出・追跡',
+                          'Automatic video mosaicing\nDetects and tracks people, faces, eyes, text, and plates')),
     'automosaic-video-r18': ('app_video_R18.jpg', 'AutoMosaic Video', ('R18版', 'R18'),
-                             ('動く対象を追って、\n自動でモザイク。', 'Follow moving subjects.\nApply mosaic automatically.')),
+                             ('動画の自動モザイク処理\n成人向け動画・アニメーションのモザイク処理',
+                              'Automatic video mosaicing\nFor adult videos and animations')),
     'ai-paint-cleaner': ('app2.png', 'AI Paint Cleaner', None,
-                         ('画像の気になるところを、\nひとつのアプリで整える。', 'Fix the details,\nall in one app.')),
+                         ('画像の編集・仕上げ\nAIインペイント・AI補正・背景除去・タグ生成',
+                          'Image editing & finishing\nAI inpainting, AI correction, background removal, and tagging')),
     'nai-smart-studio': ('app_nai.png', 'NAI Smart Studio', None,
-                         ('生成から管理まで、\nひとつのアプリで。', 'From generation to prompts,\nall in one app.')),
+                         ('NovelAI画像生成支援\n連続生成・プロンプト検索・Tagger',
+                          'NovelAI workflow tools\nBatch generation, prompt search, and Tagger')),
     'ai-meta-cleaner': ('app3.png', 'AI Meta Cleaner', ('無料', 'Free'),
-                        ('公開前に、\n埋め込み情報を除去。', 'Before sharing,\nremove embedded data.')),
+                        ('画像メタデータ削除\nPNG・JPEG・WebP・GIF・TIFFに対応',
+                         'Image metadata removal\nSupports PNG, JPEG, WebP, GIF, and TIFF')),
     'meta-converter': ('app4.png', 'Meta Converter', None,
-                       ('生成情報を残して、\n軽く。', 'Smaller files.\nKeep generation info.')),
+                       ('メタデータ維持画像変換\n生成情報を残したままPNG・JPEG・WebPに変換',
+                        'Metadata-preserving image conversion\nConverts to PNG, JPEG, or WebP and keeps generation info')),
     'frame-craft': ('app5.png', 'Frame Craft', None,
-                    ('動画から、\n欲しい画像を。', 'Get the frames\nyou need.')),
+                    ('動画フレーム抽出・変換\nフレーム・秒間隔での抽出、GIF・WebPアニメ変換',
+                     'Video frame extraction & conversion\nExtract by frame or second, convert to GIF or WebP')),
 }
 
 
@@ -98,10 +109,14 @@ def card(slug, lang):
     while d.textlength(name, font=nf) > maxw:
         nf = font(nf.size - 2, 'Bold')
     cf = font(38 if lang == 'ja' else 36, 'Medium')
-    lines = catch[li].split('\n')
-    while max(d.textlength(x, font=cf) for x in lines) > maxw:
+    label, *sub = catch[li].split('\n')
+    while d.textlength(label, font=cf) > maxw:
         cf = font(cf.size - 1, 'Medium')
-    block = int(nf.size * 1.25) + (66 if ed else 14) + len(lines) * int(cf.size * 1.5)
+    if sub:
+        sf = font(26 if lang == 'ja' else 25, 'Regular')
+        while d.textlength(sub[0], font=sf) > maxw:
+            sf = font(sf.size - 1, 'Regular')
+    block = int(nf.size * 1.25) + (66 if ed else 14) + int(cf.size * 1.5) + (int(sf.size * 1.5) if sub else 0)
     y = (H - block) // 2 - 16
     d.text((L, y - int(nf.size * 0.12)), name, font=nf, fill=(28, 26, 40))
     y += int(nf.size * 1.25)
@@ -114,9 +129,10 @@ def card(slug, lang):
         y += 66
     else:
         y += 14
-    for x in lines:
-        d.text((L, y), x, font=cf, fill=(62, 58, 84))
-        y += int(cf.size * 1.5)
+    d.text((L, y), label, font=cf, fill=(62, 58, 84))
+    y += int(cf.size * 1.5)
+    if sub:
+        d.text((L, y + 2), sub[0], font=sf, fill=(104, 100, 124))
 
     ff = font(24, 'Bold')
     d.text((L, H - 86), 'nekzuk Software', font=ff, fill=ACC)
