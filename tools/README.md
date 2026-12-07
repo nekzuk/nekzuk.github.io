@@ -38,5 +38,6 @@ python tools/make_og.py              # OGP 画像のフッターの対応OSも�
 
 - `python tools/make_og.py`：製品ページ用（`assets/og/<製品>_ja.png` / `_en.png`）。キャッチコピーは各ページの h1 と同じ。ページの h1 を変えたらスクリプト内の文言も直す。
 - `python tools/make_og_home.py`：トップページ・規約・プライバシー用（`assets/og/index_ja.png` / `_en.png`）。
+- note などは画像の左右を切って表示します（note は中央の約 926px 幅だけが見える）。そのためアイコンと文字は左右 160px より内側に収めています（`make_og.py` の `SIDE`、`make_og_home.py` の `M`）。幅に収まらない文言は文字が小さくなります。
 - Pillow と、Windows 標準のフォント（Noto Sans JP、游ゴシック）を使います。
 - X（旧Twitter）は画像を1週間ほどキャッシュするため、差し替えてもすぐには反映されないことがあります。

@@ -32,6 +32,9 @@ def os_label(slug, lang):
 
 NOTO = 'C:/Windows/Fonts/NotoSansJP-VF.ttf'
 W, H = 1200, 630
+# note などは画像の左右を切って表示する（note は中央の約 926px 幅だけが見える）。
+# アイコンと文字は左右 SIDE px より内側に収め、切られても欠けないようにする。
+SIDE = 160
 ACC = (97, 80, 165)
 
 
@@ -92,10 +95,10 @@ def card(slug, lang):
 
     # medium icon (about 70% of the previous simple version)
     ic = Image.open(os.path.join(root, 'assets', 'icons', icon)).convert('RGBA')
-    ic.thumbnail((224, 224), Image.LANCZOS)
+    ic.thumbnail((208, 208), Image.LANCZOS)
     if ic.getextrema()[3][0] == 255:
         ic = rounded(ic, 28)
-    ix = 104
+    ix = SIDE
     iy = (H - ic.height) // 2 - 16
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(sh).rounded_rectangle([ix + 4, iy + 16, ix + ic.width + 4, iy + ic.height + 16], 28, fill=(40, 30, 90, 80))
@@ -103,8 +106,8 @@ def card(slug, lang):
     bg.alpha_composite(ic, (ix, iy))
 
     d = ImageDraw.Draw(bg)
-    L = ix + 224 + 72
-    maxw = W - L - 64
+    L = ix + 208 + 56
+    maxw = W - SIDE - L
     nf = font(70, 'Bold')
     while d.textlength(name, font=nf) > maxw:
         nf = font(nf.size - 2, 'Bold')
