@@ -65,7 +65,7 @@ P = {
                         ('画像メタデータ削除\nPNG・JPEG・WebP・GIF・TIFFに対応',
                          'Image metadata removal\nSupports PNG, JPEG, WebP, GIF, and TIFF')),
     'meta-converter': ('app4.png', 'Meta Converter', None,
-                       ('メタデータ維持画像変換\n生成情報を残したままPNG・JPEG・WebPに変換',
+                       ('メタデータを保持した画像変換\nPNG・JPEG・WebPへ一括変換、生成情報はそのまま',
                         'Metadata-preserving image conversion\nConverts to PNG, JPEG, or WebP and keeps generation info')),
     'frame-craft': ('app5.png', 'Frame Craft', None,
                     ('動画フレーム抽出・変換\nフレーム・秒間隔での抽出、GIF・WebPアニメ変換',

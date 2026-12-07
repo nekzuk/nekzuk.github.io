@@ -32,8 +32,9 @@ img{display:block;object-fit:contain}
 [data-site-theme="dark"] .moon{display:none}
 [data-site-theme="dark"] .sun{display:block}
 .hero{display:grid;grid-template-columns:1.65fr 1fr;gap:72px;padding:66px 0 56px;align-items:center}
-h1{font-size:clamp(32px,3.8vw,48px);line-height:1.43;letter-spacing:-.03em;font-weight:700;margin-top:0}
-h1 span{color:var(--accent)}
+h1{font-size:clamp(32px,3.8vw,48px);line-height:1.43;letter-spacing:-.03em;font-weight:700;margin-top:0;text-wrap:balance}
+h1 span{display:inline-block}
+h1 em{font-style:normal;color:var(--accent)}
 .hero-copy{margin-top:21px;font-size:15px;line-height:1.95;color:var(--muted);max-width:560px}
 .arrow{font-family:Arial,sans-serif;font-weight:400;display:inline-block}
 .purpose-list{border-top:1px solid var(--line)}
@@ -58,9 +59,8 @@ h1 span{color:var(--accent)}
 .product-head{display:flex;align-items:center;gap:17px}
 .product-head>img{width:60px;height:60px;border-radius:12px}
 .product h3{font-size:24px;line-height:1.35;letter-spacing:-.5px;font-weight:700;overflow-wrap:anywhere}
-.product-label{font-size:12px;color:var(--muted);margin-top:4px}
+.product-label{font-size:14px;font-weight:600;line-height:1.6;margin-top:3px}
 .product-copy{margin-top:22px;font-size:15px;color:var(--muted);line-height:1.9}
-.product-copy strong{font-size:17px;color:var(--ink);display:block;font-weight:700;line-height:1.7;margin-bottom:5px}
 
 .edition-list{margin-top:23px;border-top:1px solid var(--line)}
 .edition{padding:15px 0;display:grid;grid-template-columns:30px 1fr auto;gap:12px;align-items:center;border-bottom:1px solid var(--line)}
@@ -85,12 +85,11 @@ h1 span{color:var(--accent)}
 .small-tools .product-head>img{width:48px;height:48px;border-radius:10px}
 .small-tools h3{font-size:20px;letter-spacing:-.5px}
 .small-tools .product-copy{font-size:14px;margin-top:21px}
-.small-tools .product-copy strong{font-size:16px}
 
 .small-tools .product-bottom{align-items:center;flex-wrap:wrap;gap:15px;margin-top:23px}
 .small-tools .links{width:100%;margin-left:0;justify-content:space-between}
 .small-tools .price{font-size:21px}
-.small-tools .product-label{font-size:12px}
+.small-tools .product-label{font-size:13px}
 .workflow{margin:2px 0 58px;padding:31px 35px;display:grid;grid-template-columns:1fr 1.05fr;gap:36px;align-items:center;background:var(--soft);border-radius:8px}
 .workflow h2{font-size:22px;line-height:1.65;letter-spacing:-.02em;margin-top:5px}
 .workflow p{font-size:13px;color:var(--muted);margin-top:9px}
@@ -141,7 +140,6 @@ h1 span{color:var(--accent)}
 :root[lang="en"] .hero-copy{max-width:510px;line-height:1.85}
 :root[lang="en"] .family-note{font-size:12px}
 
-:root[lang="en"] .product-copy strong{line-height:1.55}
 :root[lang="en"] .product-copy{line-height:1.8}
 @media (width >= 1450px) {
   .hero{padding-top:80px;padding-bottom:66px}
@@ -185,7 +183,6 @@ h1 span{color:var(--accent)}
   .product,.small-tools .product{padding:24px 21px}
   .product h3{font-size:23px}
   .product-copy{font-size:14px;margin-top:18px}
-  .product-copy strong{font-size:16px}
 
   .edition img{width:28px;height:28px}
   .edition-name{font-size:12px}
@@ -291,3 +288,7 @@ h1 span{color:var(--accent)}
 .product-os-label~span+span::before{content:"·";margin-right:10px;color:var(--muted)}
 .family-summary .product-os{margin:0;min-width:0}
 @media (width <= 760px){.product-os{margin-top:12px}}
+/* Pin the OS row to the bottom of the card text so it lines up across cards of different copy length. */
+.product-main{display:flex;flex-direction:column}
+.product-main .product-os{margin-top:auto;padding-top:16px}
+@media (width <= 760px){.product-main .product-os{padding-top:12px}}
