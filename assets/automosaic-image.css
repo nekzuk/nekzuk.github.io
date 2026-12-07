@@ -438,3 +438,14 @@ h2.numbered::before{counter-increment:section-number;content:counter(section-num
 .hero-copy h1.product-name{font-size:32px}
 main h2.numbered{font-size:24px;line-height:1.5;letter-spacing:-.02em}
 @media (width <= 600px){.hero-copy h1.product-name{font-size:clamp(22px,6.4vw,26px)}main h2.numbered{font-size:21px}}
+.purchase-options .button .button-label{font:inherit;white-space:nowrap}
+.purchase-options .button .button-note{display:inline;margin:0 0 0 1px;font-size:.78em;font-weight:400;color:inherit;opacity:.85}
+@media (width <= 520px){.purchase-options{grid-template-columns:1fr}}
+.purchase-options>div>small{text-align:center}
+/* 「できること」の各項目をカードで表示 */
+.feature-grid{gap:20px}
+.feature{padding:22px 20px 20px;background:var(--surface);border:1px solid var(--line);border-radius:7px}
+.feature:has(ul,dl){padding-bottom:8px}
+.feature p{word-break:auto-phrase}
+.feature .feature-list li:last-child{border-bottom:0}
+@media (width <= 600px){.feature{padding:17px 18px 15px}.feature:has(ul,dl){padding-bottom:4px}}

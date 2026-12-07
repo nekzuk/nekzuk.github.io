@@ -191,3 +191,4 @@ html[data-product="ai-paint-cleaner"] .sample-tabs{flex-wrap:wrap}
   .download-panel h3{font-size:22px}
   .download-panel .purchase-options .button{padding-inline:10px;font-size:12px;gap:10px}
 }
+@media (width <= 520px){.download-panel .purchase-options{grid-template-columns:1fr}}
