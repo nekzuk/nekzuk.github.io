@@ -25,7 +25,11 @@ for lang,tag,sub in [('ja','画像・動画制作のためのデスクトップ�
     for i,ic in enumerate(icons):
         im=Image.open(os.path.join(root,'assets/icons',ic)).convert('RGBA'); im.thumbnail((size,size),Image.LANCZOS)
         x=int(M+i*(size+gap)); 
-        sh=Image.new('RGBA',(W,H),(0,0,0,0)); ImageDraw.Draw(sh).rounded_rectangle([x,y+8,x+im.width,y+8+im.height],20,fill=(40,30,90,60)); sh=sh.filter(ImageFilter.GaussianBlur(10)); bg.paste(sh,(0,0),sh)
+        # 影はアイコンの形に合わせる（背景が透過の丸いアイコンには丸い影）。四角いアイコンは従来どおり角丸の影。
+        sh=Image.new('RGBA',(W,H),(0,0,0,0))
+        if im.getextrema()[3][0]==255: ImageDraw.Draw(sh).rounded_rectangle([x,y+8,x+im.width,y+8+im.height],20,fill=(40,30,90,60))
+        else: sh.paste((40,30,90,60),(x,y+8+(size-im.height)//2),im.getchannel('A').point(lambda v:255 if v>127 else 0))
+        sh=sh.filter(ImageFilter.GaussianBlur(10)); bg.paste(sh,(0,0),sh)
         bg.paste(im,(x,y+(size-im.height)//2),im)
     d.text((M,H-80),'nekzuk.com',font=font(24,True),fill=(120,116,140))
     bg.save(os.path.join(root,'assets/og',f'index_{lang}.png'),optimize=True)

@@ -100,8 +100,9 @@ def card(slug, lang):
         ic = rounded(ic, 28)
     ix = SIDE
     iy = (H - ic.height) // 2 - 16
+    # 影はアイコンの形（透過部分を除いた輪郭）に合わせる。丸いアイコンには丸い影が付く。
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([ix + 4, iy + 16, ix + ic.width + 4, iy + ic.height + 16], 28, fill=(40, 30, 90, 80))
+    sh.paste((40, 30, 90, 80), (ix + 4, iy + 16), ic.getchannel('A').point(lambda v: 255 if v > 127 else 0))
     bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(20)))
     bg.alpha_composite(ic, (ix, iy))
 
