@@ -6,19 +6,23 @@
       "range_en": "Windows 10 / 11",
       "short_ja": "Windows",
       "short_en": "Windows",
-      "ld": "Windows 10, Windows 11"
+      "ld": "Windows 10, Windows 11",
+      "note_ja": "64bit",
+      "note_en": "64bit"
     },
     "mac": {
-      "range_ja": "TODO macOS 〇〇以降",
-      "range_en": "TODO macOS 〇〇 or later",
+      "range_ja": "macOS",
+      "range_en": "macOS",
+      "spec_ja": "macOS 14以降",
+      "spec_en": "macOS 14 or later",
       "short_ja": "Mac",
       "short_en": "Mac",
-      "ld": "TODO macOS 〇〇"
+      "ld": "macOS 14"
     }
   },
   "products": {
-    "automosaic": ["windows"],
-    "automosaic-r18": ["windows"],
+    "automosaic": ["windows", "mac"],
+    "automosaic-r18": ["windows", "mac"],
     "automosaic-video": ["windows"],
     "automosaic-video-r18": ["windows"],
     "ai-paint-cleaner": ["windows"],
@@ -28,5 +32,5 @@
     "frame-craft": ["windows"]
   },
   "_site_readme": "トップページ全体の説明文（「制作の手間を減らすWindows向けツール」など）の対応OS。Mac 版を1つでも出したら [\"windows\", \"mac\"] にします。",
-  "site": ["windows"]
+  "site": ["windows", "mac"]
 }

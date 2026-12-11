@@ -449,3 +449,16 @@ main h2.numbered{font-size:24px;line-height:1.5;letter-spacing:-.02em}
 .feature p{word-break:auto-phrase}
 .feature .feature-list li:last-child{border-bottom:0}
 @media (width <= 600px){.feature{padding:17px 18px 15px}.feature:has(ul,dl){padding-bottom:4px}}
+
+/* v3.80：横長の操作画面（AutoMosaic 画像版）と、OS 別の体験版ボタン */
+.app-preview.wide{max-width:560px}
+.download-options{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.download-options>div{min-width:0}
+@media (max-width:420px){.download-options{grid-template-columns:1fr}}/* 動作環境の表を OS ごとの列に分ける（dl.by-os）。両方に共通の行は dd.both */
+.specifications dl.by-os>div{grid-template-columns:130px 1fr 1fr}
+.specifications dl.by-os dd.both{grid-column:2/-1}
+.specifications dl.by-os dd small{display:block;margin:3px 0 0}
+.specifications dl.by-os>.spec-head{padding:10px 0}
+.specifications dl.by-os>.spec-head dd{font-size:12px;font-weight:600;color:var(--secondary)}
+@media (width <= 600px){.specifications dl.by-os>div{grid-template-columns:80px 1fr 1fr;gap:10px}}
+@media (width <= 600px){html[lang="en"] .specifications dl.by-os>div{grid-template-columns:84px 1fr 1fr;gap:10px}}

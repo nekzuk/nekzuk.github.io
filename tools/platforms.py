@@ -101,14 +101,17 @@ def structural(text, oses, lang):
     text, k = re.subn('|'.join(re.escape(f) for f in forms), lambda m: range_(oses, lang), text)
     n += k
 
-    # スペック表の OS 行は最後に丸ごと作り直す（Windows は「64bit」の注記付き。Mac は改行して別の行に）
+    # スペック表の OS 行は最後に丸ごと作り直す。OS ごとに <dd> を1つずつ並べる（表は OS ごとの列）。
+    # 表記は platforms.json の spec_ja / spec_en（なければ range_*）、注記は note_ja / note_en。
+    # OS 以外の行（本体容量・GPU など）と見出し行は手作業。
     def dd(_m):
-        rows = []
+        cells = []
         for o in norm(oses):
-            r = LB[o]['range_' + lang]
-            rows.append(r + ' <small>64bit</small>' if o == 'windows' else r)
-        return '<dt>OS</dt><dd>' + '<br>'.join(rows) + '</dd>'
-    text, k = re.subn(r'<dt>OS</dt><dd>.*?</dd>', dd, text, flags=re.S)
+            r = LB[o].get('spec_' + lang, LB[o]['range_' + lang])
+            note = LB[o].get('note_' + lang)
+            cells.append(f'{r} <small>{note}</small>' if note else r)
+        return '<dt>OS</dt>' + ''.join(f'<dd>{c}</dd>' for c in cells)
+    text, k = re.subn(r'<dt>OS</dt>(?:<dd>.*?</dd>)+', dd, text, flags=re.S)
     n += k
     # 体験版欄「製品名 / Windows」
     forms = sorted({short(c, lang) for c in COMBOS} | {short(oses, lang)}, key=len, reverse=True)
@@ -187,6 +190,8 @@ def check():
         for lang in ('ja', 'en'):
             forms |= {range_(c, lang), short(c, lang)}
             forms |= {LB[o]['range_' + lang] for o in c}
+            forms |= {LB[o].get('spec_' + lang, '') for o in c} - {''}
+            forms |= {LB[o]['short_' + lang] for o in c}
     forms = sorted(forms, key=len, reverse=True)
     found = 0
     for path, _ in jobs():

@@ -53,7 +53,7 @@
 
     if (
       hostname === "downloads.nekzuk.com" &&
-      /\.zip$/i.test(url.pathname)
+      /\.(zip|dmg)$/i.test(url.pathname)
     ) {
       return { eventName: "trial_download_click", channel: "direct" };
     }

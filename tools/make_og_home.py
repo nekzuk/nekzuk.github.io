@@ -9,7 +9,7 @@ W,H=1200,630; ACC=(97,80,165)
 # note などは画像の左右を切って表示する（note は中央の約 926px 幅だけが見える）ので、左右 M px より内側に収める。
 M=160
 icons=['app_general.png','app_R18.png','app_video_general.jpg','app_video_R18.jpg','app_nai.png','app2.png','app3.png','app4.png','app5.png']
-for lang,tag,sub in [('ja','画像・動画制作のためのデスクトップアプリ','自動モザイク / 画像生成・編集 / 変換・整理 ― Windows向けツール'),('en','Desktop apps for image and video work','Auto mosaic / image generation & editing / conversion — tools for Windows')]:
+for lang,tag,sub in [('ja','画像・動画制作のためのデスクトップアプリ','自動モザイク / 画像生成・編集 / 変換・整理 ― Windows・Mac向けツール'),('en','Desktop apps for image and video work','Auto mosaic / image generation & editing / conversion — tools for Windows and Mac')]:
     bg=Image.new('RGB',(W,H),(246,245,251))
     blob=Image.new('RGBA',(W,H),(0,0,0,0)); dd=ImageDraw.Draw(blob); dd.ellipse([-200,-300,700,400],fill=(97,80,165,36)); dd.ellipse([700,250,1500,900],fill=(97,80,165,30)); blob=blob.filter(ImageFilter.GaussianBlur(70)); bg.paste(blob,(0,0),blob)
     d=ImageDraw.Draw(bg)
