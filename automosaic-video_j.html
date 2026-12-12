@@ -184,7 +184,7 @@
       "name": "どの動画形式に対応していますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "入力は MP4 / MOV / AVI / MKV / WebM / M4V / WMV / TS / MTS / M2TS と、アニメーションGIF / アニメーションWebP に対応しています。出力は MP4 / MKV（H.264 / H.265）と、アニメーションGIF / アニメーションWebP から選べます。動画をGIF / WebPに、GIF / WebPを動画に変換して出力することもできます。先頭の音声ストリームは保持できますが、追加の音声や字幕などは保持されません。"
+        "text": "入力はMP4・MOV・AVIなど、出力はMP4・MKV（H.264 / H.265）です。動画とアニメーションGIF・WebPは相互変換できます。保持できる音声は先頭の1トラックのみで、字幕は引き継ぎません。対応形式の一覧"
       }
     },
     {
@@ -192,7 +192,7 @@
       "name": "長い動画や4K動画も処理できますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "1時間を超える動画や、2K・4K動画を処理できます。処理時間は、動画の解像度・長さ・処理設定・PC/GPU性能により変わります。"
+        "text": "はい。1時間を超える動画や2K・4K動画も処理できます。所要時間は解像度、長さ、設定、PCやGPUの性能によって変わります。"
       }
     },
     {
@@ -208,7 +208,7 @@
       "name": "自動処理の結果を手動で直せますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "直せます。自動処理の結果を確認して、範囲を微調整できます。手動で範囲を指定し、選択した範囲を動きに合わせて追従させることもできます。"
+        "text": "はい。製品版では自動検出した範囲を微調整できます。手動で指定した範囲を動きに合わせて追従させることもできます。"
       }
     },
     {
@@ -216,7 +216,7 @@
       "name": "動画が外部に送信されることはありますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ありません。動画はお使いのPC内で処理し、アップロードは不要です。更新機能にはインターネット接続が必要です。"
+        "text": "いいえ。動画はPC内で処理します。更新にはインターネット接続が必要です。"
       }
     },
     {
@@ -230,6 +230,7 @@
   ]
 }
     </script>
+<link rel="stylesheet" href="assets/support.css">
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -256,12 +257,11 @@
 </div>
 <p class="hero-description">動画内の人物・顔・目・文字・ナンバープレートをAIで自動検出・追跡し、複数の動画にモザイクやぼかしをまとめてかけられます。検出結果は手動でも調整できます。</p>
 <div class="hero-price">
-<strong>¥3,500</strong><span>Windows 10 / 11</span>
+<strong>¥3,500<span class="payment-note">（買い切り）</span></strong><span>Windows 10 / 11</span>
 </div>
 <div class="hero-actions"><a class="button primary" href="#trial">体験版を試す</a><a class="button outline" href="#purchase">購入する</a></div>
 <div class="hero-notes">
   <a class="release-link" href="#updates">v1.20（<time datetime="2026-10-30">2026.10.30</time> 公開）</a>
-  <p class="trial-caption">体験版：1回1本・1本60秒まで・透かし付き</p>
 </div>
 <nav aria-label="AutoMosaicのエディション切り替え" class="edition-switch">
 <p class="edition-switch-label">エディション</p>
@@ -297,7 +297,7 @@
 <div class="section-heading"><h2 class="numbered" id="features-title"><span>できること</span></h2><p>動画・アニメーションの検出から手直し、書き出しまでを1つのアプリで行えます。</p></div>
 <div class="feature-grid">
 <article class="feature"><svg aria-hidden="true" class="feature-icon" fill="none" focusable="false" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="24"><path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5"></path><rect height="10" rx="2" width="8" x="8" y="7"></rect></svg><h3>AIで自動検出・追跡</h3><p>対象の動きに合わせて処理範囲を追跡。複数の動画にも同じ設定をまとめて適用できます。</p></article>
-<article class="feature"><svg aria-hidden="true" class="feature-icon" fill="none" focusable="false" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="24"><path d="m15 4 5 5M4 20l5-1L21 7a2 2 0 0 0-5-5L4 14Z"></path><path d="M14 20h7"></path></svg><h3>微調整・手動編集</h3><p>自動処理の結果を確認して、範囲を微調整。手動で範囲を指定し、選択した範囲を動きに合わせて追従させることもできます。</p></article>
+<article class="feature"><svg aria-hidden="true" class="feature-icon" fill="none" focusable="false" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="24"><path d="m15 4 5 5M4 20l5-1L21 7a2 2 0 0 0-5-5L4 14Z"></path><path d="M14 20h7"></path></svg><h3>微調整・手動編集</h3><p>自動検出した範囲を調整したり、手動で指定した範囲を追従させたりできます。</p></article>
 <article class="feature"><svg aria-hidden="true" class="feature-icon" fill="none" focusable="false" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="24"><path d="m12 3 10 5-10 5L2 8Zm-9 9 9 5 9-5M3 16l9 5 9-5"></path></svg><h3>後編集用の素材も出力</h3><p>処理部分のみの動画や白黒マスク動画を出力し、ほかの動画編集ソフトでの仕上げに使えます。</p></article>
 </div>
 <div class="capability-table">
@@ -318,17 +318,21 @@
 <section aria-labelledby="requirements-title" class="wrap section requirements-section" id="requirements"><div class="split-heading"><div><h2 class="numbered" id="requirements-title"><span>動作環境</span></h2><p class="section-description">CPUのみでも動作しますが、処理時間は大幅に長くなる場合があります。NVIDIA GPUの使用を推奨します。</p><p class="spec-note">処理時間は、動画の解像度・長さ・処理設定・PC/GPU性能により変わります。</p></div><div class="specifications"><dl><div><dt>OS</dt><dd>Windows 10 / 11 <small>64bit</small></dd></div><div><dt>メモリ</dt><dd>8GB以上推奨</dd></div><div><dt>本体容量</dt><dd>約7GB</dd></div><div><dt>GPU</dt><dd>NVIDIA製GPU <small>VRAM 4GB以上推奨</small></dd></div><div><dt>ネットワーク</dt><dd>動画のアップロードは不要<small>更新機能にはインターネット接続が必要です</small></dd></div></dl></div></div></section>
 <section aria-labelledby="purchase-title" class="purchase-section"><div class="wrap"><div class="section-heading"><h2 class="numbered" id="purchase-title"><span>体験版・購入</span></h2></div><div class="purchase-grid">
 <article class="trial-panel" id="trial"><div class="purchase-kicker">体験版</div><h3>AutoMosaic Video <span>一般版</span></h3><p class="purchase-description">無料 / Windows</p><ul class="check-list"><li>1回につき動画またはアニメーション1本まで</li><li>1ファイルにつき60秒まで</li><li class="trial-limitation">全フレームに体験版の透かしが付きます</li><li class="trial-limitation">自動処理結果の微調整や後編集用素材は利用できません</li></ul><a class="button primary download-button" href="https://downloads.nekzuk.com/automosaic-video/AMV_GN_Trial_120.zip">体験版をダウンロード <svg aria-hidden="true" class="download-icon" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="20"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"></path></svg></a><p class="download-note">v1.20 · ZIPファイル</p></article>
-<article class="buy-panel" id="purchase"><div class="purchase-kicker">製品版</div><div class="product-price-line"><h3>AutoMosaic Video <span>一般版</span></h3><strong>¥3,500</strong></div><p class="purchase-description">ご希望の購入方法をお選びください。</p><div class="purchase-options"><div><a class="button primary" href="https://synekzuk.booth.pm/items/8632214" rel="noopener" target="_blank"><span class="button-label">BOOTHで購入<small class="button-note">（要ログイン）</small></span> <span aria-hidden="true">↗</span></a><small><span class="caption-part">カード・コンビニ払い・</span><span class="caption-part">PayPay・楽天ペイ</span></small></div><div><a class="button outline" href="https://payhip.com/buy?link=5KVbB" rel="noopener" target="_blank">直接購入 <span aria-hidden="true">↗</span></a><small>カード・PayPal</small></div></div><p class="license-note">個人での商用利用は、本製品の購入で利用可能です。<br/>企業での商用利用は、<a class="text-link protected-email" data-email-domain="gmail.com" data-email-label="メールでご相談ください" data-email-subject="AutoMosaic Video 一般版：企業利用のご相談" data-email-user="nekzuk.software" href="terms_j.html">メールでご相談ください</a>。</p></article>
+<article class="buy-panel" id="purchase"><div class="purchase-kicker">製品版</div><div class="product-price-line"><h3>AutoMosaic Video <span>一般版</span></h3><strong>¥3,500<span class="payment-note">（買い切り）</span></strong></div><p class="purchase-description">ご希望の購入方法をお選びください。</p><div class="purchase-options"><div><a class="button primary" href="https://synekzuk.booth.pm/items/8632214" rel="noopener" target="_blank"><span class="button-label">BOOTHで購入<small class="button-note">（要ログイン）</small></span> <span aria-hidden="true">↗</span></a><small><span class="caption-part">カード・コンビニ払い・</span><span class="caption-part">PayPay・楽天ペイ</span></small></div><div><a class="button outline" href="https://payhip.com/buy?link=5KVbB" rel="noopener" target="_blank">直接購入 <span aria-hidden="true">↗</span></a><small>カード・PayPal</small></div></div><p class="license-note">個人での商用利用は、本製品の購入で利用可能です。<br/>企業での商用利用は、<a class="text-link protected-email" data-email-domain="gmail.com" data-email-label="メールでご相談ください" data-email-subject="AutoMosaic Video 一般版：企業利用のご相談" data-email-user="nekzuk.software" href="terms_j.html">メールでご相談ください</a>。</p></article>
 </div><details class="license-details"><summary>ご利用上の注意</summary><div class="details-body"><ul><li>処理時間は、動画の解像度・長さ・処理設定・PC/GPU性能により変わります</li><li>動画によっては、動きや色合いが元動画と異なる場合があります</li><li>追加の音声や字幕などは保持されません</li><li>更新機能にはインターネット接続が必要です</li></ul><a class="text-link" href="terms_j.html">利用規約を読む →</a></div></details></div></section>
-<section class="wrap section faq-section" id="faq" aria-labelledby="faq-title"><div class="compact-heading"><div><h2 class="numbered" id="faq-title"><span>よくある質問</span></h2></div></div><div class="faq-list"><details><summary>一般版とR18版の違いは何ですか？</summary><div class="details-body"><p>一般版は人物・顔・目・文字・ナンバープレートを検出します。センシティブ部位を処理したい場合は、<a class="text-link" href="automosaic-video-r18_j.html">動画 / R18版</a>をご利用ください。</p></div></details><details><summary>どの動画形式に対応していますか？</summary><div class="details-body"><p>入力は MP4 / MOV / AVI / MKV / WebM / M4V / WMV / TS / MTS / M2TS と、アニメーションGIF / アニメーションWebP に対応しています。出力は MP4 / MKV（H.264 / H.265）と、アニメーションGIF / アニメーションWebP から選べます。動画をGIF / WebPに、GIF / WebPを動画に変換して出力することもできます。先頭の音声ストリームは保持できますが、追加の音声や字幕などは保持されません。</p></div></details><details><summary>長い動画や4K動画も処理できますか？</summary><div class="details-body"><p>1時間を超える動画や、2K・4K動画を処理できます。処理時間は、動画の解像度・長さ・処理設定・PC/GPU性能により変わります。</p></div></details><details><summary>GPUがないPCでも使えますか？</summary><div class="details-body"><p>CPUのみでも動作しますが、処理時間は大幅に長くなる場合があります。NVIDIA GPUの使用を推奨します。</p></div></details><details><summary>自動処理の結果を手動で直せますか？</summary><div class="details-body"><p>直せます。自動処理の結果を確認して、範囲を微調整できます。手動で範囲を指定し、選択した範囲を動きに合わせて追従させることもできます。</p></div></details><details><summary>動画が外部に送信されることはありますか？</summary><div class="details-body"><p>ありません。動画はお使いのPC内で処理し、アップロードは不要です。更新機能にはインターネット接続が必要です。</p></div></details><details><summary>体験版と製品版の違いは何ですか？</summary><div class="details-body"><p>体験版は1回につき動画またはアニメーション1本まで、1ファイルにつき60秒までで、全フレームに体験版の透かしが付きます。自動処理結果の微調整や後編集用素材の出力は利用できません。</p></div></details></div></section>
+<section class="wrap section faq-section" id="faq" aria-labelledby="faq-title"><div class="compact-heading"><div><h2 class="numbered" id="faq-title"><span>よくある質問</span></h2></div></div><div class="faq-list"><details><summary>一般版とR18版の違いは何ですか？</summary><div class="details-body"><p>一般版は人物・顔・目・文字・ナンバープレートを検出します。センシティブ部位を処理したい場合は、<a class="text-link" href="automosaic-video-r18_j.html">動画 / R18版</a>をご利用ください。</p></div></details><details><summary>どの動画形式に対応していますか？</summary><div class="details-body"><p>入力はMP4・MOV・AVIなど、出力はMP4・MKV（H.264 / H.265）です。動画とアニメーションGIF・WebPは相互変換できます。保持できる音声は先頭の1トラックのみで、字幕は引き継ぎません。<a class="text-link" href="#formats">対応形式の一覧</a></p></div></details><details><summary>長い動画や4K動画も処理できますか？</summary><div class="details-body"><p>はい。1時間を超える動画や2K・4K動画も処理できます。所要時間は解像度、長さ、設定、PCやGPUの性能によって変わります。</p></div></details><details><summary>GPUがないPCでも使えますか？</summary><div class="details-body"><p>CPUのみでも動作しますが、処理時間は大幅に長くなる場合があります。NVIDIA GPUの使用を推奨します。</p></div></details><details><summary>自動処理の結果を手動で直せますか？</summary><div class="details-body"><p>はい。製品版では自動検出した範囲を微調整できます。手動で指定した範囲を動きに合わせて追従させることもできます。</p></div></details><details><summary>動画が外部に送信されることはありますか？</summary><div class="details-body"><p>いいえ。動画はPC内で処理します。更新にはインターネット接続が必要です。</p></div></details><details><summary>体験版と製品版の違いは何ですか？</summary><div class="details-body"><p>体験版は1回につき動画またはアニメーション1本まで、1ファイルにつき60秒までで、全フレームに体験版の透かしが付きます。自動処理結果の微調整や後編集用素材の出力は利用できません。</p></div></details></div></section>
 <section aria-labelledby="reviews-title" class="wrap section reviews-section video-reviews"><div class="compact-heading"><div><h2 class="numbered" id="reviews-title"><span>購入者レビュー</span></h2></div><a class="text-link" href="https://note.com/nekzuk/n/n7ea621a0ff41#620c82ec-edce-4f41-b2d0-1d6c22cb2435" rel="noopener" target="_blank">レビュー全文を読む ↗</a></div><p class="review-source">掲載しているレビューの抜粋・要約です。</p><ul class="review-list"><li>画像版に続いて導入し、動画でも検出精度の高さを実感した</li><li>買い切り価格の手頃さと、モザイク処理の負担が軽くなる点を評価している</li></ul></section>
-<section aria-labelledby="updates-title" class="wrap section updates-section" id="updates"><div class="split-heading"><div><h2 class="numbered" id="updates-title"><span>更新情報</span></h2><p class="section-description">最新バージョン <strong>v1.20</strong><br/>2026年10月30日公開</p></div><div class="update-content"><h3>手動編集の追従機能と処理範囲の指定を追加しました。</h3><ul class="release-items"><li>手動編集で、選択した範囲を追従する機能を追加</li><li>動画の処理区間を指定し、処理時間を短縮する機能を追加</li><li>検出精度と処理速度を改善</li><li>UIを改善</li></ul><div class="update-links"><a class="text-link" href="https://note.com/nekzuk/n/n2055dcc24917" rel="noopener" target="_blank">詳しい更新内容を読む ↗</a><a class="text-link" href="https://note.com/nekzuk/n/n7ea621a0ff41#ad7213c5-21eb-4b14-ab95-ffc286b6da9f" rel="noopener" target="_blank">今後のアップデート予定を見る ↗</a></div><details class="history"><summary>これまでの変更履歴</summary><ul class="history-list lang-ja">
+<section aria-labelledby="updates-title" class="wrap section updates-section" id="updates"><div class="split-heading"><div><h2 class="numbered" id="updates-title"><span>更新情報</span></h2><p class="section-description">最新バージョン <strong>v1.20</strong><br/>2026年10月30日公開</p></div><div class="update-content"><ul class="release-items"><li>手動編集で選択した範囲の追従機能を追加</li><li>処理区間の指定で動画の処理時間を短縮</li><li>検出精度と処理速度を改善</li><li>UIを改善</li></ul><div class="update-links"><a class="text-link" href="https://note.com/nekzuk/n/n2055dcc24917" rel="noopener" target="_blank">詳しい更新内容を読む ↗</a><a class="text-link" href="https://note.com/nekzuk/n/n7ea621a0ff41#ad7213c5-21eb-4b14-ab95-ffc286b6da9f" rel="noopener" target="_blank">今後のアップデート予定を見る ↗</a></div><details class="history"><summary>これまでの変更履歴</summary><ul class="history-list lang-ja">
 <li><div class="history-row"><span class="history-version">v1.20</span><time class="history-date" datetime="2026-10-30">2026/10/30</time><a class="history-link" href="https://note.com/nekzuk/n/n2055dcc24917" rel="noopener" target="_blank">詳細を見る ↗</a></div></li>
 <li><div class="history-row"><span class="history-version">v1.10</span><time class="history-date" datetime="2026-08-20">2026/08/20</time><a class="history-link" href="https://note.com/nekzuk/n/n2082af286ffd" rel="noopener" target="_blank">詳細を見る ↗</a></div></li>
 <li><div class="history-row"><span class="history-version">v1.00</span><time class="history-date" datetime="2026-07-20">2026/07/20</time><a class="history-link" href="https://note.com/nekzuk/n/n98adb39afcc7" rel="noopener" target="_blank">詳細を見る ↗</a></div></li>
 </ul></details></div></div></section>
 </main>
-<footer class="site-footer" id="support"><div class="wrap"><div class="footer-top"><div><a class="brand" href="index_j.html"><img alt="" height="29" src="assets/favicons/icon.svg" width="29"><span>nekzuk Software</span></img></a><p>画像・動画制作向けのデスクトップソフトウェア</p></div><nav aria-label="お問い合わせ"><a class="protected-email" data-email-domain="gmail.com" data-email-label="メール ↗" data-email-user="nekzuk.software" href="index_j.html#support">メール ↗</a><a href="https://accounts.booth.pm/conversations/49131834/messages" rel="noopener" target="_blank">BOOTH ↗</a><a href="https://x.com/Synekzuk_AI" rel="noopener" target="_blank">X ↗</a></nav></div><div class="footer-bottom"><span>© 2024–2026 nekzuk Software</span><nav aria-label="サイトポリシー"><a href="privacy_j.html">プライバシーポリシー</a><a href="terms_j.html">利用規約</a></nav></div></div></footer>
+<footer class="site-footer" id="support"><div class="wrap"><div class="footer-top"><div><a class="brand" href="index_j.html"><img alt="" height="29" src="assets/favicons/icon.svg" width="29"><span>nekzuk Software</span></img></a><p>画像・動画制作向けのデスクトップソフトウェア</p></div><section class="contact-panel" aria-labelledby="contact-heading">
+  <h2 id="contact-heading">サポート・お問い合わせ</h2>
+  <nav aria-label="お問い合わせ"><a class="protected-email" data-email-domain="gmail.com" data-email-label="メールで問い合わせる ↗" data-email-user="nekzuk.software" href="index_j.html#support">メールで問い合わせる ↗</a><a href="https://accounts.booth.pm/conversations/49131834/messages" rel="noopener" target="_blank">BOOTHメッセージ ↗</a><a href="https://x.com/Synekzuk_AI" rel="noopener" target="_blank">X ↗</a></nav>
+  <p class="report-help">不具合のご報告には、製品名・バージョン・OS・発生時の状況をお書き添えください。</p>
+</section></div><div class="footer-bottom"><span>© 2024–2026 nekzuk Software</span><nav aria-label="サイトポリシー"><a href="privacy_j.html">プライバシーポリシー</a><a href="terms_j.html">利用規約</a></nav></div></div></footer>
 <dialog aria-labelledby="image-dialog-title" class="image-dialog"><div class="dialog-top"><p id="image-dialog-title">画像を拡大</p><button aria-label="拡大画像を閉じる" class="dialog-close" type="button">閉じる <span aria-hidden="true">×</span></button></div><img alt="" class="dialog-image"/></dialog>
 
 <script src="assets/js/automosaic-image.js" defer></script>

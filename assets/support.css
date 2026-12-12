@@ -1,0 +1,53 @@
+/* Shared price labels and contact area */
+strong .payment-note {
+  display: inline-block;
+  font-size: 13px;
+  line-height: 1.5;
+  letter-spacing: normal;
+  font-weight: 500;
+  color: var(--secondary, var(--muted));
+  white-space: nowrap;
+}
+html[lang="en"] strong .payment-note { margin-left: 5px; }
+.hero-price, .product-price-line { flex-wrap: wrap; row-gap: 6px; }
+footer.site-footer { padding: 26px 0 18px; }
+.site-footer .footer-top { align-items: center; }
+.site-footer .footer-bottom { margin-top: 20px; padding-top: 14px; }
+.site-footer .contact-panel {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.contact-panel h2 { font-size: 16px; line-height: 1.5; margin: 0; }
+.site-footer .contact-panel nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.contact-panel nav a {
+  padding: 5px 11px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--accent);
+}
+.contact-panel nav a:first-child { background: var(--accent); color: var(--contrast, var(--bg)); }
+.contact-panel nav a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.site-footer .contact-panel .report-help {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--secondary, var(--muted));
+}
+@media (max-width: 800px) {
+  footer.site-footer { padding: 20px 0 16px; }
+  .site-footer .footer-top { display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 18px; }
+  .site-footer .contact-panel { width: 100%; }
+  .site-footer .footer-bottom { margin-top: 16px; padding-top: 12px; gap: 8px; }
+  .contact-panel nav a { padding: 8px 10px; }
+}
+@media (max-width: 520px) {
+  .site-footer .contact-panel nav {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    text-align: center;
+  }
+  .contact-panel nav a:first-child { grid-column: 1 / -1; }
+}

@@ -222,7 +222,7 @@
       "name": "AutoMosaicとの違いは何ですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "AutoMosaicは、複数の画像にまとめて自動でモザイクをかけるツールです。AI Paint Cleanerは、画像を1枚ずつ確認しながら手直しと仕上げを行うツールで、AutoMosaic後の不要なモザイクの調整や追加にも使えます。"
+        "text": "AutoMosaicは複数の画像にモザイクを自動でかけます。AI Paint Cleanerでは1枚ずつ確認しながら、モザイクの調整や追加などの手直しができます。"
       }
     },
     {
@@ -230,7 +230,7 @@
       "name": "プロンプトを書かなくても修正できますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "できます。軽量インペイントは範囲を選ぶだけで、周囲に合わせて数秒以内に補います。服装や小物を描き直したい場合は、プロンプトで指示する生成インペイントを使います。"
+        "text": "はい。軽量インペイントは選択範囲を数秒以内に周囲になじませます。服装や小物の描き直しには、プロンプトを使う生成インペイントが向いています。"
       }
     },
     {
@@ -246,7 +246,7 @@
       "name": "画像が外部に送信されることはありますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "基本機能はPC内で処理し、画像を送信しません。外部AI機能を使う場合のみ、各サービスへ画像を送信して処理します。"
+        "text": "基本機能はPC内で処理します。外部AI機能を使う場合のみ、画像を各サービスに送信します。"
       }
     },
     {
@@ -276,6 +276,7 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="assets/support.css">
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -298,11 +299,10 @@
       <div class="hero-copy">
         <div class="product-identity"><img src="assets/icons/optimized/app2_128.webp" width="58" height="58" alt=""><div><h1 class="product-name" id="hero-title"><span class="product-name-base">AI Paint Cleaner</span></h1><p class="product-edition">画像の編集・仕上げ</p></div></div>
         <p class="hero-description">AIインペイント・AI補正・背景除去・タグ生成など、画像の手直しと仕上げをまとめて扱えるWindows向けの画像編集ツールです。AutoMosaic後の細部修正にも使えます。</p>
-        <div class="hero-price"><strong>¥2,500</strong><span>Windows 10 / 11</span><p class="booth-likes" role="img" aria-label="BOOTHで200人以上がスキ"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-10-9.4C.3 8.300 1.800 4 5.800 4c2.300 0 3.900 1.300 5 3 1.100-1.700 2.700-3 5-3 4 0 5.500 4.300 3.800 7.600C19.500 16.400 12 21 12 21z"/></svg><b>200+</b><span>BOOTH</span></p></div>
+        <div class="hero-price"><strong>¥2,500<span class="payment-note">（買い切り）</span></strong><span>Windows 10 / 11</span><p class="booth-likes" role="img" aria-label="BOOTHで200人以上がスキ"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-10-9.4C.3 8.300 1.800 4 5.800 4c2.300 0 3.900 1.300 5 3 1.100-1.700 2.700-3 5-3 4 0 5.500 4.300 3.800 7.600C19.500 16.400 12 21 12 21z"/></svg><b>200+</b><span>BOOTH</span></p></div>
         <div class="hero-actions"><a class="button primary" href="#trial">体験版を試す</a><a class="button outline" href="#purchase">購入する</a></div>
         <div class="hero-notes">
           <a class="release-link" href="#updates">v3.40（<time datetime="2026-11-07">2026.11.07</time> 公開）</a>
-          <p class="trial-caption">体験版：画像の保存・一括処理は不可</p>
         </div>
       </div>
       <div class="hero-visual">
@@ -321,7 +321,7 @@
   <nav class="section-nav" aria-label="ページ内"><div class="wrap section-nav-inner"><a href="#features">できること</a><a href="#examples">処理例</a><a href="#how-to">画面と使い方</a><a href="#requirements">動作環境</a><a href="#trial">体験版・購入</a><a href="#faq">よくある質問</a><a href="#updates">更新情報</a></div></nav>
 
   <section class="wrap section features-section" id="features" aria-labelledby="features-title">
-    <div class="section-heading"><h2 class="numbered" id="features-title"><span>できること</span></h2><p>画像の編集と仕上げに使う機能をまとめています。</p></div>
+    <div class="section-heading"><h2 class="numbered" id="features-title"><span>できること</span></h2><p>画像の修正から仕上げまでを行えます。</p></div>
     <div class="feature-grid">
       <article class="feature"><svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 4 5 5M4 20l5-1L21 7a2 2 0 0 0-5-5L4 14Z"/><path d="M14 20h7"/></svg><h3>細部をAIで手直し</h3><p>AIインペイントで不要物の除去や部分的な描き直しができます。</p>
         <ul class="feature-list"><li><strong>AIインペイント</strong><span>周囲から補う軽量インペイントと、プロンプトで描き直す生成インペイントの2種類（下記）</span></li><li><strong>差分置換</strong><span>細部の修正に</span></li><li><strong>モザイク / ぼかし</strong><span>AutoMosaic後の不要なモザイクの調整や追加</span></li><li><strong>編集ツール</strong><span>SAM2自動マスク、ペン、消しゴム、塗りつぶし、文字 / フキダシ、素材挿入</span></li></ul></article>
@@ -363,14 +363,14 @@
 
   <section class="purchase-section" aria-labelledby="purchase-title"><div class="wrap"><div class="section-heading"><h2 class="numbered" id="purchase-title"><span>体験版・購入</span></h2></div><div class="purchase-grid">
     <article class="trial-panel" id="trial"><div class="purchase-kicker">体験版</div><h3>AI Paint Cleaner</h3><p class="purchase-description">無料 / Windows</p><ul class="check-list"><li>編集機能を試せます</li><li class="trial-limitation">画像の保存はできません</li><li class="trial-limitation">一括処理（バッチ処理）は実行できません</li></ul><a class="button primary download-button" href="https://downloads.nekzuk.com/aipaintcleaner/AIPC_340_trial.zip">体験版をダウンロード <svg class="download-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a><p class="download-note">v3.40 · ZIPファイル</p></article>
-    <article class="buy-panel" id="purchase"><div class="purchase-kicker">製品版</div><div class="product-price-line"><h3>AI Paint Cleaner</h3><strong>¥2,500</strong></div><p class="purchase-description">ご希望の購入方法をお選びください。</p><div class="purchase-options"><div><a class="button primary" href="https://synekzuk.booth.pm/items/6649634" target="_blank" rel="noopener"><span class="button-label">BOOTHで購入<small class="button-note">（要ログイン）</small></span> <span aria-hidden="true">↗</span></a><small><span class="caption-part">カード・コンビニ払い・</span><span class="caption-part">PayPay・楽天ペイ</span></small></div><div><a class="button outline" href="https://payhip.com/buy?link=xJhgW" target="_blank" rel="noopener">直接購入 <span aria-hidden="true">↗</span></a><small>カード・PayPal</small></div></div><p class="license-note">個人での商用利用は、本製品の購入で利用可能です。<br>企業での商用利用は、<a class="text-link protected-email" data-email-domain="gmail.com" data-email-label="メールでご相談ください" data-email-subject="AI Paint Cleaner：企業利用のご相談" data-email-user="nekzuk.software" href="terms_j.html">メールでご相談ください</a>。</p></article>
+    <article class="buy-panel" id="purchase"><div class="purchase-kicker">製品版</div><div class="product-price-line"><h3>AI Paint Cleaner</h3><strong>¥2,500<span class="payment-note">（買い切り）</span></strong></div><p class="purchase-description">ご希望の購入方法をお選びください。</p><div class="purchase-options"><div><a class="button primary" href="https://synekzuk.booth.pm/items/6649634" target="_blank" rel="noopener"><span class="button-label">BOOTHで購入<small class="button-note">（要ログイン）</small></span> <span aria-hidden="true">↗</span></a><small><span class="caption-part">カード・コンビニ払い・</span><span class="caption-part">PayPay・楽天ペイ</span></small></div><div><a class="button outline" href="https://payhip.com/buy?link=xJhgW" target="_blank" rel="noopener">直接購入 <span aria-hidden="true">↗</span></a><small>カード・PayPal</small></div></div><p class="license-note">個人での商用利用は、本製品の購入で利用可能です。<br>企業での商用利用は、<a class="text-link protected-email" data-email-domain="gmail.com" data-email-label="メールでご相談ください" data-email-subject="AI Paint Cleaner：企業利用のご相談" data-email-user="nekzuk.software" href="terms_j.html">メールでご相談ください</a>。</p></article>
   </div><details class="license-details"><summary>ご利用上の注意</summary><div class="details-body"><ul><li>処理にはお使いのPC/GPUの性能に応じて時間がかかる場合があります。</li><li>処理結果は必ずご確認ください。</li><li>外部AI画像編集の利用には、各サービスのAPIキーとインターネット接続が必要です。</li></ul><a class="text-link" href="terms_j.html">利用規約を読む →</a></div></details></div></section>
 
-  <section class="wrap section faq-section" id="faq" aria-labelledby="faq-title"><div class="compact-heading"><div><h2 class="numbered" id="faq-title"><span>よくある質問</span></h2></div></div><div class="faq-list"><details><summary>AutoMosaicとの違いは何ですか？</summary><div class="details-body"><p>AutoMosaicは、複数の画像にまとめて自動でモザイクをかけるツールです。AI Paint Cleanerは、画像を1枚ずつ確認しながら手直しと仕上げを行うツールで、<a class="text-link" href="automosaic_j.html">AutoMosaic</a>後の不要なモザイクの調整や追加にも使えます。</p></div></details><details><summary>プロンプトを書かなくても修正できますか？</summary><div class="details-body"><p>できます。軽量インペイントは範囲を選ぶだけで、周囲に合わせて数秒以内に補います。服装や小物を描き直したい場合は、プロンプトで指示する生成インペイントを使います。</p></div></details><details><summary>GPUがないPCでも使えますか？</summary><div class="details-body"><p>使えます。軽量インペイントのほとんどの方式はGPUなしで動作します。PC内で生成インペイントを行う場合はNVIDIA製GPUが必要で、VRAM 8GB以上を推奨します。</p></div></details><details><summary>画像が外部に送信されることはありますか？</summary><div class="details-body"><p>基本機能はPC内で処理し、画像を送信しません。外部AI機能を使う場合のみ、各サービスへ画像を送信して処理します。</p></div></details><details><summary>外部AI機能を使うには何が必要ですか？</summary><div class="details-body"><p>各サービスのAPIキーとインターネット接続が必要です。利用料は各サービス側で別途かかります。</p></div></details><details><summary>対応している画像形式は何ですか？</summary><div class="details-body"><p>JPG / PNG / BMP / GIF / WebP / TIFF に対応しています。PDFへの出力もできます。</p></div></details><details><summary>体験版と製品版の違いは何ですか？</summary><div class="details-body"><p>体験版は編集機能を試せますが、画像の保存と一括処理（バッチ処理）はできません。</p></div></details></div></section>
+  <section class="wrap section faq-section" id="faq" aria-labelledby="faq-title"><div class="compact-heading"><div><h2 class="numbered" id="faq-title"><span>よくある質問</span></h2></div></div><div class="faq-list"><details><summary>AutoMosaicとの違いは何ですか？</summary><div class="details-body"><p><a class="text-link" href="automosaic_j.html">AutoMosaic</a>は複数の画像にモザイクを自動でかけます。AI Paint Cleanerでは1枚ずつ確認しながら、モザイクの調整や追加などの手直しができます。</p></div></details><details><summary>プロンプトを書かなくても修正できますか？</summary><div class="details-body"><p>はい。軽量インペイントは選択範囲を数秒以内に周囲になじませます。服装や小物の描き直しには、プロンプトを使う生成インペイントが向いています。</p></div></details><details><summary>GPUがないPCでも使えますか？</summary><div class="details-body"><p>使えます。軽量インペイントのほとんどの方式はGPUなしで動作します。PC内で生成インペイントを行う場合はNVIDIA製GPUが必要で、VRAM 8GB以上を推奨します。</p></div></details><details><summary>画像が外部に送信されることはありますか？</summary><div class="details-body"><p>基本機能はPC内で処理します。外部AI機能を使う場合のみ、画像を各サービスに送信します。</p></div></details><details><summary>外部AI機能を使うには何が必要ですか？</summary><div class="details-body"><p>各サービスのAPIキーとインターネット接続が必要です。利用料は各サービス側で別途かかります。</p></div></details><details><summary>対応している画像形式は何ですか？</summary><div class="details-body"><p>JPG / PNG / BMP / GIF / WebP / TIFF に対応しています。PDFへの出力もできます。</p></div></details><details><summary>体験版と製品版の違いは何ですか？</summary><div class="details-body"><p>体験版は編集機能を試せますが、画像の保存と一括処理（バッチ処理）はできません。</p></div></details></div></section>
 
   <section class="wrap section reviews-section" aria-labelledby="reviews-title"><div class="compact-heading"><div><h2 class="numbered" id="reviews-title"><span>購入者レビュー</span></h2></div><a class="text-link" href="https://note.com/nekzuk/n/n65d78d31b253#620c82ec-edce-4f41-b2d0-1d6c22cb2435" target="_blank" rel="noopener">レビュー全文を読む ↗</a></div><p class="review-source">掲載しているレビューの抜粋・要約です。</p><ul class="review-list"><li>モザイク加工や細かな修正を、簡単な操作で短時間に行える</li><li>画像の選別・削除・修正・モザイク処理を一つの流れで完結できる</li><li>AutoMosaicとの連携により、処理しすぎた部分も調整しやすい</li></ul><details class="review-more"><summary>ほかのレビュー要約を見る</summary><div class="details-body"><ul><li>従来使っていたツールよりモザイク加工時間を短縮できた</li><li>モザイクの境界を自然に仕上げやすい点が便利</li><li>AIペンなどの修正機能を追加料金なしで利用できる</li><li>画像変換・アップスケール・メタデータ削除などをまとめて使える</li></ul></div></details></section>
 
-  <section class="wrap section updates-section" id="updates" aria-labelledby="updates-title"><div class="split-heading"><div><h2 class="numbered" id="updates-title"><span>更新情報</span></h2><p class="section-description">最新バージョン <strong>v3.40</strong><br>2026年11月7日公開</p></div><div class="update-content"><h3>インペイント・自然文キャプションを強化し、ファイル整理機能を追加しました。</h3><ul class="release-items"><li>インペイントの強化</li><li>ファイル整理機能追加</li><li>自然文キャプションの生成強化</li><li>その他要望対応</li></ul><div class="update-links"><a class="text-link" href="https://note.com/nekzuk/n/n94fc08b531a0" target="_blank" rel="noopener">詳しい更新内容を読む ↗</a><a class="text-link" href="https://note.com/nekzuk/n/n65d78d31b253" target="_blank" rel="noopener">今後のアップデート予定を見る ↗</a></div><details class="history"><summary>これまでの変更履歴</summary><ul class="history-list">
+  <section class="wrap section updates-section" id="updates" aria-labelledby="updates-title"><div class="split-heading"><div><h2 class="numbered" id="updates-title"><span>更新情報</span></h2><p class="section-description">最新バージョン <strong>v3.40</strong><br>2026年11月7日公開</p></div><div class="update-content"><ul class="release-items"><li>インペイントの強化</li><li>ファイル整理機能追加</li><li>自然文キャプションの生成強化</li><li>その他要望対応</li></ul><div class="update-links"><a class="text-link" href="https://note.com/nekzuk/n/n94fc08b531a0" target="_blank" rel="noopener">詳しい更新内容を読む ↗</a><a class="text-link" href="https://note.com/nekzuk/n/n65d78d31b253" target="_blank" rel="noopener">今後のアップデート予定を見る ↗</a></div><details class="history"><summary>これまでの変更履歴</summary><ul class="history-list">
               <li><div class="history-row"><span class="history-version">v3.40</span><time class="history-date" datetime="2026-11-07">2026/11/07</time><a class="history-link" href="https://note.com/nekzuk/n/n94fc08b531a0" rel="noopener" target="_blank">詳細を見る ↗</a></div></li>
               <li><div class="history-row"><span class="history-version">v3.30</span><time class="history-date" datetime="2026-09-02">2026/09/02</time><a class="history-link" href="https://note.com/nekzuk/n/n2b91207e4a08" rel="noopener" target="_blank">詳細を見る ↗</a></div></li>
               <li><div class="history-row"><span class="history-version">v3.20 – v3.21</span><time class="history-date" datetime="2026-07-03">2026/07/03</time><a class="history-link" href="https://note.com/nekzuk/n/ndbd8a3dab4c9" rel="noopener" target="_blank">詳細を見る ↗</a></div></li>
@@ -390,7 +390,11 @@
   <aside class="wrap companion"><img src="assets/icons/optimized/app_general_128.webp" width="64" height="64" alt=""><div><h2>組み合わせて使う</h2><p>AutoMosaicで画像をまとめて自動モザイク処理し、気になるところをAI Paint Cleanerで調整できます。</p></div><a class="text-link" href="automosaic_j.html">AutoMosaicを見る <span aria-hidden="true">→</span></a></aside>
 
 </main>
-<footer class="site-footer" id="support"><div class="wrap"><div class="footer-top"><div><a class="brand" href="index_j.html"><img src="assets/favicons/icon.svg" width="29" height="29" alt=""><span>nekzuk Software</span></a><p>画像・動画制作向けのデスクトップソフトウェア</p></div><nav aria-label="お問い合わせ"><a class="protected-email" data-email-domain="gmail.com" data-email-label="メール ↗" data-email-user="nekzuk.software" href="index_j.html#support">メール ↗</a><a href="https://accounts.booth.pm/conversations/49131834/messages" target="_blank" rel="noopener">BOOTH ↗</a><a href="https://x.com/Synekzuk_AI" target="_blank" rel="noopener">X ↗</a></nav></div><div class="footer-bottom"><span>© 2024–2026 nekzuk Software</span><nav aria-label="サイトポリシー"><a href="privacy_j.html">プライバシーポリシー</a><a href="terms_j.html">利用規約</a></nav></div></div></footer>
+<footer class="site-footer" id="support"><div class="wrap"><div class="footer-top"><div><a class="brand" href="index_j.html"><img src="assets/favicons/icon.svg" width="29" height="29" alt=""><span>nekzuk Software</span></a><p>画像・動画制作向けのデスクトップソフトウェア</p></div><section class="contact-panel" aria-labelledby="contact-heading">
+  <h2 id="contact-heading">サポート・お問い合わせ</h2>
+  <nav aria-label="お問い合わせ"><a class="protected-email" data-email-domain="gmail.com" data-email-label="メールで問い合わせる ↗" data-email-user="nekzuk.software" href="index_j.html#support">メールで問い合わせる ↗</a><a href="https://accounts.booth.pm/conversations/49131834/messages" target="_blank" rel="noopener">BOOTHメッセージ ↗</a><a href="https://x.com/Synekzuk_AI" target="_blank" rel="noopener">X ↗</a></nav>
+  <p class="report-help">不具合のご報告には、製品名・バージョン・OS・発生時の状況をお書き添えください。</p>
+</section></div><div class="footer-bottom"><span>© 2024–2026 nekzuk Software</span><nav aria-label="サイトポリシー"><a href="privacy_j.html">プライバシーポリシー</a><a href="terms_j.html">利用規約</a></nav></div></div></footer>
 <dialog class="image-dialog" aria-labelledby="image-dialog-title"><div class="dialog-top"><p id="image-dialog-title">画像を拡大</p><button class="dialog-close" type="button" aria-label="拡大画像を閉じる">閉じる <span aria-hidden="true">×</span></button></div><img class="dialog-image" alt=""></dialog>
 
 <script src="assets/js/automosaic-image.js" defer></script>
