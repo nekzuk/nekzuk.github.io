@@ -122,7 +122,7 @@ html[data-product="nai-smart-studio"] .batch-note{display:block;margin-top:5px;f
 .inpaint-modes-head h3{font-size:19px}
 .inpaint-modes-head p{margin-top:6px;font-size:13px;color:var(--secondary)}
 .inpaint-mode{padding:22px 24px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
-.inpaint-mode-kicker{font-size:12px;font-weight:700;color:var(--accent)}
+.inpaint-mode-kicker{font-size:12px;font-weight:700;color:var(--accent-text, var(--accent))}
 .inpaint-mode h4{margin:2px 0 12px;font-size:20px;line-height:1.5}
 .inpaint-mode dl{margin:0;border-top:1px solid var(--line)}
 .inpaint-mode dl>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.7}

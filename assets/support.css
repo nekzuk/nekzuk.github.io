@@ -1,3 +1,10 @@
+/* Shared dark-theme colors for text and controls. Keep fills and dividers unchanged. */
+:root[data-site-theme="dark"] {
+  --accent-text: #d6ccff;
+  --selected-text: #fff;
+  --control-line: #687b93;
+}
+
 /* Shared price labels and contact area */
 strong .payment-note {
   display: inline-block;
@@ -21,14 +28,14 @@ footer.site-footer { padding: 26px 0 18px; }
 .site-footer .contact-panel nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
 .contact-panel nav a {
   padding: 5px 11px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--control-line, var(--line));
   border-radius: 6px;
   font-size: 13px;
   font-weight: 600;
   line-height: 1.6;
-  color: var(--accent);
+  color: var(--accent-text, var(--accent));
 }
-.contact-panel nav a:first-child { background: var(--accent); color: var(--contrast, var(--bg)); }
+.contact-panel nav a:first-child { border-color: var(--line); background: var(--accent); color: var(--contrast, var(--bg)); }
 .contact-panel nav a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .site-footer .contact-panel .report-help {
   margin: 0;
