@@ -67,7 +67,7 @@ h1 em{font-style:normal;color:var(--accent)}
 .sample-panel figcaption small{color:var(--secondary);font-size:12px;white-space:nowrap}
 .sample-panel+.sample-panel{margin-top:20px}
 .enhanced .sample-panel+.sample-panel{margin-top:0}
-.trust-line{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:flex-start;gap:12px 40px;flex-wrap:wrap;padding:21px 0 24px;font-size:12px}
+.trust-line{display:flex;align-items:center;justify-content:flex-start;gap:12px 40px;flex-wrap:wrap;padding:0 0 17px;font-size:12px}
 .trust-line>span{display:flex;align-items:center;gap:9px}
 .trust-line svg{width:18px;height:18px;color:var(--accent)}
 .section-nav{position:sticky;top:0;z-index:5;background:var(--bg)}
@@ -196,7 +196,6 @@ html:has(.image-dialog[open]){overflow:hidden}
 .edition-switch-options>a:hover{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
 .edition-switch-options>[aria-current="page"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:700;box-shadow:inset 0 -2px var(--accent)}
 /* Distinguish page navigation from file downloads. */
-.overview-details{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .download-icon{flex:none}
 /* Edition placement and feature readability. */
 .edition-switch{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
@@ -310,7 +309,7 @@ html:has(.image-dialog[open]){overflow:hidden}
   .sample-image img{position:absolute;inset:0;width:100%;height:100%;padding:0 9px}
   .sample-panel figcaption{font-size:12px;gap:5px}
   .sample-panel figcaption small{font-size:12px}
-  .trust-line{font-size:12px;gap:12px 18px;padding:18px 0}
+  .trust-line{font-size:12px;gap:12px 18px}
   .trust-line svg{width:15px;height:15px}
   .trust-line>span{gap:6px}
   .section-nav-inner{gap:22px;width:calc(100% - 40px)}

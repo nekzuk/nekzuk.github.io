@@ -221,7 +221,7 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <div class="product-identity"><img src="assets/icons/optimized/app_nai_128.webp" width="58" height="58" alt=""><div><h1 class="product-name" id="hero-title"><span class="product-name-base">NAI Smart Studio</span></h1><p class="product-edition">NovelAI image generation assistant</p></div></div>
-        <p class="hero-description">A Windows desktop app built around NovelAI image generation. It adds batch generation, prompt search, Tagger, and other features not found in the official web UI.</p>
+        <p class="hero-description">NAI Smart Studio helps you create prompts, generate images and manage your results on Windows. It adds tools beyond the NovelAI web UI, including batch generation, prompt search and Tagger.</p>
         <p class="hero-requirement"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span>A <strong>NovelAI subscription</strong> (Tablet, Scroll, or Opus) or purchased <strong>Anlas</strong> (NovelAI's in-app currency) is required.</span></p>
         <div class="hero-price"><strong>$18 <small class="currency">USD</small><span class="payment-note"> (one-time purchase)</span></strong><span>Windows 10 / 11</span></div>
         <div class="hero-actions"><a class="button primary" href="#trial">Try it free</a><a class="button outline" href="#purchase">Buy Now</a></div>
@@ -247,24 +247,55 @@
   <section class="wrap section features-section" id="features" aria-labelledby="features-title">
     <div class="section-heading"><h2 class="numbered" id="features-title"><span>Features</span></h2><p>Write prompts, run batches and organize your generated images in one place.</p></div>
     <div class="feature-grid">
-      <article class="feature"><svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="11" height="6" rx="1.5"/><path d="M18 14v6m-3-3h6"/></svg><h3>Find and build prompts</h3><p>Quickly find useful prompts and frequently used tags.</p>
-        <ul class="feature-list"><li><strong>Prompt search</strong><span>Search a built-in database for prompts to use as references</span></li><li><strong>Tag completion &amp; presets</strong><span>Autocomplete tags and load presets</span></li><li><strong>Wildcards</strong><span>Generate prompt variations</span></li></ul></article>
-      <article class="feature"><svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg><h3>Automate generation</h3><p>Hand off the generation you used to repeat by hand.</p>
-        <ul class="feature-list"><li><strong>Batch generation</strong><span>Generate multiple batches automatically</span></li><li><strong>Story generation</strong><span>Create a story and matching illustrations from characters and a synopsis</span></li><li><strong>Manga mode</strong><span>Place characters on a page divided into panels and generate the whole page at once</span></li><li><strong>Command line (CLI)</strong><span>Run image generation from the command line</span></li></ul></article>
-      <article class="feature"><svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><h3>Organize and finish</h3><p>Keep working with your images in the same app.</p>
-        <ul class="feature-list"><li><strong>History</strong><span>Quickly pull up images from your generation history</span></li><li><strong>Tagger</strong><span>Generate tags that reproduce an existing image</span></li><li><strong>Proprietary upscaling</strong><span>Upscale without spending Anlas, often with better results than the official upscaler. *Opus plan only</span></li><li><strong>Eagle integration</strong><span>Send generated images to Eagle</span></li></ul></article>
+      <article class="feature"><svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="11" height="6" rx="1.5"/><path d="M18 14v6m-3-3h6"/></svg><h3>Prompt creation</h3>
+        <ul class="feature-list">
+          <li><strong>Tag completion &amp; presets</strong><span>Autocomplete tags and load saved presets</span></li>
+          <li><strong>Wildcards</strong><span>Vary outfits, backgrounds and other details across images</span></li>
+          <li><strong>Prompt search</strong><span>Find examples in the built-in prompt database</span></li>
+          <li><strong>Tagger</strong><span>Get tag suggestions from your own images</span></li>
+        </ul>
+      </article>
+      <article class="feature"><svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg><h3>Image generation &amp; automation</h3>
+        <ul class="feature-list">
+          <li><strong>Batch generation</strong><span>Set an image count or time limit. You can also start each generation manually.</span>
+            <small class="batch-note">Review <a class="text-link" href="https://image.novelai.net/docs/index.html" target="_blank" rel="noopener">NovelAI’s usage policy</a> and use this feature at your own risk.</small>
+          </li>
+          <li><strong>Manga mode</strong><span>Arrange panels and characters to generate a manga page at a time</span></li>
+          <li><strong>Story generation</strong><span>Turn characters and a synopsis into an illustrated story</span></li>
+        </ul>
+      </article>
+      <article class="feature"><svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><h3>Organization &amp; finishing</h3>
+        <ul class="feature-list">
+          <li><strong>History</strong><span>Retrieve past images and reuse their generation settings</span></li>
+          <li><strong>Custom upscaling</strong><span>Increase resolution without spending Anlas (Opus only)</span></li>
+          <li><strong>Eagle integration</strong><span>Send generated images to Eagle</span></li>
+        </ul>
+      </article>
     </div>
-    <div class="official-features"><h3>All the NovelAI<br>features you know</h3><ul><li>Access to almost all basic image generation features</li><li>Supports NovelAI Diffusion V5 (Full / Curated / Economy)</li><li>Text-to-Image, Image-to-Image, and Inpainting</li><li>NovelAI Potion and Precise Reference</li><li>Director Tools (clutter/background removal, line art/sketch, colorization, expression changes)</li><li>Prompt chunks</li></ul></div>
     <div class="capability-table">
-      <dl><div><dt>Your data</dt><dd>Settings, history, and generated images are stored on your PC<small>Only the prompts and input or reference images needed for generation are sent to the NovelAI API. nekzuk Software does not collect or store them.</small></dd></div><div><dt>What you need</dt><dd>A NovelAI API key and an internet connection</dd></div></dl>
-      <dl><div><dt>UI languages</dt><dd>English / Japanese / Chinese (Simplified &amp; Traditional) / Korean</dd></div><div><dt>Updates</dt><dd>New version notifications and in-app updates</dd></div></dl>
+      <dl>
+        <div><dt>Supported models</dt><dd>All NovelAI image generation models, including NovelAI Diffusion V5</dd></div>
+        <div><dt>References &amp; prompts</dt><dd>NovelAI Potion / Precise Reference / Prompt chunks</dd></div>
+        <div><dt>Extensions &amp; integration</dt><dd>Generate images from the command line (CLI)</dd></div>
+      </dl>
+      <dl>
+        <div><dt>Generation &amp; editing</dt><dd>Text-to-Image / Image-to-Image / Inpainting</dd></div>
+        <div><dt>Director Tools</dt><dd>Remove clutter or backgrounds, create line art or sketches, colorize images and change expressions</dd></div>
+        <div><dt>UI languages</dt><dd>English / Japanese / Chinese (Simplified &amp; Traditional) / Korean</dd></div>
+      </dl>
     </div>
-    <p class="feature-note">For detailed instructions, see the <a class="text-link" href="assets/manual/nai-smart-studio/nai-smart-studio_online_manual.html" target="_blank" rel="noopener">online manual <span aria-hidden="true">→</span></a>.</p>
   </section>
 
   <section class="workflow-section wide-preview" id="how-to" aria-labelledby="workflow-title"><div class="wrap workflow-grid">
     <div class="app-preview" id="ui"><div class="preview-toolbar"><span id="ui-theme-label">NAI Smart Studio / Interface</span><div class="ui-switch" role="group" aria-label="Screenshot theme" hidden><button type="button" data-ui="light" aria-pressed="true">Light</button><button type="button" data-ui="dark" aria-pressed="false">Dark</button></div></div><a class="ui-image" data-ui-panel="light" id="ui-light-preview" href="assets/nai/ui_en.png" data-zoom data-zoom-title="NAI Smart Studio interface — Light" aria-label="Enlarge the light interface screenshot"><img src="assets/nai/ui_en.png" width="2560" height="1528" loading="lazy" alt="NAI Smart Studio English interface, light theme"></a><a class="ui-image" data-ui-panel="dark" id="ui-dark-preview" href="assets/nai/ui_en_dark.png" data-zoom data-zoom-title="NAI Smart Studio interface — Dark" aria-label="Enlarge the dark interface screenshot"><img src="assets/nai/ui_en_dark.png" width="2560" height="1528" loading="lazy" alt="NAI Smart Studio English interface, dark theme"></a><p class="image-note">Click to enlarge</p></div>
-    <div class="workflow-copy"><h2 class="numbered" id="workflow-title"><span>How it works</span></h2><p class="section-description">All you need is a NovelAI account and an API key.</p><ol class="steps"><li><span class="step-number">1</span><div><h3>Get a NovelAI account</h3><p>A subscription or purchased Anlas is required.</p></div></li><li><span class="step-number">2</span><div><h3>Get an API key</h3><p>From the official NovelAI website.</p></div></li><li><span class="step-number">3</span><div><h3>Enter the API key</h3><p>In the NAI Smart Studio settings.</p></div></li><li><span class="step-number">4</span><div><h3>Enter a prompt and generate</h3><p>Start generating and review the results.</p></div></li></ol><a class="video-link" href="assets/manual/nai-smart-studio/nai-smart-studio_online_manual.html" target="_blank" rel="noopener"><span class="play-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M4 19V5M8 7h7"/></svg></span><span>Online manual<small>Detailed instructions</small></span><span aria-hidden="true">→</span></a></div>
+    <div class="workflow-copy"><h2 class="numbered" id="workflow-title"><span>How it works</span></h2><p class="section-description">All you need is a NovelAI account and an API key.</p>
+      <ol class="steps">
+        <li><span class="step-number">1</span><div><h3>Set up your API key</h3><p>Get your API key from NovelAI and enter it in Settings.</p></div></li>
+        <li><span class="step-number">2</span><div><h3>Build a prompt</h3><p>Use prompt search, tag completion and presets.</p></div></li>
+        <li><span class="step-number">3</span><div><h3>Generate images</h3><p>Choose how many images to generate or how long to run the batch.</p></div></li>
+        <li><span class="step-number">4</span><div><h3>Review and reuse results</h3><p>Open past images in History and adjust their settings for the next batch.</p></div></li>
+      </ol>
+      <a class="video-link" href="assets/manual/nai-smart-studio/nai-smart-studio_online_manual.html" target="_blank" rel="noopener"><span class="play-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M4 19V5M8 7h7"/></svg></span><span>Online manual<small>Detailed instructions</small></span><span aria-hidden="true">→</span></a></div>
   </div></section>
 
   <section class="wrap section requirements-section" id="requirements" aria-labelledby="requirements-title"><div class="split-heading"><div><h2 class="numbered" id="requirements-title"><span>Requirements</span></h2><p class="section-description">Images are generated on NovelAI's servers, so an internet connection is required.</p></div><div class="specifications"><dl><div><dt>OS</dt><dd>Windows 10 / 11 <small>64bit</small></dd></div><div><dt>Memory</dt><dd>8 GB or more recommended</dd></div><div><dt>Application size</dt><dd>About 600 MB <small>Prompt Search / Tagger data needs about 9 GB more</small></dd></div><div><dt>NovelAI</dt><dd>Subscription or purchased Anlas required <small>Subscription: Tablet, Scroll, or Opus</small></dd></div><div><dt>Network</dt><dd>Internet connection required<small>For NovelAI API features, update checks, in-app updates in the paid version, and downloads of required additional data</small></dd></div></dl></div></div></section>

@@ -10,11 +10,11 @@
       panels.forEach(panel => { panel.hidden = panel.dataset[panelKey] !== value; });
     }
     buttons.forEach(button => button.addEventListener('click', () => select(button.dataset[buttonKey])));
-    // Pages other than AutoMosaic use their own sample names; fall back to the first tab.
+    // Use the first tab unless a valid initial value is specified.
     select(buttons.some(button => button.dataset[buttonKey] === initial) ? initial : buttons[0].dataset[buttonKey]);
     buttons[0].parentElement.hidden = false;
   }
-  setupSwitcher('[data-sample]', '[data-sample-panel]', 'sample', 'samplePanel', 'people');
+  setupSwitcher('[data-sample]', '[data-sample-panel]', 'sample', 'samplePanel');
   setupSwitcher('[data-ui]', '[data-ui-panel]', 'ui', 'uiPanel', 'light');
   root.classList.add('enhanced');
 
