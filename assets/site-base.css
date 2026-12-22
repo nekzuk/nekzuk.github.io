@@ -151,6 +151,9 @@ html[lang="en"] body {
   background: var(--card2, var(--bg-card));
   border-color: var(--accent);
 }
+/* Manuals do not load support.css; match its control border colors here. */
+[data-site-page="manual"] .site-theme-toggle:not(:hover) { border-color: #85858f; }
+[data-site-page="manual"][data-site-theme="dark"] .site-theme-toggle:not(:hover) { border-color: #687b93; }
 .site-theme-toggle:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;

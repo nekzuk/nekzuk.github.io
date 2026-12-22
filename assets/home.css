@@ -102,11 +102,12 @@ h1 em{font-style:normal;color:var(--accent-text, var(--accent))}
 .news{border-top:1px solid var(--line);padding:39px 0 48px;display:grid;grid-template-columns:210px 1fr;gap:40px}
 .news h2{font-size:22px;letter-spacing:-.04em}
 .news ul{margin:0;padding:0;list-style:none}
-.news li{display:grid;grid-template-columns:100px 1fr;gap:23px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}
+.news li{display:grid;grid-template-columns:100px minmax(0,1fr) auto;align-items:baseline;gap:23px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}
 .news li:first-child{padding-top:1px}
 .news time{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
-.news a{display:flex;justify-content:space-between;gap:20px}
-.news li>span a{display:inline;text-decoration:underline;text-underline-offset:3px}
+.news-links{display:flex;flex-wrap:wrap;gap:0 20px}
+.news-links a{padding:3px 0;font-weight:600;white-space:nowrap;color:var(--accent-text, var(--accent))}
+.news-links a:hover{text-decoration:underline;text-underline-offset:4px}
 .site-footer{border-top:1px solid var(--line);padding:38px 0 24px;background:var(--surface)}
 .footer-top{display:flex;justify-content:space-between;gap:30px}
 .footer-top p{font-size:12px;color:var(--muted);margin-top:8px}

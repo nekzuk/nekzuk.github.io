@@ -1,9 +1,15 @@
+/* Light-theme control borders keep at least 3:1 contrast with page backgrounds. */
+:root { --control-line: #85858f; }
+
 /* Shared dark-theme colors for text and controls. Keep fills and dividers unchanged. */
 :root[data-site-theme="dark"] {
   --accent-text: #d6ccff;
   --selected-text: #fff;
   --control-line: #687b93;
 }
+
+/* Outline the site icon, whose dark navy blends into the dark background. */
+:root[data-site-theme="dark"] .brand img { box-shadow: 0 0 0 1px #8fa3bd; }
 
 /* Shared price labels and contact area */
 strong .payment-note {

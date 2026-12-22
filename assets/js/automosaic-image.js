@@ -18,6 +18,19 @@
   setupSwitcher('[data-ui]', '[data-ui-panel]', 'ui', 'uiPanel', 'light');
   root.classList.add('enhanced');
 
+  // Show a hint while the in-page menu has more links to the right.
+  const sectionNav = document.querySelector('.section-nav-inner');
+  if (sectionNav) {
+    const updateHint = () => {
+      const remaining = sectionNav.scrollWidth - sectionNav.clientWidth - sectionNav.scrollLeft;
+      sectionNav.classList.toggle('has-more', remaining > 2);
+    };
+    sectionNav.addEventListener('scroll', updateHint, { passive: true });
+    window.addEventListener('resize', updateHint);
+    window.addEventListener('load', updateHint);
+    updateHint();
+  }
+
   const dialog = document.querySelector('.image-dialog');
   const dialogImage = dialog.querySelector('img');
   document.querySelectorAll('[data-zoom]').forEach(link => {

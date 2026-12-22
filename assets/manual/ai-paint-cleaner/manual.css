@@ -175,7 +175,7 @@ figcaption{font-size:13px;color:var(--sub);margin-top:6px}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;align-items:start}
 .pair>div{position:relative}
 .pair i{position:absolute;left:6px;top:6px;font-style:normal;font-size:11px;background:rgb(0 0 0 / .6);color:#fff;padding:0 6px;border-radius:3px}
-.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;margin-top:10px}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:14px;margin-top:10px}
 .mode{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow);border-top:4px solid var(--mc)}
 .mode h3{margin:0;font-size:16px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
 .mode h3 small{font-size:12px;font-weight:600;color:var(--mc)}
@@ -221,6 +221,11 @@ ol.flow p{margin:0 0 4px;font-size:13.5px;color:var(--sub)}
   .side a img{display:none}
   .side a.home{border:0;width:100%}
 }
+/* Stack picture and table before unwrapped item names push the table off screen. */
+@media (width <= 900px){
+  .fig.sidefig{grid-template-columns:minmax(0,1fr)}
+  .fig.sidefig .pic{max-width:var(--pw)}
+}
 @media (width <= 760px){
   .top{flex-wrap:wrap;padding:10px 16px;gap:10px}
   .search{order:3;max-width:none;flex-basis:100%}
@@ -228,9 +233,8 @@ ol.flow p{margin:0 0 4px;font-size:13.5px;color:var(--sub)}
   .start{grid-template-columns:1fr 1fr}
   .am{grid-template-columns:1fr}
   .amlinks a{white-space:normal}
-  .two,.fig.sidefig,.splitcols,ol.flow li{grid-template-columns:1fr}
+  .two,.splitcols,ol.flow li{grid-template-columns:1fr}
   ol.flow li>.pic{grid-column:1;grid-row:auto}
-  .fig.sidefig .pic{max-width:var(--pw)}
   .rg .lbl{display:none}
   .pop{position:static;width:auto;margin-top:10px}
   .gallery,.gallery.wide{grid-template-columns:1fr}
@@ -240,6 +244,10 @@ ol.flow p{margin:0 0 4px;font-size:13.5px;color:var(--sub)}
   .rows td:last-child{padding-bottom:8px}
   .stripscroll{overflow-x:auto;padding-bottom:4px}
   .stripbox{min-width:min(var(--sw),900px)}
+}
+/* Key names cannot shrink into two columns on very narrow phones. */
+@media (width <= 370px){
+  .start{grid-template-columns:minmax(0,1fr)}
 }
 @media print{.top,.side,.toc,.pn{display:none}main.detail{display:block}}
 
