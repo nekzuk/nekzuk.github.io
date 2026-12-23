@@ -64,7 +64,7 @@
 
     if (
       hostname.endsWith("booth.pm") &&
-      /^\/items\/\d+/.test(url.pathname)
+      /^\/(en\/)?items\/\d+/.test(url.pathname)
     ) {
       return { eventName: "store_product_click", channel: "booth" };
     }
