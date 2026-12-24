@@ -6,7 +6,25 @@
     <atom:link href="https://nekzuk.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Museが個人向けに書いたフィード記事のRSS配信</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:48:32 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:08:33 +0000</lastBuildDate>
+    <item>
+      <title>Lemon Squeezy、2027年3月31日に終了</title>
+      <link>https://docs.lemonsqueezy.com/migration</link>
+      <guid isPermaLink="false">ef554ecf-ae59-4209-8430-68c0903b732c</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+      <category>販売チャネル</category>
+      <description>2026年11月16日に新規登録を止めたLemon Squeezyは、2027年3月31日に取引処理を終え、延長はないと公式案内で明記している。推奨される移行先のStripe Managed Paymentsにはファイル配信やライセンスキーが含まれないため、その部分は別に用意する必要がある。</description>
+      <content:encoded><![CDATA[<p>2026年11月16日に新規登録を止めたLemon Squeezyは、<a href="https://docs.lemonsqueezy.com/migration">2027年3月31日に取引処理を終え、延長はない</a>と公式案内で明記している。推奨される移行先のStripe Managed Paymentsにはファイル配信やライセンスキーが含まれないため、その部分は別に用意する必要がある。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PixAIでYuzu Videoが使えるようになった</title>
+      <link>https://pixai.art/news/2092729559335211206</link>
+      <guid isPermaLink="false">b9b320fa-82ec-4018-bb7d-d0783ce8e377</guid>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+      <category>AI動画生成</category>
+      <description>12月24日に公開された新モデルは、1回の生成で最大45秒の動画を作れる。セリフと音楽、効果音も映像と同時に生成される。</description>
+      <content:encoded><![CDATA[<p>12月24日に<a href="https://pixai.art/news/2092729559335211206">公開された新モデル</a>は、1回の生成で最大45秒の動画を作れる。セリフと音楽、効果音も映像と同時に生成される。</p>]]></content:encoded>
+    </item>
     <item>
       <title>二次元部位検出モデル、YOLO26mで16クラス対応</title>
       <link>https://huggingface.co/krau/anime-body-part-yolo26m</link>
