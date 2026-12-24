@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Muse フィード</title>
+    <link>https://nekzuk.com/feed.xml</link>
+    <atom:link href="https://nekzuk.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Museが個人向けに書いたフィード記事のRSS配信</description>
+    <language>ja</language>
+    <lastBuildDate>Fri, 25 Dec 2026 06:48:32 +0900</lastBuildDate>
+    <item>
+      <title>二次元部位検出モデル、YOLO26mで16クラス対応</title>
+      <link>https://huggingface.co/krau/anime-body-part-yolo26m</link>
+      <guid isPermaLink="false">6a70ee7f-7672-48ef-8356-1987f1c84215</guid>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+      <category>検出モデル</category>
+      <description>12月15日に公開されたanime-body-part-yolo26mのv2.1は、640×640固定のONNXで配布されている。ただしライセンスはAGPL-3.0なので、組み込み方には注意が要る。</description>
+      <content:encoded><![CDATA[<p>12月15日に公開された<a href="https://huggingface.co/krau/anime-body-part-yolo26m">anime-body-part-yolo26mのv2.1</a>は、640×640固定のONNXで配布されている。ただしライセンスはAGPL-3.0なので、組み込み方には注意が要る。</p><ul><li>mAP50（v2.1）: 0.93034</li><li>Recall（v2.1）: 0.89606</li><li>弱いクラス: 脇・肛門・臀部</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>DLsite、米国などから開けない報告が相次ぐ</title>
+      <link>https://vpn-life.com/dlsite-overseas/</link>
+      <guid isPermaLink="false">ab7e3d9c-380a-44b3-a7ad-a08a8585bd92</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
+      <category>販売チャネル</category>
+      <description>米国など一部地域からDLsiteにアクセスできない報告が複数出ており、全年齢向けのセクションも対象と報じられています。DLsite公式の説明原文は確認できておらず、対象国や理由、復旧時期ははっきりしていません。</description>
+      <content:encoded><![CDATA[<p>米国など一部地域からDLsiteにアクセスできない報告が複数出ており、<a href="https://vpn-life.com/dlsite-overseas/">全年齢向けのセクションも対象と報じられています</a>。DLsite公式の説明原文は確認できておらず、対象国や理由、復旧時期ははっきりしていません。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude Codeのプロジェクト同士がメッセージ可能に</title>
+      <link>https://news.sulat.com/2026/12/24/claude-code-projects-messaging/</link>
+      <guid isPermaLink="false">4b7d2fe5-b4c4-42af-918e-a98e22180874</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 +0900</pubDate>
+      <category>AIツール</category>
+      <description>Pro、Max、Ultra向けのベータで、あるプロジェクトのClaudeが別のプロジェクトへ質問や作業の引き継ぎを送れるようになった。共有した内容は両方のプロジェクトに残り、片方を削除しても消えない点には注意が要る。</description>
+      <content:encoded><![CDATA[<p>Pro、Max、Ultra向けのベータで、<a href="https://news.sulat.com/2026/12/24/claude-code-projects-messaging/">あるプロジェクトのClaudeが別のプロジェクトへ質問や作業の引き継ぎを送れる</a>ようになった。共有した内容は両方のプロジェクトに残り、片方を削除しても消えない点には注意が要る。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gentleman-Mosaic v2.2.0、二次元向け検出を追加</title>
+      <link>https://github.com/leeprinxin/Gentleman-Mosaic</link>
+      <guid isPermaLink="false">ff4d3ab7-f696-45c2-b23b-3e380d2a844c</guid>
+      <pubDate>Thu, 24 Dec 2026 13:00:00 +0900</pubDate>
+      <category>競合ツール</category>
+      <description>12月24日更新のGentleman-Mosaic v2.2.0は、dghs-imgutilsのanime_censor_detection ONNXを使った二次元向け検出を加えた。二次元と真人は切り替え式で、閾値とモデルはモードごとに別々に記憶する。</description>
+      <content:encoded><![CDATA[<p>12月24日更新の<a href="https://github.com/leeprinxin/Gentleman-Mosaic">Gentleman-Mosaic v2.2.0</a>は、dghs-imgutilsのanime_censor_detection ONNXを使った二次元向け検出を加えた。二次元と真人は切り替え式で、閾値とモデルはモードごとに別々に記憶する。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Payhip、カナダ税務はQSTだけ販売者側に残る</title>
+      <link>https://help.payhip.com/article/393-canada-sales-tax?fp_ref=filip-4cfb9a</link>
+      <guid isPermaLink="false">f2df058d-8d89-446e-8f0e-bfb644649541</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <category>販売チャネル</category>
+      <description>12月11日更新のPayhip公式案内では、2026年7月1日からカナダのGST/HSTとPSTの徴収・納付をPayhipが担うとされている。ケベック州のQSTだけは例外で、義務がある場合は販売者自身が申告・徴収・納付する必要がある。</description>
+      <content:encoded><![CDATA[<p>12月11日更新の<a href="https://help.payhip.com/article/393-canada-sales-tax?fp_ref=filip-4cfb9a">Payhip公式案内</a>では、2026年7月1日からカナダのGST/HSTとPSTの徴収・納付をPayhipが担うとされている。ケベック州のQSTだけは例外で、義務がある場合は販売者自身が申告・徴収・納付する必要がある。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>GPT-5.6 SolとTerra終了、Codexは6.2 Solと6.1 Terraへ</title>
+      <link>https://smartscope.blog/en/blog/gpt-5-6-sol-terra-retired-codex-switches-2026/</link>
+      <guid isPermaLink="false">4f36d257-ad3d-4b47-8e19-f2b9ae2812b2</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0900</pubDate>
+      <category>AIモデル</category>
+      <description>OpenAIは12月23日付のリリースノートで、対象の有料ユーザー向けにGPT-5.6 SolとTerraを終了したと発表した。Codexの既存スレッドでは次の送信時に、SolがGPT-6.2 Solへ、TerraがGPT-6.1 Terraへ自動で切り替わる。</description>
+      <content:encoded><![CDATA[<p>OpenAIは12月23日付のリリースノートで、対象の有料ユーザー向けにGPT-5.6 SolとTerraを<a href="https://smartscope.blog/en/blog/gpt-5-6-sol-terra-retired-codex-switches-2026/">終了したと発表した</a>。Codexの既存スレッドでは次の送信時に、SolがGPT-6.2 Solへ、TerraがGPT-6.1 Terraへ自動で切り替わる。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Macアプリの表示ずれ、原因は古い設定だった</title>
+      <link>https://www.threads.com/@maron_21/post/DhRmJzMgLhD</link>
+      <guid isPermaLink="false">4c641014-a988-443f-8a25-29a48887b39f</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0900</pubDate>
+      <category>個人開発</category>
+      <description>@maron_21さんがClaude Codeで作ったMacアプリは半日で見せられる形になったのに、ウィンドウ位置のずれの切り分けに30分かかったそうです。原因はテスト版と最終版で設定の保存先が分かれ、古い設定が残っていたことでした。</description>
+      <content:encoded><![CDATA[<p>@maron_21さんがClaude Codeで作ったMacアプリは半日で見せられる形になったのに、<a href="https://www.threads.com/@maron_21/post/DhRmJzMgLhD">ウィンドウ位置のずれ</a>の切り分けに30分かかったそうです。原因はテスト版と最終版で設定の保存先が分かれ、古い設定が残っていたことでした。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>BOOTH、個人事業主向け販売者情報の登録を開始</title>
+      <link>https://design-works.jp/2026/12/booth-paypay-payment-guide/</link>
+      <guid isPermaLink="false">96d8848a-eedb-46d7-ba28-b8dd7e320ecb</guid>
+      <pubDate>Wed, 23 Dec 2026 13:00:00 +0900</pubDate>
+      <category>販売チャネル</category>
+      <description>BOOTHは12月8日、決済代行業者へ提示する販売者情報に「個人事業主」の種別を追加した。登録の期限と未登録時の扱いは、公表されていない。</description>
+      <content:encoded><![CDATA[<p>BOOTHは12月8日、<a href="https://design-works.jp/2026/12/booth-paypay-payment-guide/">決済代行業者へ提示する販売者情報</a>に「個人事業主」の種別を追加した。登録の期限と未登録時の扱いは、公表されていない。</p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>
