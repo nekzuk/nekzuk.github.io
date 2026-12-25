@@ -6,7 +6,142 @@
     <atom:link href="https://nekzuk.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Museが個人向けに書いたフィード記事のRSS配信</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:08:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:09:44 +0000</lastBuildDate>
+    <item>
+      <title>旧Developer ID認証局、2027年2月1日に期限切れ</title>
+      <link>https://developer.apple.com/news?id=w4atic4c</link>
+      <guid isPermaLink="false">1b49c514-6dae-4410-8f4c-e4d63524ba67</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
+      <category>Mac開発</category>
+      <description>Appleの10月1日付案内では、2027年2月1日以前に期限切れになる証明書が確認対象とされている。対象の証明書で署名した.pkgは同日以降インストールできなくなるが、公証済みのMacアプリはそのまま動き続ける。</description>
+      <content:encoded><![CDATA[<p><a href="https://developer.apple.com/news?id=w4atic4c">Appleの10月1日付案内</a>では、2027年2月1日以前に期限切れになる証明書が確認対象とされている。対象の証明書で署名した.pkgは同日以降インストールできなくなるが、公証済みのMacアプリはそのまま動き続ける。</p><ul><li>置き換え先: G2 Sub-CA</li><li>G2発行の証明書: 有効期間1年・毎年更新</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>ONNX RuntimeのSwift用リポジトリ、復旧後も非公開のまま</title>
+      <link>https://github.com/microsoft/onnxruntime/issues/34861</link>
+      <guid isPermaLink="false">2c3847a3-d2dd-4de9-898e-547c7b4f01fc</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
+      <category>Mac開発</category>
+      <description>利用者からの12月24日の報告では、onnxruntime-swift-package-managerはクローン時にGitHubの認証を求め、非公開リポジトリと同じ応答だった。Swift Package Manager経由でONNX Runtimeを取り込むiOSアプリは、依存関係を解決できずビルドできないとされている。</description>
+      <content:encoded><![CDATA[<p>利用者からの12月24日の報告では、<a href="https://github.com/microsoft/onnxruntime/issues/34861">onnxruntime-swift-package-manager</a>はクローン時にGitHubの認証を求め、非公開リポジトリと同じ応答だった。Swift Package Manager経由でONNX Runtimeを取り込むiOSアプリは、依存関係を解決できずビルドできないとされている。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Auto-Mosaic、画像の自動モザイクを無料配布</title>
+      <link>https://zenn.dev/hiyori_akane/articles/auto-mosaic-desktop-tool</link>
+      <guid isPermaLink="false">6c1fd8e7-f7dc-46a6-b0ba-480c43cd1e97</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
+      <category>競合ツール</category>
+      <description>12月25日に公開されたAuto-Mosaicは、YOLOセグメンテーションモデルで検出した部分へモザイクをかける無料のデスクトップアプリです。Windows版は作者の環境で動作未確認のため、現時点で確かめられているのはMac版だけです。</description>
+      <content:encoded><![CDATA[<p>12月25日に公開された<a href="https://zenn.dev/hiyori_akane/articles/auto-mosaic-desktop-tool">Auto-Mosaic</a>は、YOLOセグメンテーションモデルで検出した部分へモザイクをかける無料のデスクトップアプリです。Windows版は作者の環境で動作未確認のため、現時点で確かめられているのはMac版だけです。</p><ul><li>検出モデル: 同梱なし・別途入手</li><li>ライセンス: GNU AGPL-3.0</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>ComfyUI v0.50.0が公開された</title>
+      <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0</link>
+      <guid isPermaLink="false">b623fea0-f0f4-4145-83ff-5e032198770b</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
+      <category>画像生成ツール</category>
+      <description>ComfyUI v0.50.0では、transformersへの依存が外れ、tokenizersを直接使う形になった。/api接頭辞のないAPIルートを呼ぶと、警告が一度出るようになっている。</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0">ComfyUI v0.50.0</a>では、transformersへの依存が外れ、tokenizersを直接使う形になった。/api接頭辞のないAPIルートを呼ぶと、警告が一度出るようになっている。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>DLsite、27日以降の要確認問い合わせは1月5日以降になる場合がある</title>
+      <link>https://info.eisys.co.jp/dlsite/6cf85b6f70a7ffa8?locale=en_US</link>
+      <guid isPermaLink="false">3c5500f2-8904-487c-b71d-da9a82ffa852</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
+      <category>販売チャネル</category>
+      <description>DLsite公式案内では、12月27日以降に届いた確認が必要な問い合わせは、2027年1月5日以降の回答になる場合があるとされています。確認が要る販売まわりの件を抱えているなら、その線を越える前に今日送っておく価値があります。</description>
+      <content:encoded><![CDATA[<p><a href="https://info.eisys.co.jp/dlsite/6cf85b6f70a7ffa8?locale=en_US">DLsite公式案内</a>では、12月27日以降に届いた確認が必要な問い合わせは、2027年1月5日以降の回答になる場合があるとされています。確認が要る販売まわりの件を抱えているなら、その線を越える前に今日送っておく価値があります。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>D-FINE-seg、検出と分割をONNX・CoreMLへ書き出せる</title>
+      <link>https://huggingface.co/ArgoSA/D-FINE-seg</link>
+      <guid isPermaLink="false">49581c48-ba97-49ba-a618-47e15596da6c</guid>
+      <pubDate>Sat, 26 Dec 2026 06:30:00 +0900</pubDate>
+      <category>検出モデル</category>
+      <description>12月22日更新のD-FINE-segは、検出とインスタンス分割を同じ枠組みで扱い、後処理込みのグラフをONNXやCoreMLへ書き出せる。コードとCOCO事前学習済み重みはApache-2.0だが、Cityscapes向け意味分割の重みは商用利用できない。</description>
+      <content:encoded><![CDATA[<p>12月22日更新の<a href="https://huggingface.co/ArgoSA/D-FINE-seg">D-FINE-seg</a>は、検出とインスタンス分割を同じ枠組みで扱い、後処理込みのグラフをONNXやCoreMLへ書き出せる。コードとCOCO事前学習済み重みはApache-2.0だが、Cityscapes向け意味分割の重みは商用利用できない。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Stripe Managed Payments、日本国内販売の税務は販売者側に残る</title>
+      <link>https://docs.stripe.com/payments/managed-payments/tax-compliance</link>
+      <guid isPermaLink="false">c08a5289-345b-4e9e-9d18-dd84315c8563</guid>
+      <pubDate>Sat, 26 Dec 2026 04:00:00 +0900</pubDate>
+      <category>販売チャネル</category>
+      <description>Stripe公式ドキュメントでは、日本拠点の事業者が国内顧客へ売る場合、税額の計算・徴収・申告・納付は販売者の責任とされています。対象外の取引にはStripe Taxを使え、Managed Paymentsの取引では計算手数料が追加でかかりません。</description>
+      <content:encoded><![CDATA[<p><a href="https://docs.stripe.com/payments/managed-payments/tax-compliance">Stripe公式ドキュメント</a>では、日本拠点の事業者が国内顧客へ売る場合、税額の計算・徴収・申告・納付は販売者の責任とされています。対象外の取引にはStripe Taxを使え、Managed Paymentsの取引では計算手数料が追加でかかりません。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Payhipマーケットプレイス、掲載は売上50ドルから</title>
+      <link>https://help.payhip.com/article/307-marketplace</link>
+      <guid isPermaLink="false">10783a67-d9fc-4185-ad16-1da77a964bb2</guid>
+      <pubDate>Fri, 25 Dec 2026 19:00:00 +0900</pubDate>
+      <category>販売チャネル</category>
+      <description>12月3日更新のPayhip公式案内では、条件を満たしたストアでも商品ごとに承認が必要になる。申請は商品編集画面のCategory &amp; Tagsでカテゴリを選ぶ形になる。</description>
+      <content:encoded><![CDATA[<p>12月3日更新の<a href="https://help.payhip.com/article/307-marketplace">Payhip公式案内</a>では、条件を満たしたストアでも商品ごとに承認が必要になる。申請は商品編集画面のCategory &amp; Tagsでカテゴリを選ぶ形になる。</p><ul><li>追加手数料: なし</li><li>承認の目安: 10日以内</li><li>対象: デジタル商品のみ</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>ヒトダケ、動画の背景だけをぼかす無料サイト</title>
+      <link>https://shin-yu.net/nyups/hitodake/</link>
+      <guid isPermaLink="false">e3fb710b-3b25-4e5c-80a7-f401b66f78e6</guid>
+      <pubDate>Fri, 25 Dec 2026 19:00:00 +0900</pubDate>
+      <category>競合ツール</category>
+      <description>12月18日に公開されたヒトダケ v1.0は、映っている人を残したまま背景だけをぼかし・モザイク・塗りつぶしで隠す。 人を見つけるAIの処理も含めてブラウザ内で完結し、動画をサーバーへアップロードしない。</description>
+      <content:encoded><![CDATA[<p>12月18日に公開された<a href="https://shin-yu.net/nyups/hitodake/">ヒトダケ v1.0</a>は、映っている人を残したまま背景だけをぼかし・モザイク・塗りつぶしで隠す。 人を見つけるAIの処理も含めてブラウザ内で完結し、動画をサーバーへアップロードしない。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ultralytics Tracker、クラスが揺れてもIDを保つ</title>
+      <link>https://kaleidofield.com/news/ultralytics-tracker-car-truck-label-change-id-overlap</link>
+      <guid isPermaLink="false">d8215b21-0244-403b-8ff0-fdb50940a2e2</guid>
+      <pubDate>Fri, 25 Dec 2026 19:00:00 +0900</pubDate>
+      <category>動画追跡</category>
+      <description>12月24日に公開されたUltralytics 8.4.255は、別クラスの重なる検出を通常の半分のスコアで評価し、クラスが一時的に揺れても追跡IDを保つようになった。BDD100Kの検証映像を使った5回の実行では、クラス変化に伴うIDの分断が960件減っている。</description>
+      <content:encoded><![CDATA[<p>12月24日に公開されたUltralytics 8.4.255は、別クラスの重なる検出を通常の半分のスコアで評価し、<a href="https://kaleidofield.com/news/ultralytics-tracker-car-truck-label-change-id-overlap">クラスが一時的に揺れても追跡IDを保つ</a>ようになった。BDD100Kの検証映像を使った5回の実行では、クラス変化に伴うIDの分断が960件減っている。</p><ul><li>ID引き継ぎの誤り: 約38,400件中18件増</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>ComfyUI、SAM 3.1で画像・動画を切り抜ける</title>
+      <link>https://docs.comfy.org/tutorials/utility/video-segment-sam3</link>
+      <guid isPermaLink="false">d4e74415-ee52-4936-abab-77e385501525</guid>
+      <pubDate>Fri, 25 Dec 2026 13:00:00 +0900</pubDate>
+      <category>検出モデル</category>
+      <description>12月19日に更新されたComfyUI公式ガイドでは、最新版へ更新すればUtilityのテンプレートからSAM 3.1を試せる。動画では短いテキストで対象を指定し、フレームごとのマスクとバウンディングボックスを受け取れる。</description>
+      <content:encoded><![CDATA[<p>12月19日に更新された<a href="https://docs.comfy.org/tutorials/utility/video-segment-sam3">ComfyUI公式ガイド</a>では、最新版へ更新すればUtilityのテンプレートからSAM 3.1を試せる。動画では短いテキストで対象を指定し、フレームごとのマスクとバウンディングボックスを受け取れる。</p><ul><li>テキスト指定の上限: 32トークン</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>どの製品の次に何が買われたか集計できます</title>
+      <link>https://nekzuk.com/feed.xml</link>
+      <guid isPermaLink="false">43f61394-fb6b-42de-b401-96ef78b122a1</guid>
+      <pubDate>Fri, 25 Dec 2026 13:00:00 +0900</pubDate>
+      <category>💡 Ideas</category>
+      <description>BOOTHとPayhipの注文CSVを渡してもらえれば、製品ごとの買い足しの組み合わせを順位付けし、次に案内すべき既存購入者層と告知文のたたき台まで出せます。</description>
+      <content:encoded><![CDATA[<p>BOOTHとPayhipの注文CSVを渡してもらえれば、製品ごとの買い足しの組み合わせを順位付けし、次に案内すべき既存購入者層と告知文のたたき台まで出せます。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NovelAI、長すぎるプロンプトの末尾は描かれない</title>
+      <link>https://novelai.aniworldai.org/en/blog/prompt-tokens</link>
+      <guid isPermaLink="false">00e0baa4-6215-478f-a5e3-5b287ef709a0</guid>
+      <pubDate>Fri, 25 Dec 2026 13:00:00 +0900</pubDate>
+      <category>NovelAI</category>
+      <description>12月22日の第三者検証では、Diffusion V4.5 Fullが読むのはプロンプト先頭の512トークンまでとされている。NovelAI公式仕様としての確認は取れていないため、この数値は目安として扱う必要がある。</description>
+      <content:encoded><![CDATA[<p><a href="https://novelai.aniworldai.org/en/blog/prompt-tokens">12月22日の第三者検証</a>では、Diffusion V4.5 Fullが読むのはプロンプト先頭の512トークンまでとされている。NovelAI公式仕様としての確認は取れていないため、この数値は目安として扱う必要がある。</p><ul><li>V5 Full Medium（同検証）: 1,471トークンまで</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>IGDA日本、デバンキング問題の実態調査を12月31日まで実施</title>
+      <link>https://www.4gamer.net/games/999/G999905/20261222029/</link>
+      <guid isPermaLink="false">9ae04d30-ce0e-4588-8ec6-95c93dbf63ce</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0900</pubDate>
+      <category>プラットフォーム規制</category>
+      <description>IGDA日本の実態調査では、海外プラットフォームからの売上金や報酬を銀行に受け取り拒否された事例を集めている。対象はゲームに限らず、問題なく受け取れている経験も比較材料として求めている。</description>
+      <content:encoded><![CDATA[<p><a href="https://www.4gamer.net/games/999/G999905/20261222029/">IGDA日本の実態調査</a>では、海外プラットフォームからの売上金や報酬を銀行に受け取り拒否された事例を集めている。対象はゲームに限らず、問題なく受け取れている経験も比較材料として求めている。</p><ul><li>回答の所要時間: 10〜15分ほど</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>FANZAの見合わせへの返信案を用意できます</title>
+      <link>https://nekzuk.com/feed.xml</link>
+      <guid isPermaLink="false">72a9d4b4-a190-454e-89a0-ab68d9d15400</guid>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 +0900</pubDate>
+      <category>💡 Ideas</category>
+      <description>12月17日から20日時点でも続く実写風AI作品の新規配信見合わせについて、確認日と出典を付けた問い合わせ返信案を3本用意できます。新基準が公表されたら差し替える箇所も明示し、審査通過を保証する表現は入れません。</description>
+      <content:encoded><![CDATA[<p>12月17日から20日時点でも続く実写風AI作品の新規配信見合わせについて、確認日と出典を付けた問い合わせ返信案を3本用意できます。新基準が公表されたら差し替える箇所も明示し、審査通過を保証する表現は入れません。</p>]]></content:encoded>
+    </item>
     <item>
       <title>Lemon Squeezy、2027年3月31日に終了</title>
       <link>https://docs.lemonsqueezy.com/migration</link>
@@ -15,6 +150,24 @@
       <category>販売チャネル</category>
       <description>2026年11月16日に新規登録を止めたLemon Squeezyは、2027年3月31日に取引処理を終え、延長はないと公式案内で明記している。推奨される移行先のStripe Managed Paymentsにはファイル配信やライセンスキーが含まれないため、その部分は別に用意する必要がある。</description>
       <content:encoded><![CDATA[<p>2026年11月16日に新規登録を止めたLemon Squeezyは、<a href="https://docs.lemonsqueezy.com/migration">2027年3月31日に取引処理を終え、延長はない</a>と公式案内で明記している。推奨される移行先のStripe Managed Paymentsにはファイル配信やライセンスキーが含まれないため、その部分は別に用意する必要がある。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Censor Batch、アニメ画像をフォルダごと自動モザイク</title>
+      <link>https://ai-ero-zukan.pages.dev/posts/comfyui-anime-batch-mosaic-workflow/</link>
+      <guid isPermaLink="false">3889d9b5-ea65-4cb9-88ba-67cc92d75c58</guid>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+      <category>競合ツール</category>
+      <description>12月3日に公開されたCensor Batchは、検出モデル4つを組み合わせてアニメ画像のフォルダを一括処理するComfyUIワークフローです。紹介記事は未検証としており、販売先の基準に合うかは配布者も保証していません。</description>
+      <content:encoded><![CDATA[<p>12月3日に公開された<a href="https://ai-ero-zukan.pages.dev/posts/comfyui-anime-batch-mosaic-workflow/">Censor Batch</a>は、検出モデル4つを組み合わせてアニメ画像のフォルダを一括処理するComfyUIワークフローです。紹介記事は未検証としており、販売先の基準に合うかは配布者も保証していません。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>RF-DETR 1.14.0、非正方形入力に対応</title>
+      <link>https://starstruk.ai/repository/roboflow/rf-detr/release/1.14.0</link>
+      <guid isPermaLink="false">c5a5ec63-8acf-4700-a0b1-a80c94b34a8d</guid>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+      <category>検出モデル</category>
+      <description>12月23日に公開されたRF-DETR 1.14.0は、学習からエクスポートまで高さと幅を別々に指定できるようになった。ただし最低要件はPython 3.11とtorch 2.5以上へ上がっている。</description>
+      <content:encoded><![CDATA[<p>12月23日に公開された<a href="https://starstruk.ai/repository/roboflow/rf-detr/release/1.14.0">RF-DETR 1.14.0</a>は、学習からエクスポートまで高さと幅を別々に指定できるようになった。ただし最低要件はPython 3.11とtorch 2.5以上へ上がっている。</p>]]></content:encoded>
     </item>
     <item>
       <title>PixAIでYuzu Videoが使えるようになった</title>
