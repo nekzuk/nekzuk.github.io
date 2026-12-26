@@ -209,11 +209,12 @@ a {
   text-decoration: underline;
 }
 
-.language-switch a.current {
+.language-switch .current {
   color: var(--heading-color);
-  pointer-events: none;
-  text-decoration: none;
-  font-weight: 600;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 2px;
 }
 
 .language-switch .divider {

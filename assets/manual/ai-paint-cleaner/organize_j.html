@@ -46,6 +46,7 @@
 <link rel="stylesheet" href="../../site-base.css">
 <link rel="stylesheet" href="manual.css">
 <script src="../../js/site-theme.js"></script>
+<script src="../../js/home.js" defer></script>
 </head>
 <body data-page="organize">
 <header class="top">
@@ -54,9 +55,9 @@
   <div class="search"><input id="q" type="search" autocomplete="off" aria-label="機能名・キーワードで検索" placeholder="機能名・キーワードで検索"><div id="res" class="res" hidden></div></div>
   <div class="site-controls">
     <div class="language-switch">
-      <a href="organize.html" data-keep-hash>English</a>
-      <span class="divider">/</span>
-      <a href="organize_j.html" class="current">日本語</a>
+      <span class="current" aria-current="true">日本語</span>
+      <span class="divider" aria-hidden="true">/</span>
+      <a href="organize.html" lang="en" data-site-lang="en">English</a>
     </div>
     <button class="site-theme-toggle" type="button" aria-label="配色を切り替える" title="配色を切り替える" hidden>
       <svg class="site-theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg>

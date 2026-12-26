@@ -23,8 +23,8 @@
   "products": {
     "automosaic": ["windows", "mac"],
     "automosaic-r18": ["windows", "mac"],
-    "automosaic-video": ["windows"],
-    "automosaic-video-r18": ["windows"],
+    "automosaic-video": ["windows", "mac"],
+    "automosaic-video-r18": ["windows", "mac"],
     "ai-paint-cleaner": ["windows"],
     "nai-smart-studio": ["windows"],
     "ai-meta-cleaner": ["windows"],

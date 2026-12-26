@@ -15,9 +15,6 @@
     e.preventDefault(); location.href = "mailto:" + a.dataset.emailUser + "@" + a.dataset.emailDomain;
   });
 
-  /* keep the current section when switching language */
-  document.querySelectorAll(".language-switch a[data-keep-hash]").forEach(a => a.addEventListener("click", () => { a.href = a.href.split("#")[0] + location.hash; }));
-
   /* ================= home: screen map popover ================= */
   function select(id, scroll) {
     const pop = $("#pop"), shot = $("#shot"); if (!pop) return;

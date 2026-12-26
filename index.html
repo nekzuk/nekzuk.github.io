@@ -50,6 +50,9 @@
   <script>
    (function () {
         try {
+            // Restore the actual history entry when navigating back or forward.
+            const navigation = performance.getEntriesByType('navigation')[0];
+            if (navigation && navigation.type === 'back_forward') return;
             if (localStorage.getItem('site_lang') === 'ja') {
                 location.replace('index_j.html' + location.search + location.hash);
             }
@@ -188,11 +191,11 @@
         "name": "AutoMosaic Video (General)",
         "url": "https://nekzuk.com/automosaic-video.html",
         "image": "https://nekzuk.com/assets/icons/app_video_general.jpg",
-        "description": "Batch video mosaic tool for Windows that automatically detects and tracks people, faces, eyes, text, and license plates, then applies mosaic, blur, or fill",
+        "description": "Batch video mosaic tool for Windows and Mac that automatically detects and tracks people, faces, eyes, text, and license plates, then applies mosaic, blur, or fill",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Windows 10, Windows 11",
-        "softwareVersion": "1.20",
-        "releaseNotes": "https://note.com/nekzuk/n/n2055dcc24917",
+        "operatingSystem": "Windows 10, Windows 11, macOS 14",
+        "softwareVersion": "1.30",
+        "releaseNotes": "https://note.com/nekzuk/n/n0e3647ae727b",
         "offers": {
           "@type": "Offer",
           "price": "25",
@@ -210,11 +213,11 @@
         "name": "AutoMosaic Video (R18)",
         "url": "https://nekzuk.com/automosaic-video-r18.html",
         "image": "https://nekzuk.com/assets/icons/app_video_R18.jpg",
-        "description": "Batch video mosaic tool for Windows that automatically detects and tracks sensitive regions, then applies mosaic, blur, or fill",
+        "description": "Batch video mosaic tool for Windows and Mac that automatically detects and tracks sensitive regions, then applies mosaic, blur, or fill",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Windows 10, Windows 11",
-        "softwareVersion": "1.20",
-        "releaseNotes": "https://note.com/nekzuk/n/n2055dcc24917",
+        "operatingSystem": "Windows 10, Windows 11, macOS 14",
+        "softwareVersion": "1.30",
+        "releaseNotes": "https://note.com/nekzuk/n/n0e3647ae727b",
         "offers": {
           "@type": "Offer",
           "price": "25",
@@ -537,7 +540,7 @@
         Use AI to automatically detect and track targets and apply mosaic or blur across multiple videos. You can also adjust detection results manually.
        </p>
        <div class="family-summary">
-        <p class="product-os"><span class="product-os-label">OS</span><span>Windows</span></p>
+        <p class="product-os"><span class="product-os-label">OS</span><span>Windows & Mac</span></p>
         <div class="price family-price">
          $25
          <small>
@@ -822,6 +825,18 @@
     </h2>
     <ul>
      <li>
+      <time datetime="2026-12-27">
+       2026.12.27
+      </time>
+      <span>
+       AutoMosaic Video v1.30 is now available (Mac version added)
+      </span>
+      <span class="news-links">
+       <a aria-label="AutoMosaic Video General product page" href="automosaic-video.html">General <span aria-hidden="true">→</span></a>
+       <a aria-label="AutoMosaic Video R18 product page" href="automosaic-video-r18.html">R18 <span aria-hidden="true">→</span></a>
+      </span>
+     </li>
+     <li>
       <time datetime="2026-12-20">
        2026.12.20
       </time>
@@ -842,17 +857,6 @@
       <span class="news-links">
        <a aria-label="AutoMosaic General product page" href="automosaic.html">General <span aria-hidden="true">→</span></a>
        <a aria-label="AutoMosaic R18 product page" href="automosaic-r18.html">R18 <span aria-hidden="true">→</span></a>
-      </span>
-     </li>
-     <li>
-      <time datetime="2026-11-07">
-       2026.11.07
-      </time>
-      <span>
-       AI Paint Cleaner v3.40 is now available
-      </span>
-      <span class="news-links">
-       <a aria-label="Product page for AI Paint Cleaner" href="ai-paint-cleaner.html">Product page <span aria-hidden="true">→</span></a>
       </span>
      </li>
     </ul>

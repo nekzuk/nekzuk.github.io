@@ -32,9 +32,11 @@ function page(lang, id) {
   const title = P ? `${P.title} - AI Paint Cleaner ${S.docTitle}` : `AI Paint Cleaner - ${S.docTitle}`;
   const desc = (P ? P.summary + " " + P.lead : M.ui.heroLead).replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*/g, "");
   const body = id === "home" ? V.home() : V.detail(id);
-  const langLinks = lang === "ja"
-    ? `<a href="${file("en")}" data-keep-hash>English</a>\n      <span class="divider">/</span>\n      <a href="${file("ja")}" class="current">日本語</a>`
-    : `<a href="${file("en")}" class="current">English</a>\n      <span class="divider">/</span>\n      <a href="${file("ja")}" data-keep-hash>日本語</a>`;
+  const langLinks = [["ja", "日本語"], ["en", "English"]].map(([code, label]) =>
+    code === lang
+      ? '<span class="current" aria-current="true">' + label + '</span>'
+      : '<a href="' + file(code) + '" lang="' + code + '" data-site-lang="' + code + '">' + label + '</a>'
+  ).join('\n      <span class="divider" aria-hidden="true">/</span>\n      ');
   return `<!doctype html>
 <!-- build.js が自動生成したファイルです。直接編集せず content.${lang}.js を直して node build.js を実行してください。 -->
 <html data-site-page="manual" data-product="ai-paint-cleaner_online_manual" lang="${lang}">
@@ -83,6 +85,7 @@ function page(lang, id) {
 <link rel="stylesheet" href="../../site-base.css">
 <link rel="stylesheet" href="manual.css">
 <script src="../../js/site-theme.js"></script>
+<script src="../../js/home.js" defer></script>
 </head>
 <body data-page="${id}">
 <header class="top">
