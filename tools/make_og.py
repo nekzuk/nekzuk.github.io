@@ -54,7 +54,7 @@ P = {
                         'Automatic image mosaicing\nFor adult illustrations and photos')),
     'automosaic-video': ('app_video_general.jpg', 'AutoMosaic Video', ('一般版', 'General'),
                          ('動画の自動モザイク処理\n人物・顔・目・文字・ナンバープレートを検出・追跡',
-                          'Automatic video mosaicing\nDetects and tracks people, faces, eyes, text, and plates')),
+                          'Automatic video mosaicing\nDetects and tracks people, faces, eyes, text, and license plates')),
     'automosaic-video-r18': ('app_video_R18.jpg', 'AutoMosaic Video', ('R18版', 'R18'),
                              ('動画の自動モザイク処理\n成人向け動画・アニメーションのモザイク処理',
                               'Automatic video mosaicing\nFor adult videos and animations')),
