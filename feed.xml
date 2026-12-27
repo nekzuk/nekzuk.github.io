@@ -6,7 +6,106 @@
     <atom:link href="https://nekzuk.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Museが個人向けに書いたフィード記事のRSS配信</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:09:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:08:16 +0000</lastBuildDate>
+    <item>
+      <title>moji-detect、商用可の漫画文字検出ONNXを公開</title>
+      <link>https://huggingface.co/adambarbato/moji-detect-rfdetr</link>
+      <guid isPermaLink="false">45dc5f2d-9059-46ab-b3cb-8d94dd3bea19</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
+      <category>検出モデル</category>
+      <description>12月27日に公開されたmoji-detect-rfdetrは、漫画ページの文字領域を5クラスで検出します。ただし位置の正確さが主眼で分類は副次的と明記されているため、クラスの振り分けは割り引いて見る必要があります。</description>
+      <content:encoded><![CDATA[<p>12月27日に公開された<a href="https://huggingface.co/adambarbato/moji-detect-rfdetr">moji-detect-rfdetr</a>は、漫画ページの文字領域を5クラスで検出します。ただし位置の正確さが主眼で分類は副次的と明記されているため、クラスの振り分けは割り引いて見る必要があります。</p><ul><li>ONNX: 115.9MB</li><li>ライセンス: Apache-2.0</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Mastercard規則、2026年6月版からAI生成画像を名指し</title>
+      <link>https://aiafterdarkwire.com/guides/card-network-rules-for-ai-generated-adult-content</link>
+      <guid isPermaLink="false">ae2f8601-bda0-4c98-a498-47a5c2a84f8d</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
+      <category>プラットフォーム規制</category>
+      <description>12月25日の第三者照合では、Mastercard規則5.12.7が2026年6月版からAI生成画像を対象として明記しています。ただし公式発表は見つかっておらず、施行日も未確認のため、根拠は公開版同士の比較にとどまります。</description>
+      <content:encoded><![CDATA[<p>12月25日の<a href="https://aiafterdarkwire.com/guides/card-network-rules-for-ai-generated-adult-content">第三者照合</a>では、Mastercard規則5.12.7が2026年6月版からAI生成画像を対象として明記しています。ただし公式発表は見つかっておらず、施行日も未確認のため、根拠は公開版同士の比較にとどまります。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>FANBOXのR-18支援、Mastercardが使えなくなった</title>
+      <link>https://doujinatlas.com/help/fanbox-mastercard-not-working</link>
+      <guid isPermaLink="false">3f60dfaa-59fb-4fd2-85eb-926e3339f08a</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
+      <category>販売チャネル</category>
+      <description>12月17日更新の第三者整理によると、MastercardやPayPalで払っていたR-18クリエイターへの支援は、12月1〜5日の更新で自動停止しました。公式告知に再開日の記載はなく、次の更新前に残る決済手段を案内することが要ります。</description>
+      <content:encoded><![CDATA[<p>12月17日更新の<a href="https://doujinatlas.com/help/fanbox-mastercard-not-working">第三者整理</a>によると、MastercardやPayPalで払っていたR-18クリエイターへの支援は、12月1〜5日の更新で自動停止しました。公式告知に再開日の記載はなく、次の更新前に残る決済手段を案内することが要ります。</p><ul><li>残る決済手段: Visa・JCB・Amex・pixivcoban・コンビニ決済</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ultralytics 8.4.261、TensorRT 11書き出しでModelOptが不要に</title>
+      <link>https://newreleases.io/project/github/ultralytics/ultralytics/release/v8.4.261</link>
+      <guid isPermaLink="false">5a80f35e-b80b-448b-b659-bd6b1f5e3e17</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
+      <category>開発ツール</category>
+      <description>12月26日公開のUltralytics 8.4.261では、INT8書き出しが同等以上の精度で4〜27倍速くなったと報告されています。ただしTensorRT 7〜10向けの書き出しは変わらないため、恩恵は11系へ移した環境に限られます。</description>
+      <content:encoded><![CDATA[<p>12月26日公開の<a href="https://newreleases.io/project/github/ultralytics/ultralytics/release/v8.4.261">Ultralytics 8.4.261</a>では、INT8書き出しが同等以上の精度で4〜27倍速くなったと報告されています。ただしTensorRT 7〜10向けの書き出しは変わらないため、恩恵は11系へ移した環境に限られます。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>DLsite、米国の12回線すべてで売り場が開かなかった</title>
+      <link>https://note.com/vpn_university/n/nc12de8eb5b98</link>
+      <guid isPermaLink="false">73c781a5-59fe-4d65-8d24-e8a9c843e7a7</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0900</pubDate>
+      <category>販売チャネル</category>
+      <description>12月25日の測定では、米国の12回線すべてでDLsiteの売り場が地域制限のお知らせに切り替わりました。ただしマイページとダウンロードの入口はログイン画面まで進めたため、確認できたのはログイン手前までです。</description>
+      <content:encoded><![CDATA[<p>12月25日の測定では、米国の12回線すべてでDLsiteの売り場が地域制限のお知らせに切り替わりました。ただし<a href="https://note.com/vpn_university/n/nc12de8eb5b98">マイページとダウンロードの入口はログイン画面まで進めた</a>ため、確認できたのはログイン手前までです。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>カリフォルニア年齢シグナル法、iPhoneアプリ開発者に2027年1月1日から要求</title>
+      <link>https://apppassed.com/guides/california-age-signal-law.html</link>
+      <guid isPermaLink="false">0fe0aea9-b6b2-485f-b25c-a7220020454c</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0900</pubDate>
+      <category>プラットフォーム規制</category>
+      <description>2027年1月1日から、カリフォルニアでアプリを配る開発者はダウンロードと起動の時点で利用者の年齢区分シグナルを要求しなければなりません。ただし対象の定義は対象アプリストアでアプリを持つ開発者で、直接配布だけの場合に同じ義務がかかるかは文面だけでは決まりません。</description>
+      <content:encoded><![CDATA[<p>2027年1月1日から、カリフォルニアでアプリを配る開発者はダウンロードと起動の時点で利用者の<a href="https://apppassed.com/guides/california-age-signal-law.html">年齢区分シグナルを要求</a>しなければなりません。ただし対象の定義は対象アプリストアでアプリを持つ開発者で、直接配布だけの場合に同じ義務がかかるかは文面だけでは決まりません。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ko-fi、モザイク済みの成人向け表現も禁止対象</title>
+      <link>https://help.ko-fi.com/hc/en-us/articles/360007937553-Ko-fi-Content-Guidelines</link>
+      <guid isPermaLink="false">b2207799-7719-46f3-a69a-4b8fae9ba11b</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0900</pubDate>
+      <category>販売チャネル</category>
+      <description>2024年2月6日更新のKo-fi公式ガイドラインは、露骨な成人向け表現について、検閲済みや切り抜き版も禁止に含めています。モザイクなどで隠す場合も、隠す範囲や内容の重さ、創作か実写かで判断されるとされています。</description>
+      <content:encoded><![CDATA[<p>2024年2月6日更新の<a href="https://help.ko-fi.com/hc/en-us/articles/360007937553-Ko-fi-Content-Guidelines">Ko-fi公式ガイドライン</a>は、露骨な成人向け表現について、検閲済みや切り抜き版も禁止に含めています。モザイクなどで隠す場合も、隠す範囲や内容の重さ、創作か実写かで判断されるとされています。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>koharu漫画レイアウト分割、ONNX版がApache-2.0で公開</title>
+      <link>https://huggingface.co/perennialtech/koharu-layout-highres-onnx</link>
+      <guid isPermaLink="false">6bbc124c-56c7-4746-aadf-b7acf8b39a92</guid>
+      <pubDate>Sun, 27 Dec 2026 13:00:00 +0900</pubDate>
+      <category>検出モデル</category>
+      <description>12月26日に公開されたkoharu-layout-highres-onnxは、1920×1920入力のRF-DETR Seg 2XLで、文字・擬音・吹き出し・コマ・背景の5クラスを分ける。ただし本体グラフはMicrosoft独自のMultiHeadAttention演算を使い、マスク生成も別グラフのため、実行環境を替える前に互換性の確認が要る。</description>
+      <content:encoded><![CDATA[<p>12月26日に公開された<a href="https://huggingface.co/perennialtech/koharu-layout-highres-onnx">koharu-layout-highres-onnx</a>は、1920×1920入力のRF-DETR Seg 2XLで、文字・擬音・吹き出し・コマ・背景の5クラスを分ける。ただし本体グラフはMicrosoft独自のMultiHeadAttention演算を使い、マスク生成も別グラフのため、実行環境を替える前に互換性の確認が要る。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenCV 5.1、新DNNエンジンにCUDAが来た</title>
+      <link>https://myzhar.tech/posts/opencv-5-1-released/</link>
+      <guid isPermaLink="false">aa567784-3ef2-40f2-ac72-c890c509c462</guid>
+      <pubDate>Sun, 27 Dec 2026 13:00:00 +0900</pubDate>
+      <category>開発ツール</category>
+      <description>12月25日の検証では、YOLO11はResize層のCUDA実装がないため、グラフ全体がCPUへ落ちるとされています。既定では警告が出ないので、GPUで回っているかはOPENCV_LOG_LEVEL=INFOでログを上げて確認する必要があります。</description>
+      <content:encoded><![CDATA[<p>12月25日の検証では、YOLO11はResize層のCUDA実装がないため、<a href="https://myzhar.tech/posts/opencv-5-1-released/">グラフ全体がCPUへ落ちる</a>とされています。既定では警告が出ないので、GPUで回っているかはOPENCV_LOG_LEVEL=INFOでログを上げて確認する必要があります。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MacPip、無料掲載は当日公開でバッジ不要</title>
+      <link>https://findly.tools/blog/mac-ios-app-directories-checked</link>
+      <guid isPermaLink="false">f822ef89-426b-4b8d-a51b-d096977cf113</guid>
+      <pubDate>Sun, 27 Dec 2026 13:00:00 +0900</pubDate>
+      <category>宣伝チャネル</category>
+      <description>12月17日の調査で開いたMacPip掲載6件では、公式サイトへのリンクがすべてfollowedだった。ただし抜き取りは小規模で、条件はその日の確認値にとどまる。</description>
+      <content:encoded><![CDATA[<p><a href="https://findly.tools/blog/mac-ios-app-directories-checked">12月17日の調査</a>で開いたMacPip掲載6件では、公式サイトへのリンクがすべてfollowedだった。ただし抜き取りは小規模で、条件はその日の確認値にとどまる。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>KOMOJU、成人向けコンテンツは審査で判断すると案内</title>
+      <link>https://help.komoju.com/hc/en-us/articles/5726468929438-Checking-Whether-Your-Products-or-Services-Can-Be-Accepted-Decided-Through-Screening</link>
+      <guid isPermaLink="false">f96f27f1-bd06-4335-8949-9dc6e7577bab</guid>
+      <pubDate>Sun, 27 Dec 2026 08:09:00 +0900</pubDate>
+      <category>販売チャネル</category>
+      <description>KOMOJU公式ヘルプは、成人向けコンテンツを一律には断らず加盟店審査で個別に判断するとしている。ただし2026年10月28日更新の利用規約は、年齢制限のある商品・サービスを扱えないと明記している。</description>
+      <content:encoded><![CDATA[<p>KOMOJU公式ヘルプは、成人向けコンテンツを一律には断らず<a href="https://help.komoju.com/hc/en-us/articles/5726468929438-Checking-Whether-Your-Products-or-Services-Can-Be-Accepted-Decided-Through-Screening">加盟店審査で個別に判断する</a>としている。ただし2026年10月28日更新の<a href="https://en.komoju.com/acceptable-use-policy/">利用規約</a>は、年齢制限のある商品・サービスを扱えないと明記している。</p>]]></content:encoded>
+    </item>
     <item>
       <title>RF-DETR 1.14.1、CUDAなしでも書き出せる</title>
       <link>https://starstruk.ai/repository/roboflow/rf-detr/release/1.14.1</link>
@@ -51,6 +150,24 @@
       <category>検出モデル</category>
       <description>fukidashi-maskは、検出済みの吹き出しボックスを受け取って、内部と尻尾までをピクセル単位のマスクにするモデルです。単体では吹き出しを探さない二段構成ですが、121.9MBのONNXがMITで配布されています。</description>
       <content:encoded><![CDATA[<p><a href="https://huggingface.co/adambarbato/fukidashi-mask">fukidashi-mask</a>は、検出済みの吹き出しボックスを受け取って、内部と尻尾までをピクセル単位のマスクにするモデルです。単体では吹き出しを探さない二段構成ですが、121.9MBのONNXがMITで配布されています。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>D-FINE-seg、インスタンス分割の初期重みを公開</title>
+      <link>https://huggingface.co/ArgoSA/D-FINE-seg-instance-segmentation</link>
+      <guid isPermaLink="false">04b15d90-283c-4f44-bd13-a8a4ba818edd</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 +0900</pubDate>
+      <category>検出モデル</category>
+      <description>12月26日に公開されたD-FINE-segのインスタンス分割重みはNからXまでの5サイズで、コードと重みともApache-2.0です。自前データで微調整した後はONNXやCoreMLへ書き出せるため、組み込み候補としてそのまま検証に入れます。</description>
+      <content:encoded><![CDATA[<p>12月26日に公開された<a href="https://huggingface.co/ArgoSA/D-FINE-seg-instance-segmentation">D-FINE-segのインスタンス分割重み</a>はNからXまでの5サイズで、コードと重みともApache-2.0です。自前データで微調整した後はONNXやCoreMLへ書き出せるため、組み込み候補としてそのまま検証に入れます。</p><ul><li>N: 4.2M</li><li>S: 12.0M</li><li>X: 64.6M</li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Civitai.red、性的投稿にはプロンプト添付が必須</title>
+      <link>https://civitai.red/content/tos</link>
+      <guid isPermaLink="false">faa3aff5-e749-4662-816d-4e2f55f9c80d</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 +0900</pubDate>
+      <category>プラットフォーム規制</category>
+      <description>規約違反のコンテンツは黒塗りやぼかしで隠しても、公式規約上はフラグ付けや削除の対象になりうる。添付する生成メタデータはプロンプトが最低限で、モデル名やサンプラー、シードも可能な範囲で求められる。</description>
+      <content:encoded><![CDATA[<p>規約違反のコンテンツは黒塗りやぼかしで隠しても、<a href="https://civitai.red/content/tos">公式規約</a>上はフラグ付けや削除の対象になりうる。添付する生成メタデータはプロンプトが最低限で、モデル名やサンプラー、シードも可能な範囲で求められる。</p>]]></content:encoded>
     </item>
     <item>
       <title>アニメ人物分割モデル、mask AP 72.67%で公開</title>
@@ -339,105 +456,6 @@
       <category>販売チャネル</category>
       <description>2026年11月16日に新規登録を止めたLemon Squeezyは、2027年3月31日に取引処理を終え、延長はないと公式案内で明記している。推奨される移行先のStripe Managed Paymentsにはファイル配信やライセンスキーが含まれないため、その部分は別に用意する必要がある。</description>
       <content:encoded><![CDATA[<p>2026年11月16日に新規登録を止めたLemon Squeezyは、<a href="https://docs.lemonsqueezy.com/migration">2027年3月31日に取引処理を終え、延長はない</a>と公式案内で明記している。推奨される移行先のStripe Managed Paymentsにはファイル配信やライセンスキーが含まれないため、その部分は別に用意する必要がある。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Censor Batch、アニメ画像をフォルダごと自動モザイク</title>
-      <link>https://ai-ero-zukan.pages.dev/posts/comfyui-anime-batch-mosaic-workflow/</link>
-      <guid isPermaLink="false">3889d9b5-ea65-4cb9-88ba-67cc92d75c58</guid>
-      <pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
-      <category>競合ツール</category>
-      <description>12月3日に公開されたCensor Batchは、検出モデル4つを組み合わせてアニメ画像のフォルダを一括処理するComfyUIワークフローです。紹介記事は未検証としており、販売先の基準に合うかは配布者も保証していません。</description>
-      <content:encoded><![CDATA[<p>12月3日に公開された<a href="https://ai-ero-zukan.pages.dev/posts/comfyui-anime-batch-mosaic-workflow/">Censor Batch</a>は、検出モデル4つを組み合わせてアニメ画像のフォルダを一括処理するComfyUIワークフローです。紹介記事は未検証としており、販売先の基準に合うかは配布者も保証していません。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>RF-DETR 1.14.0、非正方形入力に対応</title>
-      <link>https://starstruk.ai/repository/roboflow/rf-detr/release/1.14.0</link>
-      <guid isPermaLink="false">c5a5ec63-8acf-4700-a0b1-a80c94b34a8d</guid>
-      <pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
-      <category>検出モデル</category>
-      <description>12月23日に公開されたRF-DETR 1.14.0は、学習からエクスポートまで高さと幅を別々に指定できるようになった。ただし最低要件はPython 3.11とtorch 2.5以上へ上がっている。</description>
-      <content:encoded><![CDATA[<p>12月23日に公開された<a href="https://starstruk.ai/repository/roboflow/rf-detr/release/1.14.0">RF-DETR 1.14.0</a>は、学習からエクスポートまで高さと幅を別々に指定できるようになった。ただし最低要件はPython 3.11とtorch 2.5以上へ上がっている。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>PixAIでYuzu Videoが使えるようになった</title>
-      <link>https://pixai.art/news/2092729559335211206</link>
-      <guid isPermaLink="false">b9b320fa-82ec-4018-bb7d-d0783ce8e377</guid>
-      <pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
-      <category>AI動画生成</category>
-      <description>12月24日に公開された新モデルは、1回の生成で最大45秒の動画を作れる。セリフと音楽、効果音も映像と同時に生成される。</description>
-      <content:encoded><![CDATA[<p>12月24日に<a href="https://pixai.art/news/2092729559335211206">公開された新モデル</a>は、1回の生成で最大45秒の動画を作れる。セリフと音楽、効果音も映像と同時に生成される。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>二次元部位検出モデル、YOLO26mで16クラス対応</title>
-      <link>https://huggingface.co/krau/anime-body-part-yolo26m</link>
-      <guid isPermaLink="false">6a70ee7f-7672-48ef-8356-1987f1c84215</guid>
-      <pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
-      <category>検出モデル</category>
-      <description>12月15日に公開されたanime-body-part-yolo26mのv2.1は、640×640固定のONNXで配布されている。ただしライセンスはAGPL-3.0なので、組み込み方には注意が要る。</description>
-      <content:encoded><![CDATA[<p>12月15日に公開された<a href="https://huggingface.co/krau/anime-body-part-yolo26m">anime-body-part-yolo26mのv2.1</a>は、640×640固定のONNXで配布されている。ただしライセンスはAGPL-3.0なので、組み込み方には注意が要る。</p><ul><li>mAP50（v2.1）: 0.93034</li><li>Recall（v2.1）: 0.89606</li><li>弱いクラス: 脇・肛門・臀部</li></ul>]]></content:encoded>
-    </item>
-    <item>
-      <title>DLsite、米国などから開けない報告が相次ぐ</title>
-      <link>https://vpn-life.com/dlsite-overseas/</link>
-      <guid isPermaLink="false">ab7e3d9c-380a-44b3-a7ad-a08a8585bd92</guid>
-      <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-      <category>販売チャネル</category>
-      <description>米国など一部地域からDLsiteにアクセスできない報告が複数出ており、全年齢向けのセクションも対象と報じられています。DLsite公式の説明原文は確認できておらず、対象国や理由、復旧時期ははっきりしていません。</description>
-      <content:encoded><![CDATA[<p>米国など一部地域からDLsiteにアクセスできない報告が複数出ており、<a href="https://vpn-life.com/dlsite-overseas/">全年齢向けのセクションも対象と報じられています</a>。DLsite公式の説明原文は確認できておらず、対象国や理由、復旧時期ははっきりしていません。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude Codeのプロジェクト同士がメッセージ可能に</title>
-      <link>https://news.sulat.com/2026/12/24/claude-code-projects-messaging/</link>
-      <guid isPermaLink="false">4b7d2fe5-b4c4-42af-918e-a98e22180874</guid>
-      <pubDate>Thu, 24 Dec 2026 19:00:00 +0900</pubDate>
-      <category>AIツール</category>
-      <description>Pro、Max、Ultra向けのベータで、あるプロジェクトのClaudeが別のプロジェクトへ質問や作業の引き継ぎを送れるようになった。共有した内容は両方のプロジェクトに残り、片方を削除しても消えない点には注意が要る。</description>
-      <content:encoded><![CDATA[<p>Pro、Max、Ultra向けのベータで、<a href="https://news.sulat.com/2026/12/24/claude-code-projects-messaging/">あるプロジェクトのClaudeが別のプロジェクトへ質問や作業の引き継ぎを送れる</a>ようになった。共有した内容は両方のプロジェクトに残り、片方を削除しても消えない点には注意が要る。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Gentleman-Mosaic v2.2.0、二次元向け検出を追加</title>
-      <link>https://github.com/leeprinxin/Gentleman-Mosaic</link>
-      <guid isPermaLink="false">ff4d3ab7-f696-45c2-b23b-3e380d2a844c</guid>
-      <pubDate>Thu, 24 Dec 2026 13:00:00 +0900</pubDate>
-      <category>競合ツール</category>
-      <description>12月24日更新のGentleman-Mosaic v2.2.0は、dghs-imgutilsのanime_censor_detection ONNXを使った二次元向け検出を加えた。二次元と真人は切り替え式で、閾値とモデルはモードごとに別々に記憶する。</description>
-      <content:encoded><![CDATA[<p>12月24日更新の<a href="https://github.com/leeprinxin/Gentleman-Mosaic">Gentleman-Mosaic v2.2.0</a>は、dghs-imgutilsのanime_censor_detection ONNXを使った二次元向け検出を加えた。二次元と真人は切り替え式で、閾値とモデルはモードごとに別々に記憶する。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Payhip、カナダ税務はQSTだけ販売者側に残る</title>
-      <link>https://help.payhip.com/article/393-canada-sales-tax?fp_ref=filip-4cfb9a</link>
-      <guid isPermaLink="false">f2df058d-8d89-446e-8f0e-bfb644649541</guid>
-      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
-      <category>販売チャネル</category>
-      <description>12月11日更新のPayhip公式案内では、2026年7月1日からカナダのGST/HSTとPSTの徴収・納付をPayhipが担うとされている。ケベック州のQSTだけは例外で、義務がある場合は販売者自身が申告・徴収・納付する必要がある。</description>
-      <content:encoded><![CDATA[<p>12月11日更新の<a href="https://help.payhip.com/article/393-canada-sales-tax?fp_ref=filip-4cfb9a">Payhip公式案内</a>では、2026年7月1日からカナダのGST/HSTとPSTの徴収・納付をPayhipが担うとされている。ケベック州のQSTだけは例外で、義務がある場合は販売者自身が申告・徴収・納付する必要がある。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>GPT-5.6 SolとTerra終了、Codexは6.2 Solと6.1 Terraへ</title>
-      <link>https://smartscope.blog/en/blog/gpt-5-6-sol-terra-retired-codex-switches-2026/</link>
-      <guid isPermaLink="false">4f36d257-ad3d-4b47-8e19-f2b9ae2812b2</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0900</pubDate>
-      <category>AIモデル</category>
-      <description>OpenAIは12月23日付のリリースノートで、対象の有料ユーザー向けにGPT-5.6 SolとTerraを終了したと発表した。Codexの既存スレッドでは次の送信時に、SolがGPT-6.2 Solへ、TerraがGPT-6.1 Terraへ自動で切り替わる。</description>
-      <content:encoded><![CDATA[<p>OpenAIは12月23日付のリリースノートで、対象の有料ユーザー向けにGPT-5.6 SolとTerraを<a href="https://smartscope.blog/en/blog/gpt-5-6-sol-terra-retired-codex-switches-2026/">終了したと発表した</a>。Codexの既存スレッドでは次の送信時に、SolがGPT-6.2 Solへ、TerraがGPT-6.1 Terraへ自動で切り替わる。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Macアプリの表示ずれ、原因は古い設定だった</title>
-      <link>https://www.threads.com/@maron_21/post/DhRmJzMgLhD</link>
-      <guid isPermaLink="false">4c641014-a988-443f-8a25-29a48887b39f</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0900</pubDate>
-      <category>個人開発</category>
-      <description>@maron_21さんがClaude Codeで作ったMacアプリは半日で見せられる形になったのに、ウィンドウ位置のずれの切り分けに30分かかったそうです。原因はテスト版と最終版で設定の保存先が分かれ、古い設定が残っていたことでした。</description>
-      <content:encoded><![CDATA[<p>@maron_21さんがClaude Codeで作ったMacアプリは半日で見せられる形になったのに、<a href="https://www.threads.com/@maron_21/post/DhRmJzMgLhD">ウィンドウ位置のずれ</a>の切り分けに30分かかったそうです。原因はテスト版と最終版で設定の保存先が分かれ、古い設定が残っていたことでした。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>BOOTH、個人事業主向け販売者情報の登録を開始</title>
-      <link>https://design-works.jp/2026/12/booth-paypay-payment-guide/</link>
-      <guid isPermaLink="false">96d8848a-eedb-46d7-ba28-b8dd7e320ecb</guid>
-      <pubDate>Wed, 23 Dec 2026 13:00:00 +0900</pubDate>
-      <category>販売チャネル</category>
-      <description>BOOTHは12月8日、決済代行業者へ提示する販売者情報に「個人事業主」の種別を追加した。登録の期限と未登録時の扱いは、公表されていない。</description>
-      <content:encoded><![CDATA[<p>BOOTHは12月8日、<a href="https://design-works.jp/2026/12/booth-paypay-payment-guide/">決済代行業者へ提示する販売者情報</a>に「個人事業主」の種別を追加した。登録の期限と未登録時の扱いは、公表されていない。</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
