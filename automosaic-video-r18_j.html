@@ -314,8 +314,50 @@
 <div class="feature-more"><p>人物・顔・目・文字・ナンバープレートの検出には、<a class="text-link" href="automosaic-video_j.html">動画 / 一般版 →</a>をご利用ください。</p></div>
 </section>
 <section aria-labelledby="workflow-title" class="workflow-section" id="how-to"><div class="wrap workflow-grid">
-<div class="app-preview" id="ui"><div class="preview-toolbar"><span id="ui-theme-label">AutoMosaic Video R18 / 操作画面</span><div aria-label="操作画面のテーマ" class="ui-switch" hidden="" role="group"><button aria-pressed="true" data-ui="light" type="button">ライト</button><button aria-pressed="false" data-ui="dark" type="button">ダーク</button></div></div><a aria-label="ライトの操作画面を拡大" class="ui-image" data-ui-panel="light" data-zoom="" data-zoom-title="AutoMosaic Video R18の操作画面（ライト）" href="assets/automosaic-video/ui_ja_r18.png" id="ui-light-preview"><img alt="AutoMosaic Video R18 v1.30 の日本語操作画面、ライトテーマ" height="776" loading="lazy" src="assets/automosaic-video/ui_ja_r18.png" width="1154"/></a><a aria-label="ダークの操作画面を拡大" class="ui-image" data-ui-panel="dark" data-zoom="" data-zoom-title="AutoMosaic Video R18の操作画面（ダーク）" href="assets/automosaic-video/ui_ja_r18_dark.png" id="ui-dark-preview"><img alt="AutoMosaic Video R18 v1.30 の日本語操作画面、ダークテーマ" height="776" loading="lazy" src="assets/automosaic-video/ui_ja_r18_dark.png" width="1154"/></a><p class="image-note">クリックで拡大</p></div>
-<div class="workflow-copy"><h2 class="numbered" id="workflow-title"><span>画面と使い方</span></h2><p class="section-description">動画やアニメーションを追加し、検出対象・加工方法・出力設定を選びます。</p><ol class="steps"><li><span class="step-number">1</span><div><h3>入力ファイルを追加する</h3><p>動画やアニメーションをファイル・フォルダ単位で追加。</p></div></li><li><span class="step-number">2</span><div><h3>処理と出力を設定する</h3><p>検出設定・処理モード・出力設定を選択。処理する時間範囲を絞ることで、処理時間を短縮できます。</p></div></li><li><span class="step-number">3</span><div><h3>処理を開始する</h3><p>処理中に表示される警告も確認。</p></div></li><li><span class="step-number">4</span><div><h3>出力全体を確認する</h3><p>必要な箇所だけ処理範囲を微調整。</p></div></li></ol></div>
+<div class="app-preview" id="ui">
+  <div class="preview-toolbar" id="ui-theme-label">
+    <div class="ui-switch" data-screen-switch hidden role="group" aria-label="表示する画面">
+      <button type="button" aria-pressed="true" data-screen="main">メイン画面</button>
+      <button type="button" aria-pressed="false" data-screen="editor">編集画面</button>
+    </div>
+    <div aria-label="操作画面のテーマ" class="ui-switch" hidden="" role="group"><button aria-pressed="true" data-ui="light" type="button">ライト</button><button aria-pressed="false" data-ui="dark" type="button">ダーク</button></div>
+  </div>
+  <div class="workflow-stack">
+    <div data-screen-panel="main">
+      <a aria-label="ライトのメイン画面を拡大" class="ui-image" data-ui-panel="light" data-zoom="" data-zoom-title="AutoMosaic Video R18版のメイン画面（ライト）" href="assets/automosaic-video/ui_ja_r18.png" id="ui-light-preview"><img alt="AutoMosaic Video R18版 v1.30の日本語メイン画面（ライト）" height="776" loading="lazy" src="assets/automosaic-video/ui_ja_r18.png" width="1154"/></a>
+      <a aria-label="ダークのメイン画面を拡大" class="ui-image" data-ui-panel="dark" data-zoom="" data-zoom-title="AutoMosaic Video R18版のメイン画面（ダーク）" href="assets/automosaic-video/ui_ja_r18_dark.png" id="ui-dark-preview"><img alt="AutoMosaic Video R18版 v1.30の日本語メイン画面（ダーク）" height="776" loading="lazy" src="assets/automosaic-video/ui_ja_r18_dark.png" width="1154"/></a>
+      <p class="image-note">クリックで拡大</p>
+    </div>
+    <div data-screen-panel="editor" aria-hidden="true">
+      <a aria-label="ライトの編集画面を拡大" class="ui-image" data-ui-panel="light" data-zoom="" data-zoom-title="AutoMosaic Video R18版の編集画面（ライト）" href="assets/automosaic-video/editor_ja.png"><template><img alt="AutoMosaic Video v1.30の編集画面（ライト）。顔のモザイク範囲を補正し、タイムラインで適用区間を指定" height="957" loading="lazy" src="assets/automosaic-video/editor_ja.png" width="1274"/></template></a>
+      <a aria-label="ダークの編集画面を拡大" class="ui-image" data-ui-panel="dark" data-zoom="" data-zoom-title="AutoMosaic Video R18版の編集画面（ダーク）" href="assets/automosaic-video/editor_ja_dark.png"><template><img alt="AutoMosaic Video v1.30の編集画面（ダーク）。顔のモザイク範囲を補正し、タイムラインで適用区間を指定" height="957" loading="lazy" src="assets/automosaic-video/editor_ja_dark.png" width="1274"/></template></a>
+      <p class="image-note">クリックで拡大</p>
+    </div>
+  </div>
+</div>
+<div class="workflow-copy">
+  <h2 class="numbered" id="workflow-title"><span>画面と使い方</span></h2>
+  <div class="workflow-stack" aria-live="polite">
+    <div data-screen-panel="main">
+      <p class="section-description">動画やアニメーションを追加し、検出対象・加工方法・出力設定を選びます。</p>
+      <ol class="steps">
+        <li><span class="step-number">1</span><div><h3>入力ファイルを追加する</h3><p>動画やアニメーションをファイル・フォルダ単位で追加。</p></div></li>
+        <li><span class="step-number">2</span><div><h3>処理と出力を設定する</h3><p>検出設定・処理モード・出力設定を選択。処理する時間範囲を絞ることで、処理時間を短縮できます。</p></div></li>
+        <li><span class="step-number">3</span><div><h3>処理を開始する</h3><p>処理中に表示される警告も確認。</p></div></li>
+        <li><span class="step-number">4</span><div><h3>出力全体を確認する</h3><p>必要な箇所だけ処理範囲を微調整。</p></div></li>
+      </ol>
+    </div>
+    <div data-screen-panel="editor" aria-hidden="true">
+      <p class="section-description">モザイク範囲を手動で指定したり、自動処理の結果を修正したりできます。</p>
+      <ol class="steps">
+        <li><span class="step-number">1</span><div><h3>編集画面を開く</h3><p>動画を選び「手動編集」をクリック。「自動処理後に微調整する」は製品版限定です。</p></div></li>
+        <li><span class="step-number">2</span><div><h3>処理範囲を編集する</h3><p>矩形やブラシで、検出されなかった部分を追加し、余分な範囲を削除します。</p></div></li>
+        <li><span class="step-number">3</span><div><h3>追従と適用区間を調整する</h3><p>「追従」で対象の動きに合わせます。タイムラインで区間の移動やコピーもできます。</p></div></li>
+        <li><span class="step-number">4</span><div><h3>編集内容を保存して書き出す</h3><p>動画を書き出します。編集内容を保存すると、「編集履歴を開く」から再開できます。</p></div></li>
+      </ol>
+    </div>
+  </div>
+</div>
 </div></section>
 <section aria-labelledby="formats-title" class="wrap section formats-section" id="formats">
 <div class="section-heading"><h2 class="numbered" id="formats-title"><span>対応形式</span></h2></div>
@@ -328,7 +370,11 @@
 <article class="buy-panel" id="purchase"><div class="purchase-kicker">製品版</div><div class="product-price-line"><h3>AutoMosaic Video <span>R18版</span></h3><strong>¥3,500<span class="payment-note">（買い切り）</span></strong></div><p class="purchase-description">ご希望の購入方法をお選びください。</p><div class="purchase-options"><div><a class="button primary" href="https://synekzuk.booth.pm/items/8632201" rel="noopener" target="_blank"><span class="button-label">BOOTHで購入<small class="button-note">（要ログイン）</small></span> <span aria-hidden="true">↗</span></a><small><span class="caption-part">カード・コンビニ払い・</span><span class="caption-part">PayPay・楽天ペイ</span></small></div><div><a class="button outline" href="https://payhip.com/buy?link=vSXz1" rel="noopener" target="_blank">直接購入 <span aria-hidden="true">↗</span></a><small>カード・PayPal</small></div></div><p class="license-note">個人での商用利用は、本製品の購入で利用可能です。<br/>企業での商用利用は、<a class="text-link protected-email" data-email-domain="gmail.com" data-email-label="メールでご相談ください" data-email-subject="AutoMosaic Video R18版：企業利用のご相談" data-email-user="nekzuk.software" href="terms_j.html">メールでご相談ください</a>。</p></article>
 </div><details class="license-details"><summary>ご利用上の注意</summary><div class="details-body"><ul><li>処理時間は、動画の解像度・長さ・処理設定・PC/GPU性能により変わります</li><li>動画によっては、動きや色合いが元動画と異なる場合があります</li><li>追加の音声や字幕などは保持されません</li><li>更新機能にはインターネット接続が必要です</li></ul><a class="text-link" href="terms_j.html">利用規約を読む →</a></div></details></div></section>
 <section class="wrap section faq-section" id="faq" aria-labelledby="faq-title"><div class="compact-heading"><div><h2 class="numbered" id="faq-title"><span>よくある質問</span></h2></div></div><div class="faq-list"><details><summary>一般版とR18版の違いは何ですか？</summary><div class="details-body"><p>R18版は性器・肛門を検出します。人物・顔・目・文字・ナンバープレートを処理したい場合は、<a class="text-link" href="automosaic-video_j.html">動画 / 一般版</a>をご利用ください。</p></div></details><details><summary>実写の動画にも使えますか？</summary><div class="details-body"><p>使えます。実写向けを含む、R18用の検出プリセットを同梱しています。</p></div></details><details><summary>どの動画形式に対応していますか？</summary><div class="details-body"><p>入力はMP4・MOV・AVIなど、出力はMP4・MKV（H.264 / H.265）です。動画とアニメーションGIF・WebPは相互変換できます。保持できる音声は先頭の1トラックのみで、字幕は引き継ぎません。<a class="text-link" href="#formats">対応形式の一覧</a></p></div></details><details><summary>長い動画や4K動画も処理できますか？</summary><div class="details-body"><p>はい。1時間を超える動画や2K・4K動画も処理できます。所要時間は解像度、長さ、設定、PCやGPUの性能によって変わります。</p></div></details><details><summary>Macでも使えますか？</summary><div class="details-body"><p>Apple Silicon（M1以降）を搭載したMacで使えます。対応OSはmacOS 14以降です。Intel搭載のMacでは動作しません。</p></div></details><details><summary>GPUがないPCでも使えますか？</summary><div class="details-body"><p>Windows版はCPUのみでも動作しますが、処理時間は大幅に長くなる場合があります。NVIDIA製GPUの使用を推奨します。</p></div></details><details><summary>自動処理の結果を手動で直せますか？</summary><div class="details-body"><p>はい。製品版では自動検出した範囲を微調整できます。手動で指定した範囲を動きに合わせて追従させることもできます。</p></div></details><details><summary>動画が外部に送信されることはありますか？</summary><div class="details-body"><p>いいえ。動画はPC内で処理します。更新にはインターネット接続が必要です。</p></div></details><details><summary>体験版と製品版の違いは何ですか？</summary><div class="details-body"><p>体験版は1回につき動画またはアニメーション1本まで、1ファイルにつき60秒までで、全フレームに体験版の透かしが付きます。自動処理結果の微調整や後編集用素材の出力は利用できません。</p></div></details></div></section>
-<section aria-labelledby="reviews-title" class="wrap section reviews-section video-reviews"><div class="compact-heading"><div><h2 class="numbered" id="reviews-title"><span>購入者レビュー</span></h2></div><a class="text-link" href="https://note.com/nekzuk/n/n7ea621a0ff41#620c82ec-edce-4f41-b2d0-1d6c22cb2435" rel="noopener" target="_blank">レビュー全文を読む ↗</a></div><p class="review-source">掲載しているレビューの抜粋・要約です。</p><ul class="review-list"><li>画像版に続いて導入し、動画でも検出精度の高さを実感した</li><li>買い切り価格の手頃さと、モザイク処理の負担が軽くなる点を評価している</li></ul></section>
+<section aria-labelledby="reviews-title" class="wrap section reviews-section video-reviews"><div class="compact-heading"><div><h2 class="numbered" id="reviews-title"><span>購入者レビュー</span></h2></div><a class="text-link" href="https://note.com/nekzuk/n/n7ea621a0ff41#620c82ec-edce-4f41-b2d0-1d6c22cb2435" rel="noopener" target="_blank">レビュー全文を読む ↗</a></div><p class="review-source">掲載しているレビューの抜粋・要約です。</p><ul class="review-list">
+  <li>買い切り価格が手頃で、モザイク処理の負担が大幅に軽くなった</li>
+  <li>実写映像でも検出精度が高く、モザイク範囲や境界のぼかしを細かく設定できる</li>
+  <li>動きの速い場面で生じる検出漏れや誤検出も、後から簡単に修正できるのが助かる</li>
+</ul></section>
 <section aria-labelledby="updates-title" class="wrap section updates-section" id="updates"><div class="split-heading"><div><h2 class="numbered" id="updates-title"><span>更新情報</span></h2><p class="section-description">最新バージョン <strong>v1.30</strong><br/>2026年12月27日公開</p></div><div class="update-content"><ul class="release-items"><li>Mac版をリリース</li><li>手動編集で選択した区間を移動・コピーできるようにし、区間内の加筆・修正にも対応</li><li>自動処理の速度を改善</li><li>UIを改善し、いただいたご要望に対応</li></ul><div class="update-links"><a class="text-link" href="https://note.com/nekzuk/n/n0e3647ae727b" rel="noopener" target="_blank">詳しい更新内容を読む ↗</a><a class="text-link" href="https://note.com/nekzuk/n/n7ea621a0ff41#ad7213c5-21eb-4b14-ab95-ffc286b6da9f" rel="noopener" target="_blank">今後のアップデート予定を見る ↗</a></div><details class="history"><summary>これまでの変更履歴</summary><ul class="history-list lang-ja">
 <li><div class="history-row"><span class="history-version">v1.30</span><time class="history-date" datetime="2026-12-27">2026/12/27</time><a class="history-link" href="https://note.com/nekzuk/n/n0e3647ae727b" rel="noopener" target="_blank">詳細を見る ↗</a></div></li>
 <li><div class="history-row"><span class="history-version">v1.20</span><time class="history-date" datetime="2026-10-30">2026/10/30</time><a class="history-link" href="https://note.com/nekzuk/n/n2055dcc24917" rel="noopener" target="_blank">詳細を見る ↗</a></div></li>

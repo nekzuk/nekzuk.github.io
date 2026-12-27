@@ -2,6 +2,36 @@
   'use strict';
   const en = document.documentElement.lang === 'en';
   const t = (ja, english) => en ? english : ja;
+  // The existing theme switch controls both sets of previews independently.
+  const workflow = document.querySelector('.workflow-grid');
+  const screenSwitch = workflow?.querySelector('[data-screen-switch]');
+  if (screenSwitch) {
+    const buttons = screenSwitch.querySelectorAll('[data-screen]');
+    const panels = workflow.querySelectorAll('[data-screen-panel]');
+    buttons.forEach(button => button.addEventListener('click', () => {
+      buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      panels.forEach(panel => {
+        panel.setAttribute('aria-hidden', String(panel.dataset.screenPanel !== button.dataset.screen));
+      });
+    }));
+    // Both switchers update their state on the button before the click bubbles here.
+    // A template keeps even nearby editor images out of the browser's preload queue.
+    workflow.addEventListener('click', event => {
+      if (!event.target.closest('[data-screen], [data-ui]')) return;
+      const panel = workflow.querySelector('[data-screen-panel="editor"][aria-hidden="false"] [data-ui-panel]:not([hidden])');
+      if (!panel) return;
+      const template = panel.querySelector('template');
+      if (template) {
+        template.replaceWith(template.content);
+        return;
+      }
+      // Retry a failed request only when the user selects this preview again.
+      const image = panel.querySelector('img');
+      if (image?.complete && !image.naturalWidth) image.src = panel.href;
+    });
+    screenSwitch.hidden = false;
+  }
+
   const poster = document.querySelector('[data-youtube]');
   if (poster) {
     poster.setAttribute('aria-label', poster.dataset.playLabel);

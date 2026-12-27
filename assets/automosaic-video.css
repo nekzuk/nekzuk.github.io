@@ -39,6 +39,19 @@
 .workflow-grid { grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 55px; }
 .app-preview { max-width: 600px; }
 .workflow-copy h2 { font-size: 29px; }
+/* Reserve the taller panel's space so the controls stay still when switching screens. */
+.workflow-stack { display: grid; grid-template-columns: minmax(0, 1fr); }
+.workflow-stack > [data-screen-panel] { grid-area: 1 / 1; }
+.workflow-stack > [aria-hidden="true"] { visibility: hidden; }
+/* Match the screenshot's content area and its 1px frame before it is requested. */
+.workflow-stack .ui-image:has(> template)::before {
+  content: "";
+  display: block;
+  box-sizing: content-box;
+  aspect-ratio: 1274 / 957;
+  border: 1px solid transparent;
+}
+.preview-toolbar .ui-switch button { white-space: nowrap; }
 .format-grid { display: grid; grid-template-columns: 1fr 1fr; border-block: 1px solid var(--line); }
 .format-panel { padding: 22px 28px 23px 0; }
 .format-panel + .format-panel { padding: 22px 0 23px 28px; border-left: 1px solid var(--line); }
@@ -54,7 +67,6 @@
 .requirements-section { padding-top: 20px; }
 .trial-limitation::before { content: '※' !important; }
 .video-reviews { border-bottom: 1px solid var(--line); }
-.video-reviews .review-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .release-items { margin: 15px 0 18px; padding-left: 18px; font-size: 13px; line-height: 1.9; }
 .release-items li + li { margin-top: 7px; }
 .dialog-close { flex: none; white-space: nowrap; }
@@ -118,6 +130,9 @@ html[lang="en"] .format-notes p { grid-template-columns: 105px minmax(0,1fr); }
   .example-copy .section-description { max-width: 620px; }
   .gif-demo { width: 100%; }
   .workflow-grid { grid-template-columns: 1fr; gap: 25px; }
+  .workflow-copy { display: contents; }
+  .workflow-copy h2 { grid-row: 1; }
+  .workflow-copy .section-description { margin-top: 0; }
   .app-preview { max-width: 600px; }
   .workflow-copy .steps { margin-bottom: 14px; }
   .requirements-section { padding-top: 15px; }
@@ -148,7 +163,6 @@ html[lang="en"] .format-notes p { grid-template-columns: 105px minmax(0,1fr); }
   .format-panel p, .format-panel ul { font-size: 12px; }
   .format-notes { font-size: 12px; }
   .format-notes p { grid-template-columns: 1fr; gap: 3px; }
-  .video-reviews .review-list { grid-template-columns: 1fr; }
   .release-items { font-size: 12px; }
   .download-button { font-size: 12px; padding-inline: 12px; gap: 10px; }
   .video-results-grid { gap: 18px; }
