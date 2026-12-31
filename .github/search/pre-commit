@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+script=.github/search/sitemap.py
+if [ ! -f "$script" ] || git diff --cached --quiet -- '*.html' sitemap.xml; then
+    exit 0
+fi
+if command -v py >/dev/null 2>&1; then
+    exec py -3 -I -B "$script" --stage
+elif command -v python3 >/dev/null 2>&1; then
+    exec python3 -I -B "$script" --stage
+else
+    exec python -I -B "$script" --stage
+fi
